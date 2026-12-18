@@ -1,6 +1,6 @@
 # 10x-roadmap
 
-Source repo for the **AI Blueprint Builder** Claude plugin. The plugin itself, and its user-facing README, are in [`plugin/`](plugin/).
+Source repo for the **10xRoadmap** Claude plugin. The plugin itself, and its user-facing README, are in [`plugin/`](plugin/).
 
 ## Install
 

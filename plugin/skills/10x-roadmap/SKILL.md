@@ -3,7 +3,7 @@ name: 10x-roadmap
 description: Build an AI blueprint for a company. Runs a short intake, briefs from peer patterns, presents a pre-filled draft, confirms it one question at a time, and ends with a recommended first pilot. Use when someone asks for their AI blueprint, AI roadmap, or where AI should start in their company.
 ---
 
-# AI Blueprint Builder
+# 10xRoadmap
 
 Run the chain in order. Do not skip a step. Do not open with a blank canvas.
 

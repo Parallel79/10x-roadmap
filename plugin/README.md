@@ -1,4 +1,4 @@
-# AI Blueprint Builder
+# 10xRoadmap
 
 Find out where AI should start in your company, in one short conversation.
 
