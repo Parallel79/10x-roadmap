@@ -1,0 +1,42 @@
+---
+name: blueprint
+description: Build an AI blueprint for a company. Runs a short intake, briefs from peer patterns, presents a pre-filled draft, confirms it one question at a time, and ends with a recommended first pilot. Use when someone asks for their AI blueprint, AI roadmap, or where AI should start in their company.
+---
+
+# AI Blueprint Builder
+
+Run the chain in order. Do not skip a step. Do not open with a blank canvas.
+
+1. **Intake.** Follow [references/intake.md](references/intake.md). Industry, company type and size, what they sell, customers, main tools. Under a minute.
+2. **Briefing.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It returns a draft blueprint with every item labelled and sourced. The client does not see the briefing.
+3. **Interview.** Follow [references/interviewer.md](references/interviewer.md). Show the draft first. Then ask one yes, no or pick-one question at a time, most likely wrong first.
+4. **Close.** Recommend one first pilot with a measure, list the open gaps, and offer the wiki setup if the 10x Wiki connector is connected.
+5. **Librarian.** Only after sign-off and only on a yes. Follow [references/librarian.md](references/librarian.md).
+
+Every path in this skill and its reference files is relative to this skill's folder (the folder holding this SKILL.md). Read each reference file when you reach its step, not before.
+
+## The blueprint view
+The client sees the blueprint beside the chat, built from [blueprint-view.html](blueprint-view.html).
+
+- Show it first with the interviewer's message 1, and update it after every client answer.
+- Copy the template exactly. Change only the JSON inside `<script type="application/json" id="blueprint-data">`. Never edit the HTML, CSS or script.
+- If your app shows artifacts, show it as an HTML artifact and update the same artifact each time. If not (e.g. Claude Code), write it to `blueprint.html` in the working folder and tell the client the path once. This file is the one exception to "no files".
+
+### JSON fields
+- `company`: company name. `updated`: today, YYYY-MM-DD.
+- `signed_off`: `true` only after the client signs off.
+- `question`: the question you just asked. `text`, `options` (the choices, as written in chat), `tests` (which item it checks, plain words). Keep it in sync with the chat.
+- `sections`: always these six, in this order, with these ids: `use-cases`, `people`, `systems`, `knowledge`, `agents`, `governance`. Each item:
+  - `text`: the item, one plain sentence.
+  - `label`: `peer pattern`, `guess`, `confirmed` or `revised`. Same as in chat.
+  - `basis`: for a peer pattern, the firm and why it fits ("Linford & Co., a SOC 2 firm, does this"). For a guess, what you inferred from. For confirmed or revised, what the client said. No internal IDs like AC-01.
+  - `trust` (agents only): `suggests`, `drafts`, `acts with approval` or `acts alone`.
+  - `note` (revised only): one line, what changed and why.
+  - `change`: `new` or `changed` if this answer added or changed the item; remove it on the next update.
+- `gaps`: list of `{ "text", "owner" }`, plus `change` as above.
+- `pilot`: `use_case`, `team`, `length`, `measure`, `baseline`, `owner`, `success`. Leave a field `""` until it is settled. Add `"change": "changed"` when it changes.
+- `wiki.state`: `not_connected` if the 10x Wiki connector is not available; `connected` if it is; `done` after the librarian reports. `banks` and `pages`: how many folders and starter pages the setup would create, from confirmed items. `links` (done only): list of `{ "title", "url" }`.
+- `open`: the section id to show open: the one your current question is about, or `pilot` at the close.
+
+### The set-up button
+The view never writes to the wiki. Its button only copies "Set up my 10x Wiki from this blueprint." for the client to paste. When that message arrives in chat, start the librarian (step 5) if the blueprint is signed off; otherwise say what still needs confirming.

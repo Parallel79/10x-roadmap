@@ -1,0 +1,16 @@
+{
+  "name": "parallel79",
+  "description": "Claude plugins from Parallel79.",
+  "owner": {
+    "name": "Parallel79",
+    "url": "https://parallel79.com"
+  },
+  "plugins": [
+    {
+      "name": "10x-roadmap",
+      "source": "./plugin",
+      "description": "Builds an AI blueprint for your company in one short conversation, ending with one recommended first pilot.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "10x-roadmap",
+  "displayName": "AI Blueprint Builder",
+  "version": "0.1.0",
+  "description": "Builds an AI blueprint for your company in one short conversation. It opens with a draft based on what similar firms already do, confirms it one quick question at a time, and ends with one recommended first pilot and a way to measure it.",
+  "author": {
+    "name": "Parallel79",
+    "url": "https://parallel79.com"
+  },
+  "homepage": "https://github.com/Parallel79/10x-roadmap",
+  "repository": "https://github.com/Parallel79/10x-roadmap",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "ai-strategy",
+    "ai-roadmap",
+    "discovery",
+    "consulting",
+    "blueprint",
+    "knowledge-base"
+  ],
+  "icon": "./icon.png",
+  "supportUrl": "https://github.com/Parallel79/10x-roadmap/issues"
+}
