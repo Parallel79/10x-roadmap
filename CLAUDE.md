@@ -8,19 +8,19 @@ Build files live in the private repo Parallel79/10x-roadmap-plugin-dev, cloned i
 - `dev/evals/results.md`: every test run, failures included, and what it taught.
 
 ## Where we are (18 Dec 2026)
-- v0.3.1 is public and installable (`/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap`). Not yet submitted to the Claude directory.
-- Since v0.2: the briefing scans every function and researches the web (v0.2.0); the view filters use cases and the knowledge base by function (v0.3.0); use cases follow a fixed five-part format (v0.3.1).
-- Thoroughness test: all five scenarios pass at v0.3.1 (`dev/evals/results.md`). Not yet re-checked in Cowork.
+- v0.4.0 is the current version (research first, then the client's blueprint); v0.3.1 was the last one checked in Cowork. Install: `/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap`. Not yet submitted to the Claude directory.
+- Since v0.2: the persona scans every function and researches the web (v0.2.0); the views filter by function (v0.3.0); use cases follow a fixed format (v0.3.1). v0.4.0: the first view is research the client picks from; one open question asks for the problem slowing them down most; the blueprint view holds only their picks and that problem (plan: `dev/docs/research-first-plan.md`).
+- Test results for every version are in `dev/evals/results.md`. v0.4.0 not yet checked in Cowork.
 - Build order steps 1 to 8 done. Open: Shahed plays the audit-firm scenario before that client sees it.
 - Library expansion runs in its own repo, Parallel79/10x-usecases (plan: `dev/docs/10x-usecases-plan.md`).
 
-Next: Shahed re-checks v0.1.2 to v0.3.1 in Cowork; pull in the expanded library when 10x-usecases exports it; directory submission.
+Next: Shahed checks v0.4.0 in Cowork; pull in the expanded library when 10x-usecases exports it; directory submission.
 
 Open decisions (Shahed): when to submit; final icon (taken once, at the first portal save), license and data handling answers; "knowledge base" or "memory bank"; whether one sign-off yes confirms every item.
 
 ## Hard rules (decided, do not reopen)
-- The interviewer is opinionated: it opens with a draft and a recommendation, asks one yes, no or pick-one question at a time, and never asks open questions like "what are your pain points".
-- Every draft item carries a label: `peer pattern`, `guess about this firm`, `confirmed` or `revised`. A peer pattern needs a real source: a library entry, or a page found today that was opened, names the firm and gives a quote. Never invent one.
+- Research first, then the client's blueprint (v0.4.0): the first view is research on what similar firms do, and the client picks from it. The blueprint holds only what they picked plus the problem slowing them down most. One open question is allowed, that problem, once; every other question is yes, no or pick-one, one at a time. The interviewer stays opinionated about where to start.
+- Every blueprint item carries a label (a use case the client picked from the research is `confirmed`): `peer pattern`, `guess about this firm`, `confirmed` or `revised`. A peer pattern needs a real source: a library entry, or a page found today that was opened, names the firm and gives a quote. Never invent one.
 - Nothing about the client is ever sent to Parallel79. Web searches use general terms only, never the client's name or anything they said.
 - Only the librarian writes to the client's 10x Wiki: plan first, a yes, confirmed items only, safe to repeat.
 - Client-facing text uses plain words. Say "knowledge base" until decided.
@@ -45,13 +45,13 @@ Open decisions (Shahed): when to submit; final icon (taken once, at the first po
   Continue with `-r <session_id>`. Read tool calls and text from the stream.
 - Test one reference alone with `--append-system-prompt "$(cat <file>)"` plus the skill folder path.
 - Stand-in servers in `dev/evals/harness/mock-10x-wiki/`: `server.mjs` (10x Wiki) and `artifact-server.mjs` (an artifact panel; `claude -p` has none).
-- View check: the HTML outside the `blueprint-data` JSON must equal the template; no internal IDs (AC-, SA-, EC-, PO-).
-- Thoroughness test: after any persona change, run the five profiles in `dev/evals/runs/thoroughness/` (`run.sh`) and grade with `python3 -I dev/evals/harness/grade_thoroughness.py dev/evals/runs/thoroughness plugin/skills/10x-roadmap/peer-patterns`. Read the briefings too; the grader checks form, not judgment.
+- View check: for both views, the HTML outside the JSON block (`research-data`, `blueprint-data`) must equal its template; no internal IDs (AC-, SA-, EC-, PO-).
+- Thoroughness test: after any persona change, run the five profiles in `dev/evals/runs/thoroughness/` (`run4.sh`) and grade with `python3 -I dev/evals/harness/grade_thoroughness.py dev/evals/runs/thoroughness plugin/skills/10x-roadmap/peer-patterns`. Read the research too; the grader checks form, not judgment.
 - Cowork can't run headless, and driving the desktop app takes over the user's screen. Ask Shahed to run it, then read the window through the accessibility tree.
 
 ## Prompt lessons
 - Ordering rules get skipped unless explicit and placed where the model is at that moment ("before any tool call, send this").
-- Caps need hard wording plus a self-check ("never more than five; the rest go to Also considered").
+- Caps need hard wording plus a self-check ("never more than 25 in all; count them, and drop the farthest fits").
 - A peer pattern drifts beyond its source unless told where the extra goes (its basis, marked as a guess).
 - Ask for a fixed format, not a list of things to mention: prose requirements get half-followed.
 - Given file tools, a model may save its output to a file. Say "return it in your reply, do not write files".
