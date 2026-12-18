@@ -55,6 +55,10 @@
   .chip.revised { color: var(--rev); background: var(--rev-bg); }
   .chip.trust { color: var(--muted); background: var(--soft); font-weight: 500; }
   .chip.new { color: #fff; background: var(--rev); }
+  .basis a { color: inherit; }
+  details.also { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+  details.also summary { cursor: pointer; font-size: 13px; font-weight: 600; }
+  details.also .team { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-right: 6px; }
   dl.pilot { display: grid; grid-template-columns: 110px 1fr; gap: 6px 12px; margin: 0; }
   dl.pilot dt { color: var(--muted); }
   dl.pilot dd { margin: 0; }
@@ -88,6 +92,7 @@
     { "id": "agents", "title": "Agents", "items": [] },
     { "id": "governance", "title": "Governance", "items": [] }
   ],
+  "also": [],
   "gaps": [],
   "pilot": { "use_case": "", "team": "", "length": "", "measure": "", "baseline": "", "owner": "", "success": "" },
   "wiki": { "state": "not_connected", "banks": 0, "pages": 0, "links": [] },
@@ -124,6 +129,8 @@
     return list;
   }
 
+  function srcLink(u) { return /^https?:\/\//.test(u || '') ? ' <a href="' + esc(u) + '" target="_blank" rel="noopener">source</a>' : ''; }
+
   function itemHtml(i) {
     var k = kind(i);
     var h = '<li><div class="row"><span class="text">' + esc(i.text) + '</span>';
@@ -131,7 +138,7 @@
     h += '<span class="chip ' + k + '">' + CHIP_TEXT[k] + '</span>';
     if (i.change) h += '<span class="chip new">' + esc(i.change) + '</span>';
     h += '</div>';
-    if (i.basis) h += '<div class="basis">' + esc(i.basis) + '</div>';
+    if (i.basis || i.url) h += '<div class="basis">' + esc(i.basis || '') + srcLink(i.url) + '</div>';
     if (i.note) h += '<div class="note">' + esc(i.note) + '</div>';
     return h + '</li>';
   }
@@ -150,7 +157,14 @@
     }
     var s = data.sections.filter(function (x) { return x.id === open; })[0] || data.sections[0];
     if (!s.items.length) return '<h2>' + esc(s.title) + '</h2><p class="empty">Drafting…</p>';
-    return '<h2>' + esc(s.title) + '</h2><ul class="items">' + s.items.map(itemHtml).join('') + '</ul>';
+    var h = '<h2>' + esc(s.title) + '</h2><ul class="items">' + s.items.map(itemHtml).join('') + '</ul>';
+    var also = data.also || [];
+    if (s.id === 'use-cases' && also.length) {
+      h += '<details class="also"><summary>Also considered: what peers do (' + also.length + ')</summary><ul class="items">' + also.map(function (a) {
+        return '<li><div class="row"><span class="text">' + (a.team ? '<span class="team">' + esc(a.team) + '</span>' : '') + esc(a.text) + '</span></div>' + ((a.basis || a.url) ? '<div class="basis">' + esc(a.basis || '') + srcLink(a.url) + '</div>' : '') + '</li>';
+      }).join('') + '</ul></details>';
+    }
+    return h;
   }
 
   var WIKI_MESSAGE = 'Set up my 10x Wiki from this blueprint.';

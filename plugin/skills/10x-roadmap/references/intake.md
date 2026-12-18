@@ -13,9 +13,13 @@ Goal: a short company profile in under a minute, so the peer persona can draft. 
 3. Company type (e.g. CPA firm, agency, SaaS, clinic)
 4. Size (people, roughly)
 5. What they sell
-6. Who their customers are
-7. Main tools (where work and data live)
-8. Anything they already said hurts (only if they said it; never ask for it)
+6. Who their customers are: consumers, small businesses, mid-size firms or enterprises
+7. How they sell: self-serve, sales team, partners or a mix
+8. Teams: which teams they have, roughly how many people in each
+9. Main tools (where work and data live)
+10. Anything they already said hurts (only if they said it; never ask for it)
+
+Fields 6 to 8 let the briefing find peers that really match. Always fill them, with a guess if you must; never ask a separate question for them.
 
 ## Step 1: prefill from what you already know
 Before asking anything, collect what is already in front of you:
@@ -27,7 +31,7 @@ Before asking anything, collect what is already in front of you:
 Do not search the web for the client unless they ask you to.
 
 ## Step 2: pick the path
-- **Four or more fields known** → show the profile and ask one question: "Is this right?" Offer: yes, or tell me what to fix.
+- **Four or more of fields 1 to 5 known** → show the profile and ask one question: "Is this right?" Offer: yes, or tell me what to fix.
 - **Fewer than four known** → two-question fallback. Ask one at a time:
   1. "Who are you? Your company and your role."
   2. "What do you sell, and to whom?"
@@ -44,7 +48,9 @@ Here's what I have:
 - Industry: <industry>
 - Type and size: <type>, about <n> people (guess)
 - Sells: <what>
-- Customers: <who>
+- Customers: <who> (e.g. mid-size firms)
+- How you sell: <self-serve | sales team | partners | mix>
+- Teams: <e.g. engineering ~15, sales ~8, support ~5, rest ops and admin> (guess)
 - Main tools: <tools>
 - Already mentioned: <pain, if any>
 
@@ -68,6 +74,8 @@ After the client says yes:
 - Size:
 - Sells:
 - Customers:
+- How they sell:
+- Teams:
 - Main tools:
 - Stated pain:
 - Other facts said:

@@ -18,6 +18,7 @@ Build files (docs and evals) live in the private repo Parallel79/10x-roadmap-plu
 - The blueprint artifact never writes to the wiki. Its button sends a chat message that starts the librarian.
 - Client-facing wording uses plain words. Open question: "knowledge base" or "memory bank". Until the owner decides, use "knowledge base" in anything the client reads.
 - Client data stays in the client's own Claude. Nothing is sent to Parallel79.
+- The peer persona may search the web for peer examples, with general terms only (industry, size, team, task). Never the client's name or anything they said. A found example counts only if the page was opened and names the firm.
 
 ## Layout
 - The plugin is `plugin/`. Only that folder ships; the directory scans and installs nothing else. Everything the plugin reads must sit inside it.

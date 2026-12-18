@@ -28,14 +28,14 @@ The blueprint appears beside the chat and updates after every answer. In Claude 
 
 ## Industries covered
 
-Draft suggestions come from published examples of firms using AI, with sources, for:
+Draft suggestions come from a built-in library of published examples, with sources, plus a fresh web search for firms that match your size, customers and way of selling. The built-in library covers:
 
 - Audit and compliance firms
 - B2B software (SaaS) companies
 - E-commerce and product distributors
 - Employee handbook, onboarding and policies (used for every company)
 
-For other industries the plugin still works, but more of the draft starts as guesses for you to confirm.
+For other industries it relies on the web search, so more of the draft may start as guesses for you to confirm. Every example links to its source.
 
 ## Optional: set up your 10x Wiki
 
@@ -43,7 +43,9 @@ If you have the 10x Wiki connector, the plugin can set up a starting structure f
 
 ## Your data
 
-Everything runs inside your own Claude. The plugin has no server and sends nothing to Parallel79 or anyone else. The only place it writes outside the chat is your own 10x Wiki, through your connector, and only after you say yes.
+Everything runs inside your own Claude. The plugin has no server and sends nothing to Parallel79 or anyone else.
+
+If your Claude can search the web, the plugin uses it to find examples from similar firms. Searches use general terms only, such as your industry, size and team ("B2B SaaS 50 employees AI customer support"), never your company name or anything you told it. The only place it writes outside the chat is your own 10x Wiki, through your connector, and only after you say yes.
 
 ## License
 

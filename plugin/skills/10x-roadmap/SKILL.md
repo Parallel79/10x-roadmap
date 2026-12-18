@@ -7,9 +7,9 @@ description: Build an AI blueprint for a company. Runs a short intake, briefs fr
 
 Run the chain in order. Do not skip a step. Do not open with a blank canvas.
 
-1. **Intake.** Follow [references/intake.md](references/intake.md). Industry, company type and size, what they sell, customers, main tools. Under a minute.
+1. **Intake.** Follow [references/intake.md](references/intake.md). Industry, company type and size, what they sell, customers, how they sell, teams, main tools. Under a minute.
 2. **Tell the client what happens next.** The briefing takes a few minutes, so say so before you start. See "While you build the draft" below.
-3. **Briefing.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It returns a draft blueprint with every item labelled and sourced. The client does not see the briefing.
+3. **Briefing.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It scans every team, checks the peer library and researches the web, and returns a draft blueprint with every item labelled and sourced. The client does not see the briefing.
 4. **Interview.** Follow [references/interviewer.md](references/interviewer.md). Show the draft first. Then ask one yes, no or pick-one question at a time, most likely wrong first.
 5. **Close.** Recommend one first pilot with a measure, list the open gaps, and offer the wiki setup if the 10x Wiki connector is connected.
 6. **Librarian.** Only after sign-off and only on a yes. Follow [references/librarian.md](references/librarian.md).
@@ -20,11 +20,11 @@ Every path in this skill and its reference files is relative to this skill's fol
 When the client confirms the intake, your reply must open with this message, written as text before your first tool call in that turn. Reading files first and talking later is a failure: the client would wait minutes in silence. Use this shape, in your own words:
 
 > Thanks, that's enough to start. Here's what happens next. It takes a few minutes.
-> 1. I look at what firms like yours (name their industry) already do with AI, from published examples.
+> 1. I go through each team in a company like yours and look up what similar firms (name their industry and size) already do with AI, from published examples and a fresh web search.
 > 2. I draft your blueprint: use cases, people and roles, systems and data, knowledge base, AI agents and governance, plus one recommended first pilot.
 > 3. I show you the draft and we check it together, one quick question at a time. You correct anything I got wrong.
 
-Then, while you work, post one short line of text right before the tool calls of each stage, e.g. "Reading examples from e-commerce and distribution firms…", "Checking how firms handle the handbook, onboarding and policies…", "Drafting your blueprint…", "Picking the first pilot…". One line each, no more than four in all.
+Then, while you work, post one short line of text right before the tool calls of each stage, e.g. "Reading examples from software companies…", "Searching for what 20 to 100 person SaaS firms do in sales and support…", "Checking the sources…", "Drafting your blueprint…", "Picking the first pilot…". One line each, no more than six in all.
 
 Never name files, folders, peer-pattern IDs or "the briefing". Never show draft items in these lines; the draft comes all at once with the interviewer's first message.
 
@@ -41,12 +41,14 @@ The client sees the blueprint beside the chat, built from [blueprint-view.html](
 - `signed_off`: `true` only after the client signs off.
 - `question`: the question you just asked. `text`, `options` (the choices, as written in chat), `tests` (which item it checks, plain words). Keep it in sync with the chat.
 - `sections`: always these six, in this order, with these ids: `use-cases`, `people`, `systems`, `knowledge`, `agents`, `governance`. Each item:
-  - `text`: the item, one plain sentence.
+  - `text`: the item, one or two plain sentences. For a use case: the task, who checks it, the data it works from.
   - `label`: `peer pattern`, `guess`, `confirmed` or `revised`. Same as in chat.
   - `basis`: for a peer pattern, the firm and why it fits ("Linford & Co., a SOC 2 firm, does this"). For a guess, what you inferred from. For confirmed or revised, what the client said. No internal IDs like AC-01.
+  - `url`: the source link for a peer pattern, library or found today. Shown as a "source" link.
   - `trust` (agents only): `suggests`, `drafts`, `acts with approval` or `acts alone`.
   - `note` (revised only): one line, what changed and why.
   - `change`: `new` or `changed` if this answer added or changed the item; remove it on the next update.
+- `also`: the briefing's "Also considered" list: `{ "team", "text", "basis", "url" }`. Shown folded under use cases.
 - `gaps`: list of `{ "text", "owner" }`, plus `change` as above.
 - `pilot`: `use_case`, `team`, `length`, `measure`, `baseline`, `owner`, `success`. Leave a field `""` until it is settled. Add `"change": "changed"` when it changes.
 - `wiki.state`: `not_connected` if the 10x Wiki connector is not available; `connected` if it is; `done` after the librarian reports. `banks` and `pages`: how many folders and starter pages the setup would create, from confirmed items. `links` (done only): list of `{ "title", "url" }`.
