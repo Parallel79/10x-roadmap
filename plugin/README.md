@@ -22,7 +22,7 @@ In Claude Code:
 
 ## Use
 
-Ask Claude: "Build my AI blueprint." or "Where should AI start in our company?"
+Type `/10x-roadmap`, or ask Claude: "Build my AI blueprint." or "Where should AI start in our company?"
 
 The blueprint appears beside the chat and updates after every answer. In Claude Code it is saved as `blueprint.html` in your working folder.
 

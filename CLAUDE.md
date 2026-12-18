@@ -10,7 +10,7 @@ Build files (docs and evals) live in the private repo Parallel79/10x-roadmap-plu
 ## Hard rules (decided, do not reopen)
 - The interviewer is opinionated, not exploratory. It opens with a draft and a recommendation. It never starts on a blank canvas and never asks standing questions like "what are your pain points".
 - Questions are yes, no or pick-one, one at a time. The interviewer takes challenges and revises out loud.
-- Every draft item carries a label: `peer pattern`, `guess about this firm`, `confirmed` or `revised`. A peer pattern needs a real source in `plugin/skills/blueprint/peer-patterns/`. Never invent one.
+- Every draft item carries a label: `peer pattern`, `guess about this firm`, `confirmed` or `revised`. A peer pattern needs a real source in `plugin/skills/10x-roadmap/peer-patterns/`. Never invent one.
 - With almost nothing known, fall back to two questions: who you are and what you sell.
 - Agent chain: intake, peer persona, briefing, interviewer, then librarian after sign-off.
 - Blueprint has six sections: use cases, people and roles, systems and data, knowledge base, agents on a trust ladder (suggests, drafts, acts with approval, acts alone), governance. Plus gaps and one recommended first pilot with a measure.
@@ -21,7 +21,7 @@ Build files (docs and evals) live in the private repo Parallel79/10x-roadmap-plu
 
 ## Layout
 - The plugin is `plugin/`. Only that folder ships; the directory scans and installs nothing else. Everything the plugin reads must sit inside it.
-- The agents (intake, peer persona, interviewer, librarian) are reference files in `plugin/skills/blueprint/references/`, read by the skill in the main conversation. Not `agents/`: claude.ai chat ignores plugin agents, and three of the four talk to the client.
+- The agents (intake, peer persona, interviewer, librarian) are reference files in `plugin/skills/10x-roadmap/references/`, read by the skill in the main conversation. Not `agents/`: claude.ai chat ignores plugin agents, and three of the four talk to the client.
 - This repo is public. Client names and client data go only in `dev/` (private), never in this repo. Commit build files from inside `dev/`.
 - Check with `claude plugin validate . && claude plugin validate plugin --strict` before every commit that touches `plugin/`.
 

@@ -11,10 +11,10 @@ Source repo for the **AI Blueprint Builder** Claude plugin. The plugin itself, a
 ## Layout
 - `plugin/` the plugin. Only this folder ships.
   - `.claude-plugin/plugin.json` manifest
-  - `skills/blueprint/SKILL.md` entry skill: runs the chain end to end
-  - `skills/blueprint/references/` intake, peer persona, interviewer, librarian
-  - `skills/blueprint/peer-patterns/` what firms in an industry already do, with sources
-  - `skills/blueprint/blueprint-view.html` the blueprint view template
+  - `skills/10x-roadmap/SKILL.md` entry skill: runs the chain end to end
+  - `skills/10x-roadmap/references/` intake, peer persona, interviewer, librarian
+  - `skills/10x-roadmap/peer-patterns/` what firms in an industry already do, with sources
+  - `skills/10x-roadmap/blueprint-view.html` the blueprint view template
 - `.claude-plugin/marketplace.json` lets people install from this repo
 
 Build files (build order, decisions, test companies, results) are in a separate private repo.
