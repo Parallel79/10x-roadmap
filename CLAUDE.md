@@ -9,10 +9,12 @@ Build files live in the private repo Parallel79/10x-roadmap-plugin-dev, cloned i
 
 ## Where we are (18 Dec 2026)
 - v0.3.1 is public and installable (`/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap`). Not yet submitted to the Claude directory.
+- Since v0.2: the briefing scans every function and researches the web (v0.2.0); the view filters use cases and the knowledge base by function (v0.3.0); use cases follow a fixed five-part format (v0.3.1).
+- Thoroughness test: all five scenarios pass at v0.3.1 (`dev/evals/results.md`). Not yet re-checked in Cowork.
 - Build order steps 1 to 8 done. Open: Shahed plays the audit-firm scenario before that client sees it.
 - Library expansion runs in its own repo, Parallel79/10x-usecases (plan: `dev/docs/10x-usecases-plan.md`).
 
-Next: Shahed re-checks v0.1.2 to v0.3.1 in Cowork; pull in the expanded library; directory submission. Rerun the thoroughness test (`dev/evals/harness/grade_thoroughness.py`) after any persona change.
+Next: Shahed re-checks v0.1.2 to v0.3.1 in Cowork; pull in the expanded library when 10x-usecases exports it; directory submission.
 
 Open decisions (Shahed): when to submit; final icon (taken once, at the first portal save), license and data handling answers; "knowledge base" or "memory bank"; whether one sign-off yes confirms every item.
 
@@ -44,12 +46,15 @@ Open decisions (Shahed): when to submit; final icon (taken once, at the first po
 - Test one reference alone with `--append-system-prompt "$(cat <file>)"` plus the skill folder path.
 - Stand-in servers in `dev/evals/harness/mock-10x-wiki/`: `server.mjs` (10x Wiki) and `artifact-server.mjs` (an artifact panel; `claude -p` has none).
 - View check: the HTML outside the `blueprint-data` JSON must equal the template; no internal IDs (AC-, SA-, EC-, PO-).
+- Thoroughness test: after any persona change, run the five profiles in `dev/evals/runs/thoroughness/` (`run.sh`) and grade with `python3 -I dev/evals/harness/grade_thoroughness.py dev/evals/runs/thoroughness plugin/skills/10x-roadmap/peer-patterns`. Read the briefings too; the grader checks form, not judgment.
 - Cowork can't run headless, and driving the desktop app takes over the user's screen. Ask Shahed to run it, then read the window through the accessibility tree.
 
 ## Prompt lessons
 - Ordering rules get skipped unless explicit and placed where the model is at that moment ("before any tool call, send this").
 - Caps need hard wording plus a self-check ("never more than five; the rest go to Also considered").
-- A peer pattern drifts beyond its source unless told to split: the covered part is the pattern, the extra is a guess.
+- A peer pattern drifts beyond its source unless told where the extra goes (its basis, marked as a guess).
+- Ask for a fixed format, not a list of things to mention: prose requirements get half-followed.
+- Given file tools, a model may save its output to a file. Say "return it in your reply, do not write files".
 
 ## Style
 Plain language. No filler. Direct.
