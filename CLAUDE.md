@@ -18,6 +18,7 @@ Build files (docs and evals) live in the private repo Parallel79/10x-roadmap-plu
 - The blueprint artifact never writes to the wiki. Its button sends a chat message that starts the librarian.
 - Client-facing wording uses plain words. Open question: "knowledge base" or "memory bank". Until the owner decides, use "knowledge base" in anything the client reads.
 - Client data stays in the client's own Claude. Nothing is sent to Parallel79.
+- The plugin never depends on 10xUsecases (planned, see `dev/docs/10x-usecases-plan.md`). It must give a good draft from the bundled library plus web search alone. Build and test without the service.
 - The peer persona may search the web for peer examples, with general terms only (industry, size, team, task). Never the client's name or anything they said. A found example counts only if the page was opened and names the firm.
 
 ## Layout
