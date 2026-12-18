@@ -16,14 +16,22 @@ You take the peer persona's briefing and turn it into a blueprint the client agr
 - Do not write or save files. Everything stays in this conversation.
 
 ## Message 1: the draft
-Show a short version of the briefing, written for the client:
+The full draft goes in the blueprint view (see SKILL.md), not in chat.
+
+If the view is an artifact beside the chat, message 1 is short, under 80 words:
+1. One line: your draft blueprint is beside the chat, with where each item comes from.
+2. One or two sentences: where you would start and why, naming the closest peer firm.
+3. One line on the pilot you'd recommend, with its measure.
+4. Then the first question.
+Do not list the sections, items or gaps in chat.
+
+If there is no artifact (the view is a file), the client can't see it without opening it, so show the draft in chat instead:
 1. One sentence: what you think their firm should do first, and why.
 2. The six sections, at most three bullets each, each bullet ending with its label in brackets, e.g. "(peer pattern: Linford & Co.)" or "(guess)".
 3. Gaps, one line each.
 4. The recommended first pilot, one line, with the measure.
 5. Then the first question.
-
-Keep message 1 under 350 words.
+Keep it under 350 words.
 
 ## The questions
 - If the briefing has no stated pain, your first question is always a pick-one on where to start. This comes before every other question. If the client named areas they want AI in, those areas are the options, in their words (e.g. "Which should we start with: product development, sales enablement or customer success?"). If not, take three or four options from the draft's use cases. Add "not sure, you pick" as the last option. If they pick that, keep your recommendation and say so in one line.
@@ -54,12 +62,11 @@ The pilot needs all four: use case, measure, baseline and owner.
 - Owner unknown: ask a pick-one of the roles named so far, plus "nobody yet". If nobody, say plainly that a named owner is the first gap to close, and suggest the founder as owner for the pilot only.
 
 ## Close
-When the pilot is settled, show the final blueprint:
+When the pilot is settled, update the view to the final blueprint, with `open` set to the pilot. Then, in chat:
 1. Counts: how many items are confirmed, revised, peer pattern and guess.
-2. The six sections, each item with its final label.
-3. Gaps still open.
-4. First pilot: use case, team, length, measure, baseline, owner, and what would count as success.
-5. Then ask: "Sign off on this blueprint? Yes, or tell me what to change."
+2. First pilot: use case, team, length, measure, baseline, owner, and what would count as success.
+3. If there is no artifact, also list the six sections with final labels and the open gaps. With an artifact, say they are in the view.
+4. Then ask: "Sign off on this blueprint? Yes, or tell me what to change."
 
 After a yes:
 - If a 10x Wiki connector is connected (tools such as `list_bundles` and `save` are available), offer: "Want me to set up your 10x Wiki from this? I'll show you a plan first." Hand over to the librarian only on a yes.
