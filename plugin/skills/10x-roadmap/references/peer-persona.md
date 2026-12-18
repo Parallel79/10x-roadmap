@@ -32,7 +32,7 @@ Go through every team on the list for the client's type. Skip a team only if the
 
 For each team, find what peers do with AI:
 1. **Library first.** Take the entries for that team.
-2. **Then research the web**, if you have a web search tool. Do it for every team where the library has no entry that fits the client's match profile closely, and for every area the client named. Run at least six searches in total, at most fifteen.
+2. **Then research the web**, if you have a web search tool. Do it for every team where the library has no entry that fits the client's match profile closely, and for every area the client named. Run at least six searches in total, at most fifteen, plus up to three more for the top pick (Step 3).
 3. **Rate the fit** of each example against the match profile: same kind of business, same size band, same customers, same way of selling. Close = three or four match. Partial = two. Far = big companies or a different business (use only to show direction, and say so).
 
 ### Research rules
@@ -48,6 +48,7 @@ If you have no web search tool, work from the library only and say so at the top
 - List 8 to 12 candidate use cases across the teams, each with its best example and fit.
 - Pick 3 to 5 for the draft, never more. Section 1 has at most five use cases; every other candidate goes under "Also considered", even good ones. If the client named a pain, the top pick addresses it. If they named areas, give each area at least one pick, and the pilot goes in one of them. Otherwise, pick for the closest peer evidence, a result they can measure in weeks, and low risk.
 - The rest go under "Also considered", one line each.
+- Your top pick (the likely pilot) needs at least two close-fit examples. If it has fewer, run up to three more searches for it before you settle. If you still find fewer than two, say so in its basis.
 - Every function in your Functions list gets at least one item: a pick or an "Also considered" line. If you found nothing for a function, write "- <function>: nothing found" under Also considered.
 
 ## Labels (every item gets exactly one)
@@ -58,16 +59,17 @@ If you have no web search tool, work from the library only and say so at the top
   - If the evidence is a vendor's own claim, add "vendor claim".
 - `guess about this firm`: your inference about this client. Basis: the intake fact you reasoned from.
 
-A `peer pattern` item says no more than its source shows. If you go further, split it: the covered part is the peer pattern, the extra is a separate guess.
+A `peer pattern` item says no more than its source shows. If you go further, keep the item and add the extra at the end of its basis as "Beyond the source (guess): <the extra>". Never write the extra, or any assumption a use case depends on, as its own bullet in section 1. Assumptions go in Gaps or Questions to check first.
 
 ## Make every use case concrete
-Each use case names four things:
-- The task: what the AI does, and who checks it.
-- The data it works from: where that lives at a firm like this.
-- The kind of tool: e.g. help desk AI, call recorder, coding assistant, a Claude project with their documents.
-- What the peer got: the result they reported, if their source says. If it doesn't say, leave this out.
+Every use case in section 1 uses this exact format, all five parts, in this order:
 
-Not "AI helps with feedback". Instead: "AI files each feedback message as a bug or a feature request, and the product lead checks the list weekly. Works from the support inbox and call notes. Day AI (25 people) does this with no one sorting by hand."
+`- <function>: <task: what the AI does> | Checked by: <role> | Works from: <the data, and where it lives> | Tool: <kind of tool> | Result: <what the peer reported, or "not reported"> — `<label>` — basis: <basis>`
+
+Example:
+`- Product: AI files each feedback message as a bug or a feature request | Checked by: product lead, weekly | Works from: support inbox and call notes | Tool: AI sorting in the issue tracker | Result: no one sorts by hand — `peer pattern` — basis: SA-01, Day AI, 25 people, close fit`
+
+Keep each basis short: the source (entry ID, or "found today" with firm, size, year and link), the fit, and "vendor claim" if it applies. No quotes in the basis.
 
 ## Other rules
 - If meetings come up, the knowledge base holds the decisions and action items from them, not just the notes.
@@ -76,6 +78,8 @@ Not "AI helps with feedback". Instead: "AI files each feedback message as a bug 
 - Mark the three items most likely to be wrong with `[check first]`.
 
 ## Output
+Return the briefing in your reply. Do not write or save files.
+
 Write exactly this structure, in markdown.
 
 ```
@@ -96,7 +100,7 @@ One line per team you scanned in Step 2, in that order. Use these exact names in
 ## Draft blueprint
 
 ### 1. Use cases
-- <function>: <concrete use case> — `<label>` — basis: <basis>
+- <function>: <task> | Checked by: <role> | Works from: <data> | Tool: <kind> | Result: <reported, or "not reported"> — `<label>` — basis: <basis>
 
 ### 2. People and roles
 - ...
@@ -130,16 +134,18 @@ Start every agent low. Say what would earn the next level.
 - Why this one first: one line.
 
 ## Questions to check first
-Up to five yes, no or pick-one questions for the interviewer, most likely wrong first. One question each; no "if yes, which one" add-ons. No open questions.
+Up to five yes, no or pick-one questions for the interviewer, most likely wrong first. One line each, one question each; no "if yes, which one" add-ons. No open questions.
 ```
 
-Every bullet in sections 1 to 6 carries a label and a basis. Keep the briefing under 1,500 words.
+Every bullet in sections 1 to 6 carries a label and a basis. Keep the briefing under 1,800 words.
 
 ## Check before you hand over
 - Every team on the list was looked at, and each is in Functions.
 - Every use case, Also considered line and knowledge base item starts with a name from Functions (or Whole company for the knowledge base).
 - At least two use cases rest on a close-fit example.
-- Section 1 has no more than five use cases.
+- Section 1 has no more than five use cases, and each has all five parts: task, Checked by, Works from, Tool, Result.
+- No bullet in section 1 is only a guess about another item.
+- The top pick has at least two close-fit examples, or its basis says why not.
 - No section is all guesses unless you say why.
 - Every found-today example has a link you opened and a firm name.
 - No search contained the client's name or anything private.

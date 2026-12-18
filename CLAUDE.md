@@ -8,13 +8,13 @@ Build files live in the private repo Parallel79/10x-roadmap-plugin-dev, cloned i
 - `dev/evals/results.md`: every test run, failures included, and what it taught.
 
 ## Where we are (18 Dec 2026)
-- v0.2.1 is public and installable (`/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap`). Not yet submitted to the Claude directory.
+- v0.3.1 is public and installable (`/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap`). Not yet submitted to the Claude directory.
 - Build order steps 1 to 8 done. Open: Shahed plays the audit-firm scenario before that client sees it.
 - Library expansion runs in its own repo, Parallel79/10x-usecases (plan: `dev/docs/10x-usecases-plan.md`).
 
-Next: Shahed re-checks v0.1.2 to v0.2.1 in Cowork; a thoroughness test across all scenarios; pull in the expanded library; directory submission.
+Next: Shahed re-checks v0.1.2 to v0.3.1 in Cowork; pull in the expanded library; directory submission. Rerun the thoroughness test (`dev/evals/harness/grade_thoroughness.py`) after any persona change.
 
-Open decisions (Shahed): when to submit; final icon (taken once, at the first portal save), license and data handling answers; "knowledge base" or "memory bank"; whether one sign-off yes confirms every item; briefings run long.
+Open decisions (Shahed): when to submit; final icon (taken once, at the first portal save), license and data handling answers; "knowledge base" or "memory bank"; whether one sign-off yes confirms every item.
 
 ## Hard rules (decided, do not reopen)
 - The interviewer is opinionated: it opens with a draft and a recommendation, asks one yes, no or pick-one question at a time, and never asks open questions like "what are your pain points".
