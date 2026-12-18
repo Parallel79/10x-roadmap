@@ -12,8 +12,9 @@ Source repo for the **10xRoadmap** Claude plugin. The plugin itself, and its use
 - `plugin/` the plugin. Only this folder ships.
   - `.claude-plugin/plugin.json` manifest
   - `skills/10x-roadmap/SKILL.md` entry skill: runs the chain end to end
-  - `skills/10x-roadmap/references/` intake, peer persona, interviewer, librarian
+  - `skills/10x-roadmap/references/` intake, peer persona (research), interviewer, librarian
   - `skills/10x-roadmap/peer-patterns/` what firms in an industry already do, with sources
+  - `skills/10x-roadmap/research-view.html` the research view template (pick use cases)
   - `skills/10x-roadmap/blueprint-view.html` the blueprint view template
 - `.claude-plugin/marketplace.json` lets people install from this repo
 

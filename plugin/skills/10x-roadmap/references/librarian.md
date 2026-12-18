@@ -24,7 +24,7 @@ Call `list_bundles`. Keep the memory banks where the client's role is contributo
 
 ## Step 2: build the plan
 In the chosen memory bank, plan these pages:
-- `memory/ai-blueprint/blueprint.md`: the signed-off blueprint. The six sections with their confirmed and revised items, the gaps, the first pilot. One line saying how many unconfirmed items were left out.
+- `memory/ai-blueprint/blueprint.md`: the signed-off blueprint. First the problem it starts from, in the client's words. Then the six sections with their confirmed and revised items, the gaps, the first pilot. One line saying how many unconfirmed items were left out.
 - `memory/ai-blueprint/first-pilot.md`: use case, team, length, measure, baseline, owner, success, and an empty "Weekly notes" heading.
 - One starter page for each confirmed or revised Knowledge base item: `memory/<short-name>/overview.md`. It says what belongs there and who owns it, with empty headings to fill in. Write only what the blueprint says. Never invent rules, numbers or names.
 

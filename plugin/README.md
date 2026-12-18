@@ -2,7 +2,12 @@
 
 Find out where AI should start in your company, in one short conversation.
 
-Most AI planning starts with a blank page and a list of questions. This plugin starts with a draft. It asks who you are and what you sell, then shows a first version of your AI blueprint based on what similar firms already do. You correct it one quick question at a time: yes, no, or pick one. When you push back, it changes the draft and tells you what changed.
+Most AI planning starts with a long list of ideas. This plugin starts with the problem that is slowing you down most.
+
+1. It asks who you are and what you sell.
+2. It researches what similar firms already do with AI, function by function, with a source for each example, and shows it to you.
+3. You tick the examples that fit you and add them to your blueprint, and you tell it the one problem you most want fixed.
+4. It builds your blueprint from those, then checks it with you one quick question at a time: yes, no, or pick one. When you push back, it changes the blueprint and tells you what changed.
 
 You end with:
 
@@ -10,7 +15,7 @@ You end with:
 - **The gaps** still to close, each with an owner.
 - **One recommended first pilot,** with a team, a length, a measure, a starting baseline and an owner.
 
-The blueprint lists the functions that matter for a firm in your industry, such as sales, support or fieldwork. Pick one to see only its use cases and knowledge base.
+The research and the blueprint both list the functions that matter for a firm in your industry, such as sales, support or fieldwork. Pick one to see only its use cases and knowledge base.
 
 Every item says where it came from: what a similar firm does (with the firm named), a guess about your company, or something you confirmed or changed.
 
@@ -26,18 +31,18 @@ In Claude Code:
 
 Type `/10x-roadmap`, or ask Claude: "Build my AI blueprint." or "Where should AI start in our company?"
 
-The blueprint appears beside the chat and updates after every answer. In Claude Code it is saved as `blueprint.html` in your working folder.
+The research and your blueprint appear beside the chat, and the blueprint updates after every answer. In Claude Code they are saved as `research.html` and `blueprint.html` in your working folder, and you pick from the research by number in the chat.
 
 ## Industries covered
 
-Draft suggestions come from a built-in library of published examples, with sources, plus a fresh web search for firms that match your size, customers and way of selling. The built-in library covers:
+The research comes from a built-in library of published examples, with sources, plus a fresh web search for firms that match your size, customers and way of selling. The built-in library covers:
 
 - Audit and compliance firms
 - B2B software (SaaS) companies
 - E-commerce and product distributors
 - Employee handbook, onboarding and policies (used for every company)
 
-For other industries it relies on the web search, so more of the draft may start as guesses for you to confirm. Every example links to its source.
+For other industries it relies on the web search, so the research may be thinner. Every example links to its source.
 
 ## Optional: set up your 10x Wiki
 

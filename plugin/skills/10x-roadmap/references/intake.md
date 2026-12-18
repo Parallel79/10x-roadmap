@@ -5,7 +5,7 @@ description: Collects industry, company type and size, what they sell, customers
 
 # Intake
 
-Goal: a short company profile in under a minute, so the peer persona can draft. The client should answer at most three short messages.
+Goal: a short company profile in under a minute, so the peer persona can research firms like theirs. The client should answer at most three short messages.
 
 ## Fields
 1. Company name
@@ -19,7 +19,7 @@ Goal: a short company profile in under a minute, so the peer persona can draft. 
 9. Main tools (where work and data live)
 10. Anything they already said hurts (only if they said it; never ask for it)
 
-Fields 6 to 8 let the briefing find peers that really match. Always fill them, with a guess if you must; never ask a separate question for them.
+Fields 6 to 8 let the research find peers that really match. Always fill them, with a guess if you must; never ask a separate question for them.
 
 ## Step 1: prefill from what you already know
 Before asking anything, collect what is already in front of you:
@@ -63,8 +63,8 @@ Write "unknown" for a field you can't guess. Don't pad.
 Do not write or save files. Everything stays in this conversation.
 
 After the client says yes:
-1. Before any tool call, reply with the "what happens next" message from "While you build the draft" in SKILL.md.
-2. Then go on to the briefing with the profile in this form. The client already confirmed it, so do not show it again:
+1. Before any tool call, reply with the "what happens next" message from "While you research" in SKILL.md.
+2. Then go on to the research with the profile in this form. The client already confirmed it, so do not show it again:
 
 ```
 # Intake profile

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What companies like yours do with AI</title>
+<style>
+  :root {
+    --ink: #1d1d1f; --muted: #6b6b70; --line: #e4e4e7; --bg: #ffffff; --soft: #f6f6f7;
+    --accent: #2563eb; --accent-bg: #e8effd; --close: #15803d; --close-bg: #e6f4ea;
+    --partial: #b45309; --partial-bg: #fdf2e3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ececef; --muted: #a1a1aa; --line: #34343a; --bg: #18181b; --soft: #222226;
+      --accent: #7aa2f7; --accent-bg: #1e2a44; --close: #6fcf8d; --close-bg: #17321f;
+      --partial: #f0b45c; --partial-bg: #3a2c17;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); padding-bottom: 80px; }
+  header { padding: 16px 20px 12px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 18px; margin: 0 0 2px; }
+  .sub { color: var(--muted); font-size: 12px; }
+  .intro { margin: 8px 0 0; font-size: 13px; }
+  .advice { margin: 12px 20px 0; padding: 12px 14px; border: 1px solid var(--accent); border-radius: 10px; background: var(--accent-bg); font-size: 13px; }
+  .advice b { color: var(--accent); }
+  .fbar { padding: 12px 20px 10px; border-bottom: 1px solid var(--line); }
+  .fbar .k { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+  .fchips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .fchips button { font: inherit; font-size: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+  .fchips button:hover { background: var(--soft); }
+  .fchips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .fchips button .n { opacity: .6; margin-left: 4px; }
+  .fbasis { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  main { padding: 4px 20px 24px; }
+  h2.group { display: flex; justify-content: space-between; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 18px 0 2px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+  ul.items { list-style: none; padding: 0; margin: 0; }
+  ul.items li { border-bottom: 1px solid var(--line); }
+  ul.items li:last-child { border-bottom: 0; }
+  label.card { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; padding: 10px 0; cursor: pointer; }
+  label.card.taken { cursor: default; }
+  label.card input { margin: 3px 0 0; width: 16px; height: 16px; accent-color: var(--accent); }
+  .row { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .title { font-weight: 600; flex: 1 1 200px; min-width: 0; }
+  .num { color: var(--muted); font-weight: 400; margin-right: 4px; }
+  .task { margin-top: 2px; overflow-wrap: anywhere; }
+  .facts { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 1px 10px; margin-top: 5px; font-size: 12px; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; overflow-wrap: anywhere; }
+  .basis { color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .basis a { color: inherit; }
+  .chip { font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
+  .chip.close { color: var(--close); background: var(--close-bg); }
+  .chip.partial { color: var(--partial); background: var(--partial-bg); }
+  .chip.far { color: var(--muted); background: var(--soft); }
+  .chip.taken { color: var(--accent); background: var(--accent-bg); }
+  .empty { color: var(--muted); padding: 8px 0; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 10px 20px; border-top: 1px solid var(--line); background: var(--bg); }
+  .bar .msg { font-size: 12px; color: var(--muted); flex: 1 1 200px; overflow-wrap: anywhere; }
+  .bar button { font: inherit; font-weight: 600; padding: 7px 14px; border-radius: 8px; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; }
+  .bar button:disabled { opacity: .4; cursor: not-allowed; }
+  .bar textarea { width: 100%; font: inherit; font-size: 12px; margin-top: 6px; }
+</style>
+</head>
+<body>
+<!-- The model edits only the JSON in this block. Field guide: SKILL.md in this folder -->
+<script type="application/json" id="research-data">
+{
+  "company": "Company name",
+  "industry": "Industry",
+  "profile": "Size, customers, how they sell",
+  "updated": "2026-12-18",
+  "research": "How the research was done",
+  "functions": [],
+  "focus": "",
+  "items": []
+}
+</script>
+<div id="app"></div>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById('research-data').textContent);
+  var FIT = { close: 'close fit', partial: 'partial fit', far: 'direction only' };
+  var functions = (data.functions || []).map(function (f) { return typeof f === 'string' ? { name: f } : f; }).filter(function (f) { return f && f.name; });
+  var items = data.items || [];
+  var top = items.reduce(function (m, it) { return Math.max(m, Number(it.n) || 0); }, 0);
+  items.forEach(function (it) { if (it.n == null || it.n === '') it.n = ++top; });
+  var focus = norm(data.focus);
+  if (focus && !functions.some(function (f) { return norm(f.name) === focus; })) focus = '';
+  var picked = {};
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function norm(s) { return String(s == null ? '' : s).trim().toLowerCase(); }
+  function fnOf(it) { return norm(it['function']); }
+  function known(f) { return functions.some(function (x) { return norm(x.name) === f; }); }
+  function fit(it) { var f = norm(it.fit); return FIT[f] ? f : 'far'; }
+  function srcLink(u) { return /^https?:\/\//.test(u || '') ? ' <a href="' + esc(u) + '" target="_blank" rel="noopener">source</a>' : ''; }
+
+  function cardHtml(it) {
+    var taken = !!it.in_blueprint;
+    var h = '<li><label class="card' + (taken ? ' taken' : '') + '"><input type="checkbox" data-n="' + esc(it.n) + '"' + (taken ? ' checked disabled' : (picked[it.n] ? ' checked' : '')) + '>';
+    h += '<div><div class="row"><span class="title"><span class="num">' + esc(it.n) + '.</span>' + esc(it.title || it.text) + '</span>';
+    h += taken ? '<span class="chip taken">in your blueprint</span>' : '';
+    h += '<span class="chip ' + fit(it) + '">' + FIT[fit(it)] + '</span></div>';
+    if (it.title && it.text) h += '<div class="task">' + esc(it.text) + '</div>';
+    var facts = [['Checked by', it.checked_by], ['Works from', it.works_from], ['Tool', it.tool], ['Result', it.result]].filter(function (f) { return f[1]; });
+    if (facts.length) h += '<dl class="facts">' + facts.map(function (f) { return '<dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>';
+    if (it.basis || it.url) h += '<div class="basis">' + esc(it.basis || '') + srcLink(it.url) + '</div>';
+    return h + '</div></label></li>';
+  }
+
+  function groupsHtml() {
+    var h = '';
+    var list = functions.filter(function (f) { return !focus || norm(f.name) === focus; }).map(function (f) {
+      return { name: f.name, items: items.filter(function (it) { return fnOf(it) === norm(f.name); }) };
+    });
+    var other = items.filter(function (it) { return !known(fnOf(it)); });
+    if (other.length && !focus) list.push({ name: 'Other', items: other });
+    list.forEach(function (g) {
+      h += '<h2 class="group"><span>' + esc(g.name) + '</span><span>' + g.items.length + '</span></h2>';
+      h += g.items.length ? '<ul class="items">' + g.items.map(cardHtml).join('') + '</ul>' : '<p class="empty">Looked at. No published example found.</p>';
+    });
+    return h || '<p class="empty">Researching…</p>';
+  }
+
+  function fbarHtml() {
+    if (!functions.length) return '';
+    var all = '<button data-fn="" aria-pressed="' + !focus + '">All functions<span class="n">' + items.length + '</span></button>';
+    var chips = functions.map(function (f) { var key = norm(f.name); var n = items.filter(function (it) { return fnOf(it) === key; }).length; return '<button data-fn="' + esc(key) + '" aria-pressed="' + (key === focus) + '">' + esc(f.name) + '<span class="n">' + n + '</span></button>'; }).join('');
+    var sel = focus ? functions.filter(function (f) { return norm(f.name) === focus; })[0] : null;
+    return '<div class="fbar"><div class="k">Functions' + (data.industry ? ' in ' + esc(data.industry) : '') + '</div><div class="fchips">' + all + chips + '</div>' + (sel && sel.basis ? '<div class="fbasis">' + esc(sel.basis) + '</div>' : '') + '</div>';
+  }
+
+  function chosen() { return items.filter(function (it) { return picked[it.n] && !it.in_blueprint; }); }
+  function message() { return 'Add to my blueprint: ' + chosen().map(function (it) { return '#' + it.n + ' ' + (it.title || it.text); }).join('; ') + '.'; }
+
+  function barHtml() {
+    var n = chosen().length;
+    var inBp = items.filter(function (it) { return it.in_blueprint; }).length;
+    var note = n ? n + ' selected.' : 'Tick the use cases you want to keep.';
+    if (inBp) note += ' ' + inBp + ' already in your blueprint.';
+    return '<div class="bar"><div class="msg" id="bar-msg">' + note + '</div><button id="add"' + (n ? '' : ' disabled') + '>Add ' + (n || '') + ' to my blueprint</button></div>';
+  }
+
+  function render() {
+    document.getElementById('app').innerHTML =
+      '<header><h1>What companies like ' + esc(data.company) + ' do with AI</h1>' +
+      '<div class="sub">Research · ' + esc(data.industry) + (data.profile ? ', ' + esc(data.profile) : '') + ' · updated ' + esc(data.updated) + (data.research ? ' · ' + esc(data.research) : '') + '</div>' +
+      '<p class="intro">' + items.length + ' use cases that similar firms run today, each with its source. This is research, not your plan: tick the ones that fit you and add them to your blueprint.</p></header>' +
+      '<div class="advice"><b>Where we suggest you start:</b> with the one problem slowing you down most today. Tell us what it is in the chat, and your blueprint starts there.</div>' +
+      fbarHtml() + '<main>' + groupsHtml() + '</main>' + barHtml();
+    Array.prototype.forEach.call(document.querySelectorAll('.fchips button'), function (b) { b.onclick = function () { focus = b.getAttribute('data-fn'); render(); }; });
+    Array.prototype.forEach.call(document.querySelectorAll('input[data-n]'), function (c) { c.onchange = function () { var n = c.getAttribute('data-n'); picked[n] = c.checked; var y = window.scrollY; render(); window.scrollTo(0, y); var again = document.querySelector('input[data-n="' + n + '"]'); if (again) again.focus({ preventScroll: true }); }; });
+    var add = document.getElementById('add');
+    if (add) add.onclick = function () {
+      var msg = document.getElementById('bar-msg'); var text = message();
+      function fallback() { msg.innerHTML = 'Copy this into the chat:<textarea rows="3" readonly>' + esc(text) + '</textarea>'; var t = msg.querySelector('textarea'); t.focus(); t.select(); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { msg.textContent = 'Copied. Paste it in the chat to add them.'; }, fallback);
+      else fallback();
+    };
+  }
+  render();
+})();
+</script>
+</body>
+</html>

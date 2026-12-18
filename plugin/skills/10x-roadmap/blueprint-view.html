@@ -26,6 +26,9 @@
   .strip { display: flex; gap: 3px; margin-top: 10px; }
   .strip span { flex: 1; height: 5px; border-radius: 3px; background: var(--line); position: relative; overflow: hidden; }
   .strip span i { position: absolute; inset: 0 auto 0 0; background: var(--conf); }
+  .problem { margin: 12px 20px 0; padding: 10px 14px; border-left: 3px solid var(--rev); background: var(--soft); border-radius: 0 10px 10px 0; }
+  .problem .k { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--rev); font-weight: 600; }
+  .problem p { margin: 2px 0 0; }
   .question { margin: 12px 20px 0; padding: 12px 14px; border: 1px solid var(--peer); border-radius: 10px; background: var(--peer-bg); }
   .question .k { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--peer); font-weight: 600; }
   .question p { margin: 4px 0 8px; font-weight: 600; }
@@ -76,7 +79,6 @@
   .fbasis { font-size: 12px; color: var(--muted); margin-top: 6px; }
   h3.group { display: flex; justify-content: space-between; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 18px 0 2px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
   h3.group:first-of-type { margin-top: 4px; }
-  li.considered .text { color: var(--muted); }
   @media (max-width: 620px) {
     .wrap { grid-template-columns: minmax(0, 1fr); }
     nav { border-right: 0; border-bottom: 1px solid var(--line); display: flex; overflow-x: auto; gap: 4px; padding: 8px; }
@@ -92,6 +94,7 @@
   "industry": "Industry",
   "updated": "2026-12-18",
   "signed_off": false,
+  "problem": "",
   "question": { "text": "First question", "options": ["Yes", "No"], "tests": "Which item this checks" },
   "functions": [],
   "focus": "",
@@ -103,7 +106,6 @@
     { "id": "agents", "title": "Agents", "items": [] },
     { "id": "governance", "title": "Governance", "items": [] }
   ],
-  "also": [],
   "gaps": [],
   "pilot": { "use_case": "", "team": "", "length": "", "measure": "", "baseline": "", "owner": "", "success": "" },
   "wiki": { "state": "not_connected", "banks": 0, "pages": 0, "links": [] },
@@ -130,7 +132,6 @@
   function known(f) { return functions.some(function (x) { return norm(x.name) === f; }); }
   // An item shows under the filter if it belongs to that function or to the whole company.
   function visible(item) { var f = fnOf(item); return !focus || !f || f === focus; }
-  function also() { return (data.also || []).filter(visible); }
 
   function totals() {
     var t = { confirmed: 0, revised: 0, peer: 0, guess: 0 };
@@ -165,46 +166,24 @@
     return h + '</li>';
   }
 
-  function alsoHtml(a) {
-    return '<li class="considered"><div class="row"><span class="text">' + esc(a.text) + '</span><span class="chip trust">also considered</span></div>' + ((a.basis || a.url) ? '<div class="basis">' + esc(a.basis || '') + srcLink(a.url) + '</div>' : '') + '</li>';
-  }
-
-  // Groups: company-wide first, then each function in order, then anything with an unlisted function.
-  function groups(items, alsoList) {
+  // Groups: company-wide first, then each function in order, then anything with an unlisted function. Empty groups are skipped.
+  function groups(items) {
     var out = [];
-    function take(list, test) { return list.filter(test); }
-    var wide = take(items, function (i) { return !fnOf(i); });
-    if (wide.length) out.push({ name: 'Whole company', items: wide, also: [] });
-    functions.forEach(function (f) {
-      var key = norm(f.name);
-      if (focus && key !== focus) return;
-      out.push({ name: f.name, items: take(items, function (i) { return fnOf(i) === key; }), also: take(alsoList, function (a) { return fnOf(a) === key; }), fn: true });
-    });
-    var other = take(items, function (i) { return fnOf(i) && !known(fnOf(i)); });
-    var otherAlso = take(alsoList, function (a) { return !fnOf(a) || !known(fnOf(a)); });
-    if (other.length || otherAlso.length) out.push({ name: 'Other', items: other, also: otherAlso });
-    return out;
+    function take(test) { return items.filter(test); }
+    out.push({ name: 'Whole company', items: take(function (i) { return !fnOf(i); }) });
+    functions.forEach(function (f) { var key = norm(f.name); out.push({ name: f.name, items: take(function (i) { return fnOf(i) === key; }) }); });
+    out.push({ name: 'Other', items: take(function (i) { return fnOf(i) && !known(fnOf(i)); }) });
+    return out.filter(function (g) { return g.items.length; });
   }
 
   function sectionHtml(s) {
     var items = s.items.filter(visible);
-    var isUse = s.id === 'use-cases';
-    var alsoList = isUse ? also() : [];
     var title = '<h2>' + esc(s.title) + (focus ? ' · ' + esc(nameOf(focus)) : '') + '</h2>';
-    var grouped = functions.length && (isUse || s.items.some(fnOf));
-    if (!grouped) {
-      if (!items.length && !alsoList.length) return title + '<p class="empty">' + (s.items.length ? 'Nothing here for this function.' : 'Drafting…') + '</p>';
-      return title + '<ul class="items">' + items.map(itemHtml).join('') + alsoList.map(alsoHtml).join('') + '</ul>';
-    }
-    var h = title;
-    groups(items, alsoList).forEach(function (g) {
-      if (!isUse && !g.items.length) return;
-      h += '<h3 class="group"><span>' + esc(g.name) + '</span><span>' + g.items.length + (isUse && g.also.length ? ' + ' + g.also.length + ' considered' : '') + '</span></h3>';
-      if (!g.items.length && !g.also.length) { h += '<p class="empty">Looked at. No peer example found yet.</p>'; return; }
-      h += '<ul class="items">' + g.items.map(itemHtml).join('') + g.also.map(alsoHtml).join('') + '</ul>';
-    });
-    if (h === title) h += '<p class="empty">' + (s.items.length ? 'Nothing here for this function.' : 'Drafting…') + '</p>';
-    return h;
+    if (!items.length) return title + '<p class="empty">' + (s.items.length ? 'Nothing here for this function.' : 'Drafting…') + '</p>';
+    if (!functions.length || !s.items.some(fnOf)) return title + '<ul class="items">' + items.map(itemHtml).join('') + '</ul>';
+    return title + groups(items).map(function (g) {
+      return '<h3 class="group"><span>' + esc(g.name) + '</span><span>' + g.items.length + '</span></h3><ul class="items">' + g.items.map(itemHtml).join('') + '</ul>';
+    }).join('');
   }
 
   function nameOf(key) { var f = functions.filter(function (x) { return norm(x.name) === key; })[0]; return f ? f.name : key; }
@@ -227,13 +206,13 @@
 
   function countFor(key) {
     var use = (data.sections.filter(function (s) { return s.id === 'use-cases'; })[0] || { items: [] }).items;
-    return use.filter(function (i) { return fnOf(i) === key; }).length + (data.also || []).filter(function (a) { return fnOf(a) === key; }).length;
+    return use.filter(function (i) { return fnOf(i) === key; }).length;
   }
 
   function fbarHtml() {
     if (!functions.length) return '';
     var all = '<button data-fn="" aria-pressed="' + !focus + '">All functions</button>';
-    var chips = functions.map(function (f) { var key = norm(f.name); return '<button data-fn="' + esc(key) + '" aria-pressed="' + (key === focus) + '">' + esc(f.name) + '<span class="n">' + countFor(key) + '</span></button>'; }).join('');
+    var chips = functions.filter(function (f) { var k = norm(f.name); return k === focus || data.sections.some(function (s) { return s.items.some(function (i) { return fnOf(i) === k; }); }); }).map(function (f) { var key = norm(f.name); return '<button data-fn="' + esc(key) + '" aria-pressed="' + (key === focus) + '">' + esc(f.name) + '<span class="n">' + countFor(key) + '</span></button>'; }).join('');
     var sel = focus ? functions.filter(function (f) { return norm(f.name) === focus; })[0] : null;
     var basis = sel && sel.basis ? '<div class="fbasis">' + esc(sel.basis) + '</div>' : '';
     return '<div class="fbar"><div class="k">Functions' + (data.industry ? ' in ' + esc(data.industry) : '') + '</div><div class="fchips">' + all + chips + '</div>' + basis + '</div>';
@@ -266,7 +245,7 @@
     document.getElementById('app').innerHTML =
       '<header><h1>AI blueprint: ' + esc(data.company) + '</h1><div class="sub">' + (data.signed_off ? 'Signed off' : 'Draft') + ' · updated ' + esc(data.updated) + '</div>' +
       '<div class="counts"><span class="chip confirmed">' + t.confirmed + ' confirmed</span><span class="chip revised">' + t.revised + ' revised</span><span class="chip peer">' + t.peer + ' peer pattern</span><span class="chip guess">' + t.guess + ' guess</span></div>' +
-      '<div class="strip">' + segs + '</div></header>' + q + fbarHtml() +
+      '<div class="strip">' + segs + '</div></header>' + (data.problem ? '<div class="problem"><div class="k">Where you start</div><p>' + esc(data.problem) + '</p></div>' : '') + q + fbarHtml() +
       '<div class="wrap"><nav aria-label="Sections">' + rail + '</nav><main>' + mainHtml() + '</main></div>' + wikiHtml();
     Array.prototype.forEach.call(document.querySelectorAll('nav button'), function (b) { b.onclick = function () { open = b.getAttribute('data-id'); render(); }; });
     Array.prototype.forEach.call(document.querySelectorAll('.fchips button'), function (b) { b.onclick = function () { focus = b.getAttribute('data-fn'); render(); }; });
