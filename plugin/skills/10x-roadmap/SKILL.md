@@ -33,7 +33,8 @@ The client sees the blueprint beside the chat, built from [blueprint-view.html](
 
 - Show it first with the interviewer's message 1, and update it after every client answer.
 - Copy the template exactly. Change only the JSON inside `<script type="application/json" id="blueprint-data">`. Never edit the HTML, CSS or script.
-- If your app shows artifacts, show it as an HTML artifact and update the same artifact each time. If not (e.g. Claude Code), write it to `blueprint.html` in the working folder and tell the client the path once. This file is the one exception to "no files".
+- If you have a tool that creates artifacts (Cowork and the Claude apps do), always show the view as an HTML artifact, titled "AI blueprint: <company>", and update that same artifact after every answer. Do not write a file instead, even if you also have file tools.
+- Only if you have no artifact tool (e.g. Claude Code in a terminal), write it to `blueprint.html` in the working folder and tell the client the path once. This file is the one exception to "no files".
 
 ### JSON fields
 - `company`: company name. `updated`: today, YYYY-MM-DD.
