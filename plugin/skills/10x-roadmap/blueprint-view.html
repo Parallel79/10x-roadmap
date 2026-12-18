@@ -4,85 +4,192 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI blueprint</title>
+<meta name="claude:search" content="AI blueprint for a company. Shows each function of the business, the AI use cases that fit it, and for every use case the agent, knowledge, data and governance it needs. Also lists open gaps and a recommended first pilot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
+  /* Tokens: 10xWiki palette. Light first, dark below. */
   :root {
-    --ink: #1d1d1f; --muted: #6b6b70; --line: #e4e4e7; --bg: #ffffff; --soft: #f6f6f7;
-    --peer: #2563eb; --peer-bg: #e8effd; --guess: #b45309; --guess-bg: #fdf2e3;
-    --conf: #15803d; --conf-bg: #e6f4ea; --rev: #7c3aed; --rev-bg: #f1eafd;
+    color-scheme: light dark;
+    --sans: "Geist", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --bg: #ffffff; --surface: #fafafa; --stone: #f5f5f4; --wash: #f0f7f8;
+    --line: #e4e4e1; --ink: #17181c; --muted: #5a5d66;
+    --accent: #2e7a7f; --accent-hover: #256469; --on-accent: #ffffff;
+    --peer: #2e7a7f; --peer-bg: #e3f1f2; --guess: #9a5a06; --guess-bg: #fbf0dc;
+    --conf: #15803d; --conf-bg: #e6f4ea; --rev: #6d4bd1; --rev-bg: #efe9fb;
+    --t-agent: #a24fb8; --t-know: #2e7a7f; --t-data: #4a5bd0; --t-rule: #6b7280; --t-people: #c4573f;
+    --shadow: 0 1px 2px rgba(23, 24, 28, .05);
   }
   @media (prefers-color-scheme: dark) {
-    :root {
-      --ink: #ececef; --muted: #a1a1aa; --line: #34343a; --bg: #18181b; --soft: #222226;
-      --peer: #7aa2f7; --peer-bg: #1e2a44; --guess: #f0b45c; --guess-bg: #3a2c17;
-      --conf: #6fcf8d; --conf-bg: #17321f; --rev: #b89cf5; --rev-bg: #2c2242;
+    :root:not([data-theme="light"]) {
+      --bg: #17181c; --surface: #1d1e23; --stone: #25262c; --wash: #1b2829;
+      --line: #2e3038; --ink: #f3f4f6; --muted: #a3a7b1;
+      --accent: #3e9a9d; --accent-hover: #6fc3c4; --on-accent: #0b1213;
+      --peer: #6fc3c4; --peer-bg: #1a3234; --guess: #f0b35a; --guess-bg: #38290f;
+      --conf: #6fcf8d; --conf-bg: #16301f; --rev: #b9a2f7; --rev-bg: #2a2342;
+      --t-agent: #c77dda; --t-know: #3e9a9d; --t-data: #7c8cf0; --t-rule: #8a8f9b; --t-people: #e7866c;
+      --shadow: none;
     }
   }
+  :root[data-theme="dark"] {
+    --bg: #17181c; --surface: #1d1e23; --stone: #25262c; --wash: #1b2829;
+    --line: #2e3038; --ink: #f3f4f6; --muted: #a3a7b1;
+    --accent: #3e9a9d; --accent-hover: #6fc3c4; --on-accent: #0b1213;
+    --peer: #6fc3c4; --peer-bg: #1a3234; --guess: #f0b35a; --guess-bg: #38290f;
+    --conf: #6fcf8d; --conf-bg: #16301f; --rev: #b9a2f7; --rev-bg: #2a2342;
+    --t-agent: #c77dda; --t-know: #3e9a9d; --t-data: #7c8cf0; --t-rule: #8a8f9b; --t-people: #e7866c;
+    --shadow: none;
+  }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
-  header { padding: 16px 20px 12px; border-bottom: 1px solid var(--line); }
-  h1 { font-size: 18px; margin: 0 0 2px; }
-  .sub { color: var(--muted); font-size: 12px; }
-  .counts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-  .strip { display: flex; gap: 3px; margin-top: 10px; }
-  .strip span { flex: 1; height: 5px; border-radius: 3px; background: var(--line); position: relative; overflow: hidden; }
-  .strip span i { position: absolute; inset: 0 auto 0 0; background: var(--conf); }
-  .problem { margin: 12px 20px 0; padding: 10px 14px; border-left: 3px solid var(--rev); background: var(--soft); border-radius: 0 10px 10px 0; }
-  .problem .k { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--rev); font-weight: 600; }
-  .problem p { margin: 2px 0 0; }
-  .question { margin: 12px 20px 0; padding: 12px 14px; border: 1px solid var(--peer); border-radius: 10px; background: var(--peer-bg); }
-  .question .k { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--peer); font-weight: 600; }
-  .question p { margin: 4px 0 8px; font-weight: 600; }
-  .question .opts { display: flex; flex-wrap: wrap; gap: 6px; }
-  .question .opts span { border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 2px 10px; font-size: 12px; }
-  .question .tests { margin-top: 8px; font-size: 12px; color: var(--muted); }
-  .wrap { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0; min-height: 280px; }
-  nav { border-right: 1px solid var(--line); padding: 12px 8px; }
-  nav button { display: flex; justify-content: space-between; align-items: center; width: 100%; text-align: left; border: 0; background: none; color: var(--ink); font: inherit; padding: 7px 10px; border-radius: 8px; cursor: pointer; }
-  nav button:hover { background: var(--soft); }
-  nav button[aria-current="true"] { background: var(--soft); font-weight: 600; }
-  nav .n { font-size: 11px; color: var(--muted); font-weight: 400; }
-  nav .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--rev); margin-left: 6px; }
-  main { padding: 14px 20px 24px; min-width: 0; }
-  h2 { font-size: 15px; margin: 0 0 10px; }
-  ul.items { list-style: none; padding: 0; margin: 0; }
-  ul.items li { padding: 10px 0; border-bottom: 1px solid var(--line); }
-  ul.items li:last-child { border-bottom: 0; }
-  .row { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
-  .text { flex: 1 1 200px; min-width: 0; overflow-wrap: anywhere; }
-  .basis { color: var(--muted); font-size: 12px; margin-top: 3px; }
-  .note { font-size: 12px; margin-top: 3px; color: var(--rev); }
-  .chip { font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font: 400 14px/1.5 var(--sans); color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+  button { font: inherit; color: inherit; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  .page { max-width: 1120px; margin: 0 auto; padding: 0 20px 28px; }
+  .mono { font-family: var(--mono); }
+
+  /* Header */
+  header { padding: 16px 0 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+  .mark { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(140deg, #499fa4, #2e7a7f); display: grid; place-items: center; color: #fff; font: 600 11px/1 var(--mono); letter-spacing: -.04em; flex: none; }
+  .ttl { flex: 1 1 240px; min-width: 0; }
+  h1 { font-size: 18px; line-height: 1.25; margin: 0; letter-spacing: -.01em; }
+  .sub { color: var(--muted); font: 400 12px/1.4 var(--mono); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .prog { flex: 1 1 100%; display: flex; align-items: center; gap: 10px; color: var(--muted); font: 400 12px/1 var(--mono); }
+  .prog .bar { flex: 1; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; max-width: 320px; }
+  .prog .bar i { display: block; height: 100%; background: var(--conf); }
+
+  .chip { display: inline-block; font: 500 11px/1.6 var(--mono); padding: 0 8px; border-radius: 999px; white-space: nowrap; }
   .chip.peer { color: var(--peer); background: var(--peer-bg); }
   .chip.guess { color: var(--guess); background: var(--guess-bg); }
   .chip.confirmed { color: var(--conf); background: var(--conf-bg); }
   .chip.revised { color: var(--rev); background: var(--rev-bg); }
-  .chip.trust { color: var(--muted); background: var(--soft); font-weight: 500; }
-  .chip.new { color: #fff; background: var(--rev); }
-  .basis a { color: inherit; }
-  dl.pilot { display: grid; grid-template-columns: 110px 1fr; gap: 6px 12px; margin: 0; }
-  dl.pilot dt { color: var(--muted); }
-  dl.pilot dd { margin: 0; }
-  .wiki { margin: 0 20px 20px; padding: 14px; border: 1px dashed var(--line); border-radius: 10px; background: var(--soft); }
+  .chip.trust { color: var(--muted); background: var(--stone); }
+  .chip.new { color: var(--on-accent); background: var(--rev); }
+  .chip.pilot { color: var(--on-accent); background: var(--accent); }
+
+  /* Pinned question and problem */
+  .strip { display: grid; gap: 8px; margin-bottom: 14px; }
+  .question { padding: 10px 14px; border: 1px solid var(--accent); border-radius: 12px; background: var(--wash); }
+  .k { font: 500 11px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
+  .question p { margin: 2px 0 8px; font-weight: 600; font-size: 15px; }
+  .opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .opts span { border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 1px 10px; font-size: 12px; }
+  .tests { margin-top: 8px; font-size: 12px; color: var(--muted); }
+  .problem { padding: 8px 14px; border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 10px 10px 0; }
+  .problem p { margin: 0; }
+
+  /* Section heads, legend of needs */
+  .sh { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin: 4px 0 8px; }
+  h2 { font-size: 13px; margin: 0; font: 600 13px/1.4 var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .needs-key { display: flex; flex-wrap: wrap; gap: 4px 12px; font: 400 11.5px/1.4 var(--mono); color: var(--muted); }
+  .sq { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; vertical-align: baseline; background: var(--t-rule); }
+  .sq.agent { background: var(--t-agent); } .sq.know { background: var(--t-know); } .sq.data { background: var(--t-data); }
+  .sq.rule { background: var(--t-rule); } .sq.people { background: var(--t-people); }
+
+  /* Overview: function cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr)); gap: 10px; }
+  .fcard { display: flex; flex-direction: column; gap: 8px; text-align: left; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); cursor: pointer; box-shadow: var(--shadow); transition: border-color .15s, background .15s; }
+  .fcard:hover { border-color: var(--accent); background: var(--wash); }
+  .fh { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .fn { font-weight: 600; font-size: 14.5px; line-height: 1.3; }
+  .num { font: 500 12px/1 var(--mono); color: var(--on-accent); background: var(--accent); border-radius: 999px; padding: 4px 8px; flex: none; }
+  .fuc { display: block; color: var(--muted); font-size: 12.5px; line-height: 1.4; }
+  .fuc span { display: block; padding-left: 12px; position: relative; }
+  .fuc span::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+  .fneeds { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); font: 400 11.5px/1.4 var(--mono); color: var(--muted); }
+  .fneeds b { color: var(--ink); font-weight: 500; }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--rev); margin-left: 6px; vertical-align: middle; }
+  .idle { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .idle .k { color: var(--muted); margin-right: 4px; }
+  .fchip { border: 1px dashed var(--line); background: none; border-radius: 999px; padding: 2px 10px; font-size: 12.5px; color: var(--muted); cursor: pointer; }
+  .fchip:hover { border-color: var(--accent); color: var(--ink); }
+  .fchip small { font: 400 11px/1 var(--mono); margin-left: 6px; opacity: .8; }
+
+  /* Function view */
+  .switch { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; border-bottom: 1px solid var(--line); scrollbar-width: thin; }
+  .switch button { flex: none; border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 2px 11px; font-size: 12.5px; cursor: pointer; white-space: nowrap; }
+  .switch button:hover { background: var(--stone); }
+  .switch button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .switch button.back { font-family: var(--mono); font-size: 12px; }
+  .switch .n { font: 400 11px/1 var(--mono); margin-left: 5px; opacity: .75; }
+  .fhead { margin: 2px 0 10px; }
+  .fhead h3 { margin: 0; font-size: 17px; letter-spacing: -.01em; }
+  .fhead .basis-line { color: var(--muted); font-size: 12.5px; }
+
+  .uc { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); margin-bottom: 10px; box-shadow: var(--shadow); }
+  .uc > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 10px 14px; }
+  .uc > summary::-webkit-details-marker { display: none; }
+  .uc > summary::before { content: ""; width: 7px; height: 7px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; flex: none; margin-right: 4px; }
+  .uc[open] > summary::before { transform: rotate(45deg); }
+  .uc .ut { font-weight: 600; font-size: 15px; flex: 1 1 200px; min-width: 0; }
+  .ucbody { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px 22px; padding: 2px 14px 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+  @media (min-width: 780px) { .ucbody { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+  .what p { margin: 0 0 8px; }
+  dl.facts { margin: 0; display: grid; grid-template-columns: 78px minmax(0, 1fr); gap: 3px 10px; font-size: 12.5px; }
+  dl.facts dt { color: var(--muted); font-family: var(--mono); font-size: 11.5px; padding-top: 1px; }
+  dl.facts dd { margin: 0; overflow-wrap: anywhere; }
+  .bt { display: block; width: 100%; margin-top: 10px; text-align: left; border: 0; background: none; padding: 0; color: var(--muted); font-size: 12px; cursor: pointer; }
+  .bt.clamp span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .bt a { margin-left: 4px; }
+  ul.needs { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+  .nr { border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+  .nr.none { border-style: dashed; background: none; }
+  .nrb, .nrs { display: grid; grid-template-columns: 82px minmax(0, 1fr) auto; gap: 4px 8px; align-items: baseline; width: 100%; text-align: left; border: 0; background: none; padding: 6px 9px; }
+  .nrb { cursor: pointer; border-radius: 8px; }
+  .nrb:hover { background: var(--stone); }
+  .tag { font: 500 11px/1.5 var(--mono); color: var(--muted); display: flex; align-items: center; gap: 5px; }
+  .tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--t-rule); flex: none; }
+  .tag.agent::before { background: var(--t-agent); } .tag.know::before { background: var(--t-know); } .tag.data::before { background: var(--t-data); }
+  .tag.rule::before { background: var(--t-rule); } .tag.people::before { background: var(--t-people); }
+  .nt { min-width: 0; overflow-wrap: anywhere; }
+  .nt b { font-weight: 600; }
+  .nt em { font-style: normal; color: var(--muted); }
+  .nr.none .nt { color: var(--muted); font-style: italic; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+  .nb { padding: 0 9px 8px 99px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 520px) {
+    .nrb, .nrs { grid-template-columns: minmax(0, 1fr); }
+    .chips { justify-content: flex-start; }
+    .nb { padding-left: 9px; }
+  }
+  .sub-h { font: 500 11px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 6px; }
+  details.fold { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); margin: 10px 0; }
+  details.fold > summary { cursor: pointer; padding: 8px 14px; font-weight: 600; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+  details.fold > summary small { font: 400 12px/1.4 var(--mono); color: var(--muted); font-weight: 400; }
+  details.fold > .in { padding: 4px 14px 12px; border-top: 1px solid var(--line); }
+  .also { list-style: none; margin: 0; padding: 0; }
+  .also li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .also li:last-child { border-bottom: 0; }
+  .also .b { color: var(--muted); font-size: 12px; }
+  .empty { color: var(--muted); }
+
+  /* Pilot and gaps */
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; margin-top: 14px; }
+  .box { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 12px 14px; }
+  .box h3 { margin: 0 0 6px; font: 600 13px/1.4 var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .box dl { margin: 0; display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 3px 10px; font-size: 13px; }
+  .box dt { color: var(--muted); font: 400 11.5px/1.7 var(--mono); }
+  .box dd { margin: 0; }
+  .todo { margin-top: 8px; font: 400 12px/1.4 var(--mono); color: var(--guess); }
+  .box ul { margin: 0; padding: 0; list-style: none; }
+  .box li { padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .box li:last-child { border-bottom: 0; }
+  .box li small { display: block; color: var(--muted); font-size: 12px; }
+
+  .wiki { margin-top: 14px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 12px; background: var(--wash); }
   .wiki h3 { margin: 0 0 4px; font-size: 14px; }
   .wiki p { margin: 4px 0; font-size: 13px; }
-  .wiki button { margin-top: 8px; font: inherit; font-weight: 600; padding: 7px 14px; border-radius: 8px; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; }
+  .wiki button { margin-top: 8px; font-weight: 600; padding: 7px 14px; border-radius: 999px; border: 0; background: var(--accent); color: var(--on-accent); cursor: pointer; }
+  .wiki button:hover:not(:disabled) { background: var(--accent-hover); }
   .wiki button:disabled { opacity: .4; cursor: not-allowed; }
   .wiki .msg { font-size: 12px; color: var(--muted); margin-top: 6px; }
-  .empty { color: var(--muted); }
-  .fbar { padding: 10px 20px; border-bottom: 1px solid var(--line); }
-  .fbar .k { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
-  .fchips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .fchips button { font: inherit; font-size: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
-  .fchips button:hover { background: var(--soft); }
-  .fchips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-  .fchips button .n { opacity: .6; margin-left: 4px; }
-  .fbasis { font-size: 12px; color: var(--muted); margin-top: 6px; }
-  h3.group { display: flex; justify-content: space-between; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 18px 0 2px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
-  h3.group:first-of-type { margin-top: 4px; }
-  @media (max-width: 620px) {
-    .wrap { grid-template-columns: minmax(0, 1fr); }
-    nav { border-right: 0; border-bottom: 1px solid var(--line); display: flex; overflow-x: auto; gap: 4px; padding: 8px; }
-    nav button { width: auto; white-space: nowrap; gap: 6px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -107,121 +214,177 @@
     { "id": "governance", "title": "Governance", "items": [] }
   ],
   "gaps": [],
-  "pilot": { "use_case": "", "team": "", "length": "", "measure": "", "baseline": "", "owner": "", "success": "" },
-  "wiki": { "state": "not_connected", "banks": 0, "pages": 0, "links": [] },
-  "open": "use-cases"
+  "pilot": { "use_case": "", "use_case_id": "", "team": "", "length": "", "measure": "", "baseline": "", "owner": "", "success": "" },
+  "wiki": { "state": "not_connected", "banks": 0, "pages": 0, "links": [] }
 }
 </script>
-<div id="app"></div>
+<div class="page" id="app"></div>
 <script>
 (function () {
   var data = JSON.parse(document.getElementById('blueprint-data').textContent);
   var LABELS = { 'peer pattern': 'peer', 'guess': 'guess', 'guess about this firm': 'guess', 'confirmed': 'confirmed', 'revised': 'revised' };
   var CHIP_TEXT = { peer: 'peer pattern', guess: 'guess', confirmed: 'confirmed', revised: 'revised' };
   var WIDE = ['', 'whole company', 'all', 'company-wide', 'company wide', 'all functions', 'everyone'];
-  var open = data.open || 'use-cases';
-  var functions = (data.functions || []).map(function (f) { return typeof f === 'string' ? { name: f } : f; }).filter(function (f) { return f && f.name; });
-  var focus = norm(data.focus);
-  if (focus && !functions.some(function (f) { return norm(f.name) === focus; })) focus = '';
+  var NEEDS = [
+    { id: 'agents', tag: 'Agent', cls: 'agent', key: 'Agents', none: 'No agent drafted yet' },
+    { id: 'knowledge', tag: 'Knowledge', cls: 'know', key: 'Knowledge', none: 'No knowledge source yet' },
+    { id: 'systems', tag: 'Data', cls: 'data', key: 'Data and systems', none: 'No data source yet' },
+    { id: 'governance', tag: 'Governance', cls: 'rule', key: 'Governance', none: 'No rule yet' },
+    { id: 'people', tag: 'People', cls: 'people', key: 'People', none: null }
+  ];
+  var WIKI_MESSAGE = 'Set up my 10x Wiki from this blueprint.';
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function norm(s) { return String(s == null ? '' : s).trim().toLowerCase(); }
-  function kind(item) { return LABELS[(item.label || '').toLowerCase()] || 'guess'; }
+  function kind(item) { return LABELS[norm(item.label)] || 'guess'; }
   function settled(item) { var k = kind(item); return k === 'confirmed' || k === 'revised'; }
   function fnOf(item) { var f = norm(item['function'] || item.team); return WIDE.indexOf(f) >= 0 ? '' : f; }
-  function known(f) { return functions.some(function (x) { return norm(x.name) === f; }); }
-  // An item shows under the filter if it belongs to that function or to the whole company.
-  function visible(item) { var f = fnOf(item); return !focus || !f || f === focus; }
+  function section(id) { return (data.sections || []).filter(function (s) { return s.id === id; })[0] || { items: [] }; }
+  function srcLink(u) { return /^https?:\/\//.test(u || '') ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">source</a>' : ''; }
+  function chip(cls, text) { return '<span class="chip ' + cls + '">' + esc(text) + '</span>'; }
+  function plural(n, one, many) { return n + ' ' + (n === 1 ? one : (many || one + 's')); }
 
-  function totals() {
+  /* ---- Model: functions, use cases, and what each use case needs ---- */
+  var functions = (data.functions || []).map(function (f) { return typeof f === 'string' ? { name: f } : f; }).filter(function (f) { return f && f.name; });
+  var ucs = section('use-cases').items.map(function (u, i) {
+    return { item: u, id: norm(u.id || u.title || ('uc' + i)), title: u.title || '', fn: fnOf(u) || 'whole company', needs: { agents: [], knowledge: [], systems: [], governance: [], people: [] } };
+  });
+  ucs.forEach(function (u) { // functions named only on a use case still get a card; no function means the whole company
+    if (!functions.some(function (f) { return norm(f.name) === u.fn; })) functions.push({ name: u.fn === 'whole company' ? 'Whole company' : (u.item['function'] || u.item.team) });
+  });
+  var byRef = {};
+  ucs.forEach(function (u) { byRef[u.id] = u; if (u.title) byRef[norm(u.title)] = u; });
+  var shared = {};      // function key -> need id -> items that serve the function but no single use case
+  var company = { agents: [], knowledge: [], systems: [], governance: [], people: [] };
+  function refs(item) {
+    var r = item.use_case; if (!r) return [];
+    if (!Array.isArray(r)) r = String(r).split(',');
+    return r.map(norm).filter(Boolean);
+  }
+  NEEDS.forEach(function (n) {
+    section(n.id).items.forEach(function (it) {
+      var hit = [];
+      refs(it).forEach(function (r) { if (byRef[r] && hit.indexOf(byRef[r]) < 0) hit.push(byRef[r]); });
+      if (hit.length) { hit.forEach(function (u) { u.needs[n.id].push(it); }); return; }
+      var f = fnOf(it);
+      if (f) { shared[f] = shared[f] || { agents: [], knowledge: [], systems: [], governance: [], people: [] }; shared[f][n.id].push(it); }
+      else company[n.id].push(it);
+    });
+  });
+  var focus = norm(data.focus);
+  if (focus && !functions.some(function (f) { return norm(f.name) === focus; })) focus = '';
+  var pilotId = norm((data.pilot || {}).use_case_id);
+
+  function ucsOf(key) { return ucs.filter(function (u) { return u.fn === key; }); }
+  function alsoOf(key) { return (data.also || []).filter(function (a) { return fnOf(a) === key; }); }
+  function needsOf(key) { // distinct items per need type for a function
+    var out = {};
+    NEEDS.forEach(function (n) {
+      var seen = [];
+      ucsOf(key).forEach(function (u) { u.needs[n.id].forEach(function (i) { if (seen.indexOf(i) < 0) seen.push(i); }); });
+      ((shared[key] || {})[n.id] || []).forEach(function (i) { if (seen.indexOf(i) < 0) seen.push(i); });
+      out[n.id] = seen;
+    });
+    return out;
+  }
+  function changedIn(key) {
+    var n = needsOf(key);
+    return ucsOf(key).some(function (u) { return u.item.change; }) || NEEDS.some(function (x) { return n[x.id].some(function (i) { return i.change; }); });
+  }
+
+  /* ---- Pieces ---- */
+  function headline(u) { // "Checked by:", "Works from:", "Tool:" and "Result:" become a small fact list
+    var t = String(u.item.text || ''), re = /(?:^|\s)(Checked by|Works from|Tool|Result):\s*/g, m, marks = [];
+    while ((m = re.exec(t))) marks.push({ k: m[1], at: m.index, from: re.lastIndex });
+    if (!marks.length) return { head: t, facts: [] };
+    var facts = marks.map(function (mk, i) { return [mk.k, t.slice(mk.from, i + 1 < marks.length ? marks[i + 1].at : t.length).trim().replace(/\.$/, '')]; });
+    return { head: t.slice(0, marks[0].at).trim(), facts: facts };
+  }
+  function titleOf(u, head) {
+    if (u.title) return u.title;
+    var s = (head.split(/(?<=[.!?])\s/)[0] || head).replace(/\.$/, '');
+    return s.length > 90 ? s.slice(0, 87) + '…' : s;
+  }
+  function needRow(n, it) {
+    var text = esc(it.text);
+    if (n.id === 'agents') { var m = /^([^:.]{3,60}):\s+([\s\S]*)$/.exec(it.text || ''); if (m) text = '<b>' + esc(m[1]) + '</b> <em>' + esc(m[2]) + '</em>'; }
+    var k = kind(it), chips = '';
+    if (it.trust) chips += chip('trust', it.trust);
+    chips += chip(k, CHIP_TEXT[k]);
+    if (it.change) chips += chip('new', it.change);
+    var inner = '<span class="tag ' + n.cls + '">' + n.tag + '</span><span class="nt">' + text + '</span><span class="chips">' + chips + '</span>';
+    var why = [it.basis ? esc(it.basis) : '', srcLink(it.url)].filter(Boolean).join(' ');
+    if (!why) return '<li class="nr"><div class="nrs">' + inner + '</div></li>';
+    return '<li class="nr"><button class="nrb" aria-expanded="false">' + inner + '</button><div class="nb" hidden>' + why + '</div></li>';
+  }
+  function needsHtml(needs, withNone) {
+    return '<ul class="needs">' + NEEDS.map(function (n) {
+      var items = needs[n.id] || [];
+      if (!items.length) return (withNone && n.none) ? '<li class="nr none"><div class="nrs"><span class="tag ' + n.cls + '">' + n.tag + '</span><span class="nt">' + n.none + '</span><span></span></div></li>' : '';
+      return items.map(function (i) { return needRow(n, i); }).join('');
+    }).join('') + '</ul>';
+  }
+  function ucHtml(u) {
+    var h = headline(u), k = kind(u.item), isPilot = pilotId && u.id === pilotId;
+    var facts = h.facts.length ? '<dl class="facts">' + h.facts.map(function (f) { return '<dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>' : '';
+    var why = [u.item.basis ? esc(u.item.basis) : '', srcLink(u.item.url)].filter(Boolean).join(' ');
+    var sum = '<summary><span class="ut">' + esc(titleOf(u, h.head)) + '</span>' + (isPilot ? chip('pilot', 'first pilot') : '') + chip(k, CHIP_TEXT[k]) + (u.item.change ? chip('new', u.item.change) : '') + '</summary>';
+    return '<details class="uc" open>' + sum + '<div class="ucbody"><div class="what"><p>' + esc(h.head) + '</p>' + facts +
+      (why ? '<button class="bt clamp" aria-expanded="false"><span>' + why.replace(/<a [^>]*>source<\/a>/, '') + '</span></button>' + (srcLink(u.item.url) ? '<div class="bt">' + srcLink(u.item.url) + '</div>' : '') : '') +
+      '</div><div><div class="k" style="margin-bottom:6px">What it needs</div>' + needsHtml(u.needs, true) + '</div></div></details>';
+  }
+
+  function counts() {
     var t = { confirmed: 0, revised: 0, peer: 0, guess: 0 };
-    data.sections.forEach(function (s) { s.items.forEach(function (i) { t[kind(i)]++; }); });
+    (data.sections || []).forEach(function (s) { s.items.forEach(function (i) { t[kind(i)]++; }); });
     return t;
   }
 
-  function railEntries() {
-    var list = data.sections.map(function (s) {
-      var shown = s.items.filter(visible);
-      var done = shown.filter(settled).length;
-      var fresh = shown.some(function (i) { return i.change; });
-      return { id: s.id, title: s.title, n: done + '/' + shown.length, fresh: fresh };
-    });
-    list.push({ id: 'gaps', title: 'Gaps', n: String(data.gaps.length), fresh: data.gaps.some(function (g) { return g.change; }) });
-    var p = data.pilot || {}; var need = [p.use_case, p.measure, p.baseline, p.owner].filter(Boolean).length;
-    list.push({ id: 'pilot', title: 'First pilot', n: need + '/4', fresh: p.change });
-    return list;
+  function overviewHtml() {
+    var active = functions.filter(function (f) { return ucsOf(norm(f.name)).length; });
+    var idle = functions.filter(function (f) { return !ucsOf(norm(f.name)).length; });
+    var key = '<div class="needs-key">' + NEEDS.map(function (n) { return '<span><i class="sq ' + n.cls + '"></i>' + n.key + '</span>'; }).join('') + '</div>';
+    var h = '<div class="sh"><h2>Where AI applies' + (data.industry ? ' · ' + esc(data.industry) : '') + '</h2>' + key + '</div>';
+    if (!active.length) h += '<p class="empty">Drafting use cases…</p>';
+    h += '<div class="grid">' + active.map(function (f) {
+      var k = norm(f.name), list = ucsOf(k), nd = needsOf(k);
+      var titles = list.map(function (u) { return '<span>' + esc(titleOf(u, headline(u).head)) + '</span>'; }).join('');
+      var cnt = NEEDS.filter(function (n) { return nd[n.id].length; }).map(function (n) { return '<span title="' + n.key + '"><i class="sq ' + n.cls + '"></i><b>' + nd[n.id].length + '</b></span>'; }).join('');
+      return '<button class="fcard" data-fn="' + esc(k) + '"><span class="fh"><span class="fn">' + esc(f.name) + (changedIn(k) ? '<span class="dot" title="changed"></span>' : '') + '</span><span class="num" title="' + plural(list.length, 'use case') + '">' + list.length + '</span></span><span class="fuc">' + titles + '</span><span class="fneeds">' + (cnt || 'Nothing else drafted yet') + '</span></button>';
+    }).join('') + '</div>';
+    if (idle.length) h += '<div class="idle"><span class="k">No use case yet</span>' + idle.map(function (f) { var a = alsoOf(norm(f.name)).length; return '<button class="fchip" data-fn="' + esc(norm(f.name)) + '">' + esc(f.name) + (a ? '<small>' + a + ' also considered</small>' : '') + '</button>'; }).join('') + '</div>';
+    var cn = NEEDS.filter(function (n) { return company[n.id].length; });
+    if (cn.length) h += '<details class="fold"><summary>Across the company <small>' + cn.map(function (n) { return company[n.id].length + ' ' + n.key.toLowerCase(); }).join(' · ') + '</small></summary><div class="in">' + needsHtml(company, false) + '</div></details>';
+    return h;
   }
 
-  function srcLink(u) { return /^https?:\/\//.test(u || '') ? ' <a href="' + esc(u) + '" target="_blank" rel="noopener">source</a>' : ''; }
-
-  function itemHtml(i) {
-    var k = kind(i);
-    var h = '<li><div class="row"><span class="text">' + esc(i.text) + '</span>';
-    if (i.trust) h += '<span class="chip trust">' + esc(i.trust) + '</span>';
-    h += '<span class="chip ' + k + '">' + CHIP_TEXT[k] + '</span>';
-    if (i.change) h += '<span class="chip new">' + esc(i.change) + '</span>';
-    h += '</div>';
-    if (i.basis || i.url) h += '<div class="basis">' + esc(i.basis || '') + srcLink(i.url) + '</div>';
-    if (i.note) h += '<div class="note">' + esc(i.note) + '</div>';
-    return h + '</li>';
+  function functionHtml() {
+    var f = functions.filter(function (x) { return norm(x.name) === focus; })[0], list = ucsOf(focus), sh = shared[focus];
+    var sw = '<div class="switch"><button class="back" data-fn="">← All functions</button>' + functions.map(function (x) {
+      var k = norm(x.name); return '<button data-fn="' + esc(k) + '" aria-pressed="' + (k === focus) + '">' + esc(x.name) + '<span class="n">' + ucsOf(k).length + '</span></button>';
+    }).join('') + '</div>';
+    var h = sw + '<div class="fhead"><h3>' + esc(f.name) + '</h3>' + (f.basis ? '<div class="basis-line">' + esc(f.basis) + '</div>' : '') + '</div>';
+    h += list.length ? list.map(ucHtml).join('') : '<p class="empty">No use case mapped for this function yet.</p>';
+    if (sh && NEEDS.some(function (n) { return sh[n.id].length; })) h += '<div class="sub-h">Shared across ' + esc(f.name) + '</div>' + needsHtml(sh, false);
+    var a = alsoOf(focus);
+    if (a.length) h += '<details class="fold"><summary>Also considered <small>' + a.length + '</small></summary><div class="in"><ul class="also">' + a.map(function (x) { return '<li>' + esc(x.text) + '<div class="b">' + esc(x.basis || '') + ' ' + srcLink(x.url) + '</div></li>'; }).join('') + '</ul></div></details>';
+    return h;
   }
 
-  // Groups: company-wide first, then each function in order, then anything with an unlisted function. Empty groups are skipped.
-  function groups(items) {
-    var out = [];
-    function take(test) { return items.filter(test); }
-    out.push({ name: 'Whole company', items: take(function (i) { return !fnOf(i); }) });
-    functions.forEach(function (f) { var key = norm(f.name); out.push({ name: f.name, items: take(function (i) { return fnOf(i) === key; }) }); });
-    out.push({ name: 'Other', items: take(function (i) { return fnOf(i) && !known(fnOf(i)); }) });
-    return out.filter(function (g) { return g.items.length; });
+  function bottomHtml() {
+    var p = data.pilot || {}, pu = ucs.filter(function (u) { return u.id === pilotId; })[0];
+    var rows = [['Use case', pu ? titleOf(pu, headline(pu).head) : p.use_case], ['Team', p.team], ['Length', p.length], ['Measure', p.measure], ['Baseline', p.baseline], ['Owner', p.owner], ['Success', p.success]];
+    var shown = rows.filter(function (r) { return r[1]; }), todo = rows.slice(3).filter(function (r) { return !r[1]; }).map(function (r) { return r[0].toLowerCase(); });
+    var pilot = '<div class="box"><h3>Recommended first pilot' + (p.change ? ' ' + chip('new', p.change) : '') + '</h3>' + (shown.length ? '<dl>' + shown.map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + esc(r[1]) + '</dd>'; }).join('') + '</dl>' : '<p class="empty">Not chosen yet.</p>') + (todo.length && shown.length ? '<div class="todo">To settle: ' + todo.join(', ') + '</div>' : '') + '</div>';
+    var g = data.gaps || [];
+    var gi = function (x) { return '<li>' + esc(x.text) + (x.change ? ' ' + chip('new', x.change) : '') + (x.owner ? '<small>Owner: ' + esc(x.owner) + '</small>' : '') + '</li>'; };
+    var gaps = '<div class="box"><h3>Open gaps · ' + g.length + '</h3>' + (g.length ? '<ul>' + g.slice(0, 3).map(gi).join('') + '</ul>' + (g.length > 3 ? '<details><summary class="empty" style="cursor:pointer;padding:4px 0">' + (g.length - 3) + ' more</summary><ul>' + g.slice(3).map(gi).join('') + '</ul></details>' : '') : '<p class="empty">None found yet.</p>') + '</div>';
+    return '<div class="two">' + pilot + gaps + '</div>';
   }
 
-  function sectionHtml(s) {
-    var items = s.items.filter(visible);
-    var title = '<h2>' + esc(s.title) + (focus ? ' · ' + esc(nameOf(focus)) : '') + '</h2>';
-    if (!items.length) return title + '<p class="empty">' + (s.items.length ? 'Nothing here for this function.' : 'Drafting…') + '</p>';
-    if (!functions.length || !s.items.some(fnOf)) return title + '<ul class="items">' + items.map(itemHtml).join('') + '</ul>';
-    return title + groups(items).map(function (g) {
-      return '<h3 class="group"><span>' + esc(g.name) + '</span><span>' + g.items.length + '</span></h3><ul class="items">' + g.items.map(itemHtml).join('') + '</ul>';
-    }).join('');
-  }
-
-  function nameOf(key) { var f = functions.filter(function (x) { return norm(x.name) === key; })[0]; return f ? f.name : key; }
-
-  function mainHtml() {
-    if (open === 'gaps') {
-      if (!data.gaps.length) return '<h2>Gaps</h2><p class="empty">None found yet.</p>';
-      return '<h2>Gaps</h2><ul class="items">' + data.gaps.map(function (g) {
-        return '<li><div class="row"><span class="text">' + esc(g.text) + '</span>' + (g.change ? '<span class="chip new">' + esc(g.change) + '</span>' : '') + '</div>' + (g.owner ? '<div class="basis">Owner: ' + esc(g.owner) + '</div>' : '') + '</li>';
-      }).join('') + '</ul>';
-    }
-    if (open === 'pilot') {
-      var p = data.pilot || {};
-      var rows = [['Use case', p.use_case], ['Team', p.team], ['Length', p.length], ['Measure', p.measure], ['Baseline', p.baseline], ['Owner', p.owner], ['Success', p.success]];
-      return '<h2>Recommended first pilot</h2><dl class="pilot">' + rows.map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + (r[1] ? esc(r[1]) : '<span class="empty">to settle</span>') + '</dd>'; }).join('') + '</dl>';
-    }
-    var s = data.sections.filter(function (x) { return x.id === open; })[0] || data.sections[0];
-    return sectionHtml(s);
-  }
-
-  function countFor(key) {
-    var use = (data.sections.filter(function (s) { return s.id === 'use-cases'; })[0] || { items: [] }).items;
-    return use.filter(function (i) { return fnOf(i) === key; }).length;
-  }
-
-  function fbarHtml() {
-    if (!functions.length) return '';
-    var all = '<button data-fn="" aria-pressed="' + !focus + '">All functions</button>';
-    var chips = functions.filter(function (f) { var k = norm(f.name); return k === focus || data.sections.some(function (s) { return s.items.some(function (i) { return fnOf(i) === k; }); }); }).map(function (f) { var key = norm(f.name); return '<button data-fn="' + esc(key) + '" aria-pressed="' + (key === focus) + '">' + esc(f.name) + '<span class="n">' + countFor(key) + '</span></button>'; }).join('');
-    var sel = focus ? functions.filter(function (f) { return norm(f.name) === focus; })[0] : null;
-    var basis = sel && sel.basis ? '<div class="fbasis">' + esc(sel.basis) + '</div>' : '';
-    return '<div class="fbar"><div class="k">Functions' + (data.industry ? ' in ' + esc(data.industry) : '') + '</div><div class="fchips">' + all + chips + '</div>' + basis + '</div>';
-  }
-
-  var WIKI_MESSAGE = 'Set up my 10x Wiki from this blueprint.';
   function wikiHtml() {
     var w = data.wiki || { state: 'not_connected' };
-    var plan = (w.banks || w.pages) ? 'Creates ' + (w.banks || 0) + ' folder' + (w.banks === 1 ? '' : 's') + ' and ' + (w.pages || 0) + ' starter page' + (w.pages === 1 ? '' : 's') + ' from confirmed items only.' : 'Creates folders and starter pages from your confirmed items only.';
+    var plan = (w.banks || w.pages) ? 'Creates ' + plural(w.banks || 0, 'folder') + ' and ' + plural(w.pages || 0, 'starter page') + ' from confirmed items only.' : 'Creates folders and starter pages from your confirmed items only.';
     var h = '<div class="wiki"><h3>Set this up in your 10x Wiki</h3>';
     if (w.state === 'done') {
       h += '<p>Done. What was created:</p><p>' + (w.links || []).map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.title) + '</a>'; }).join(' · ') + '</p>';
@@ -236,27 +399,33 @@
   }
 
   function render() {
-    var t = totals();
-    var segs = data.sections.map(function (s) { var pct = s.items.length ? Math.round(100 * s.items.filter(settled).length / s.items.length) : 0; return '<span title="' + esc(s.title) + ': ' + pct + '% confirmed"><i style="width:' + pct + '%"></i></span>'; }).join('');
+    var t = counts(), total = t.confirmed + t.revised + t.peer + t.guess, done = t.confirmed + t.revised;
     var q = data.question && data.question.text && !data.signed_off
-      ? '<div class="question"><div class="k">Current question</div><p>' + esc(data.question.text) + '</p><div class="opts">' + (data.question.options || []).map(function (o) { return '<span>' + esc(o) + '</span>'; }).join('') + '</div>' + (data.question.tests ? '<div class="tests">Checks: ' + esc(data.question.tests) + '</div>' : '') + '</div>'
-      : '';
-    var rail = railEntries().map(function (e) { return '<button data-id="' + e.id + '" aria-current="' + (e.id === open) + '"><span>' + esc(e.title) + (e.fresh ? '<span class="dot" title="changed"></span>' : '') + '</span><span class="n">' + e.n + '</span></button>'; }).join('');
+      ? '<div class="question"><div class="k">Current question</div><p>' + esc(data.question.text) + '</p><div class="opts">' + (data.question.options || []).map(function (o) { return '<span>' + esc(o) + '</span>'; }).join('') + '</div>' + (data.question.tests ? '<div class="tests">Checks: ' + esc(data.question.tests) + '</div>' : '') + '</div>' : '';
+    var active = functions.filter(function (f) { return ucsOf(norm(f.name)).length; }).length;
     document.getElementById('app').innerHTML =
-      '<header><h1>AI blueprint: ' + esc(data.company) + '</h1><div class="sub">' + (data.signed_off ? 'Signed off' : 'Draft') + ' · updated ' + esc(data.updated) + '</div>' +
-      '<div class="counts"><span class="chip confirmed">' + t.confirmed + ' confirmed</span><span class="chip revised">' + t.revised + ' revised</span><span class="chip peer">' + t.peer + ' peer pattern</span><span class="chip guess">' + t.guess + ' guess</span></div>' +
-      '<div class="strip">' + segs + '</div></header>' + (data.problem ? '<div class="problem"><div class="k">Where you start</div><p>' + esc(data.problem) + '</p></div>' : '') + q + fbarHtml() +
-      '<div class="wrap"><nav aria-label="Sections">' + rail + '</nav><main>' + mainHtml() + '</main></div>' + wikiHtml();
-    Array.prototype.forEach.call(document.querySelectorAll('nav button'), function (b) { b.onclick = function () { open = b.getAttribute('data-id'); render(); }; });
-    Array.prototype.forEach.call(document.querySelectorAll('.fchips button'), function (b) { b.onclick = function () { focus = b.getAttribute('data-fn'); render(); }; });
+      '<header><div class="mark">10x</div><div class="ttl"><h1>AI blueprint: ' + esc(data.company) + '</h1><div class="sub">' + (data.signed_off ? 'Signed off' : 'Draft') + ' · updated ' + esc(data.updated) + ' · ' + plural(ucs.length, 'use case') + ' across ' + active + ' of ' + plural(functions.length, 'function') + '</div></div>' +
+      '<div class="legend">' + chip('confirmed', t.confirmed + ' confirmed') + chip('revised', t.revised + ' revised') + chip('peer', t.peer + ' peer pattern') + chip('guess', t.guess + ' guess') + '</div>' +
+      '<div class="prog"><span>' + done + ' of ' + total + ' confirmed</span><span class="bar"><i style="width:' + (total ? Math.round(100 * done / total) : 0) + '%"></i></span></div></header>' +
+      '<div class="strip">' + q + (data.problem ? '<div class="problem"><div class="k">Where you start</div><p>' + esc(data.problem) + '</p></div>' : '') + '</div>' +
+      (focus ? functionHtml() : overviewHtml()) + bottomHtml() + wikiHtml();
     var go = document.getElementById('wiki-go');
     if (go) go.onclick = function () {
       var msg = document.getElementById('wiki-msg');
       function copied() { msg.textContent = 'Copied: "' + WIKI_MESSAGE + '" Paste it in the chat to start.'; }
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(WIKI_MESSAGE).then(copied, function () { msg.textContent = 'Type in the chat: "' + WIKI_MESSAGE + '"'; });
-      else msg.textContent = 'Type in the chat: "' + WIKI_MESSAGE + '"';
+      function typed() { msg.textContent = 'Type in the chat: "' + WIKI_MESSAGE + '"'; }
+      try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(WIKI_MESSAGE).then(copied, typed); else typed(); } catch (e) { typed(); }
     };
   }
+
+  document.addEventListener('click', function (e) {
+    var fnb = e.target.closest && e.target.closest('[data-fn]');
+    if (fnb) { focus = fnb.getAttribute('data-fn'); render(); var a = document.getElementById('app'); if (a.scrollIntoView) a.scrollIntoView(); return; }
+    var nb = e.target.closest && e.target.closest('.nrb');
+    if (nb) { var box = nb.nextElementSibling, o = nb.getAttribute('aria-expanded') === 'true'; nb.setAttribute('aria-expanded', String(!o)); box.hidden = o; return; }
+    var bt = e.target.closest && e.target.closest('button.bt');
+    if (bt) { var c = bt.classList.toggle('clamp'); bt.setAttribute('aria-expanded', String(!c)); }
+  });
   render();
 })();
 </script>

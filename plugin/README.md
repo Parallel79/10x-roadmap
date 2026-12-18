@@ -11,7 +11,7 @@ Most AI planning starts with a long list of ideas. This plugin starts with the p
 
 You end with:
 
-- **A blueprint in six parts:** use cases, people and roles, systems and data, knowledge base, AI agents (and how much each one may do on its own), and governance.
+- **A blueprint by function:** each use case with what it needs: people and roles, systems and data, knowledge base, AI agents (and how much each one may do on its own), and governance.
 - **The gaps** still to close, each with an owner.
 - **One recommended first pilot,** with a team, a length, a measure, a starting baseline and an owner.
 

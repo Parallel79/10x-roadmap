@@ -57,11 +57,13 @@ For both:
 - `signed_off`: `true` only after the client signs off.
 - `problem`: the problem slowing the client down most, in their words. `""` until they say it. Shown at the top as where the blueprint starts.
 - `question`: the question you just asked. `text`, `options` (the choices, as written in chat), `tests` (which item it checks, plain words). Keep it in sync with the chat.
-- `functions`: the same list as in the research view. The view shows a filter only for functions that have an item.
-- `focus`: `""` (all functions). Set it to a function name only when the client asks to see one function.
+- `functions`: the same list as in the research view. The view opens on a card for each function that has a use case; the rest are listed as "No use case yet".
+- `focus`: `""` (the overview of all functions). Set it to a function name to open that function; do it when your current question is about one function.
 - `sections`: always these six, in this order, with these ids: `use-cases`, `people`, `systems`, `knowledge`, `agents`, `governance`. Each item:
   - `function`: the function it belongs to, written exactly as in `functions`. Required on every use case and every knowledge base item. Use `"Whole company"` for an item that serves everyone (e.g. the handbook). Optional on other sections.
-  - `text`: the item, one or two plain sentences. For a use case: the task, who checks it, the data it works from.
+  - Use cases only: `id` (short, lowercase, e.g. `screening`) and `title` (2 to 5 words). Every use case gets both.
+  - `use_case` (agents, knowledge, systems, governance, people): the `id` of the use case the item serves, or a list of ids if it serves several. This puts the item on that use case's card. Set it on every agent and on every item that exists for one use case. Leave it out for an item that serves a whole function (it then shows under that function) or the whole company.
+  - `text`: the item, one or two plain sentences. For a use case: the task, then `Checked by: …`, `Works from: …`, `Tool: …`, `Result: …` as in the research; the view turns those four into a fact list.
   - `label`: `peer pattern`, `guess about this firm`, `confirmed` or `revised`. Same as in chat. A use case the client picked from the research is `confirmed`.
   - `basis`: for a peer pattern, the firm and why it fits ("Linford & Co., a SOC 2 firm, does this"). For a guess, what you inferred from. For confirmed or revised, what the client said or picked ("You picked this. Day AI, 25 people, does it."). No internal IDs like AC-01.
   - `url`: the source link for a peer pattern, library or found today. Shown as a "source" link.
@@ -69,9 +71,9 @@ For both:
   - `note` (revised only): one line, what changed and why.
   - `change`: `new` or `changed` if this answer added or changed the item; remove it on the next update.
 - `gaps`: list of `{ "text", "owner" }`, plus `change` as above.
-- `pilot`: `use_case`, `team`, `length`, `measure`, `baseline`, `owner`, `success`. Leave a field `""` until it is settled. Add `"change": "changed"` when it changes.
+- `pilot`: `use_case`, `use_case_id` (the use case's `id`; marks it "first pilot" on its card), `team`, `length`, `measure`, `baseline`, `owner`, `success`. Leave a field `""` until it is settled. Add `"change": "changed"` when it changes.
 - `wiki.state`: `not_connected` if the 10x Wiki connector is not available; `connected` if it is; `done` after the librarian reports. `banks` and `pages`: how many folders and starter pages the setup would create, from confirmed items. `links` (done only): list of `{ "title", "url" }`.
-- `open`: the section id to show open: the one your current question is about, or `pilot` at the close.
+- No `open` field: the view opens on `focus`.
 
 ### The set-up button
 The view never writes to the wiki. Its button only copies "Set up my 10x Wiki from this blueprint." for the client to paste. When that message arrives in chat, start the librarian (step 7) if the blueprint is signed off; otherwise say what still needs confirming.
