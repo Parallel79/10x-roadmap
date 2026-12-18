@@ -37,10 +37,13 @@ The client sees the blueprint beside the chat, built from [blueprint-view.html](
 - Only if you have no artifact tool (e.g. Claude Code in a terminal), write it to `blueprint.html` in the working folder and tell the client the path once. This file is the one exception to "no files".
 
 ### JSON fields
-- `company`: company name. `updated`: today, YYYY-MM-DD.
+- `company`: company name. `industry`: the client's industry, plain words. `updated`: today, YYYY-MM-DD.
 - `signed_off`: `true` only after the client signs off.
 - `question`: the question you just asked. `text`, `options` (the choices, as written in chat), `tests` (which item it checks, plain words). Keep it in sync with the chat.
+- `functions`: the functions from the briefing's "Functions" list, in its order: `{ "name", "basis" }`. `basis` is one line on why it is here ("You said: sales team of 8", or "Typical for a SaaS firm your size"). The client filters the view by these.
+- `focus`: `""` (all functions). Set it to a function name only when the client asks to see one function.
 - `sections`: always these six, in this order, with these ids: `use-cases`, `people`, `systems`, `knowledge`, `agents`, `governance`. Each item:
+  - `function`: the function it belongs to, written exactly as in `functions`. Required on every use case and every knowledge base item. Use `"Whole company"` for an item that serves everyone (e.g. the handbook). Optional on other sections.
   - `text`: the item, one or two plain sentences. For a use case: the task, who checks it, the data it works from.
   - `label`: `peer pattern`, `guess`, `confirmed` or `revised`. Same as in chat.
   - `basis`: for a peer pattern, the firm and why it fits ("Linford & Co., a SOC 2 firm, does this"). For a guess, what you inferred from. For confirmed or revised, what the client said. No internal IDs like AC-01.
@@ -48,7 +51,7 @@ The client sees the blueprint beside the chat, built from [blueprint-view.html](
   - `trust` (agents only): `suggests`, `drafts`, `acts with approval` or `acts alone`.
   - `note` (revised only): one line, what changed and why.
   - `change`: `new` or `changed` if this answer added or changed the item; remove it on the next update.
-- `also`: the briefing's "Also considered" list: `{ "team", "text", "basis", "url" }`. Shown folded under use cases.
+- `also`: the briefing's "Also considered" list: `{ "function", "text", "basis", "url" }`. Shown under its function in use cases. Leave out "nothing found" lines; the view marks a function with no items itself.
 - `gaps`: list of `{ "text", "owner" }`, plus `change` as above.
 - `pilot`: `use_case`, `team`, `length`, `measure`, `baseline`, `owner`, `success`. Leave a field `""` until it is settled. Add `"change": "changed"` when it changes.
 - `wiki.state`: `not_connected` if the 10x Wiki connector is not available; `connected` if it is; `done` after the librarian reports. `banks` and `pages`: how many folders and starter pages the setup would create, from confirmed items. `links` (done only): list of `{ "title", "url" }`.

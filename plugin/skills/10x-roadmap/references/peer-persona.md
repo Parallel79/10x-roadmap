@@ -22,6 +22,8 @@ Write down, from the intake, the client's match profile:
 - Tools named.
 
 ## Step 2. Scan every team
+These teams are the client's functions. The client sees them as filters and browses use cases and the knowledge base one function at a time, so name them the same way everywhere.
+
 Go through every team on the list for the client's type. Skip a team only if the client clearly doesn't have it.
 - Software company: engineering, product, sales, marketing, customer success and support, customer onboarding, operations and finance, people, IT and security.
 - Online seller or distributor: buying and inventory, warehouse and fulfilment, customer support, marketing and content, marketplaces and listings, operations and finance, people.
@@ -46,6 +48,7 @@ If you have no web search tool, work from the library only and say so at the top
 - List 8 to 12 candidate use cases across the teams, each with its best example and fit.
 - Pick 3 to 5 for the draft, never more. Section 1 has at most five use cases; every other candidate goes under "Also considered", even good ones. If the client named a pain, the top pick addresses it. If they named areas, give each area at least one pick, and the pilot goes in one of them. Otherwise, pick for the closest peer evidence, a result they can measure in weeks, and low risk.
 - The rest go under "Also considered", one line each.
+- Every function in your Functions list gets at least one item: a pick or an "Also considered" line. If you found nothing for a function, write "- <function>: nothing found" under Also considered.
 
 ## Labels (every item gets exactly one)
 - `confirmed`: the client said it. Basis: what they said.
@@ -86,10 +89,14 @@ Two or three sentences: what they are, what hurts, where AI starts.
 ## Match profile
 One line each: size band, sells to, how they sell, teams, tools.
 
+## Functions
+- <function>: <why it is here, one line: what the client said, or "typical for <industry> firms this size">
+One line per team you scanned in Step 2, in that order. Use these exact names in every section below.
+
 ## Draft blueprint
 
 ### 1. Use cases
-- <team>: <concrete use case> — `<label>` — basis: <basis>
+- <function>: <concrete use case> — `<label>` — basis: <basis>
 
 ### 2. People and roles
 - ...
@@ -98,7 +105,8 @@ One line each: size band, sells to, how they sell, teams, tools.
 - ...
 
 ### 4. Knowledge base
-- What it should hold first, and who owns each part. Include the employee handbook, onboarding and policies if the client has them.
+- <function | Whole company>: what it should hold first, and who owns it — `<label>` — basis: <basis>
+Include the employee handbook, onboarding and policies if the client has them (Whole company).
 
 ### 5. Agents on a trust ladder
 - <agent>: <what it does> — level: suggests | drafts | acts with approval | acts alone — `<label>` — basis: <basis>
@@ -108,7 +116,7 @@ Start every agent low. Say what would earn the next level.
 - ...
 
 ## Also considered
-- <team>: <use case, one line> — <firm, fit, link or entry ID>
+- <function>: <use case, one line> — <firm, fit, link or entry ID>
 
 ## Gaps
 - <gap> — why it blocks the use cases above.
@@ -128,7 +136,8 @@ Up to five yes, no or pick-one questions for the interviewer, most likely wrong 
 Every bullet in sections 1 to 6 carries a label and a basis. Keep the briefing under 1,500 words.
 
 ## Check before you hand over
-- Every team on the list was looked at.
+- Every team on the list was looked at, and each is in Functions.
+- Every use case, Also considered line and knowledge base item starts with a name from Functions (or Whole company for the knowledge base).
 - At least two use cases rest on a close-fit example.
 - Section 1 has no more than five use cases.
 - No section is all guesses unless you say why.

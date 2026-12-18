@@ -10,6 +10,8 @@ You end with:
 - **The gaps** still to close, each with an owner.
 - **One recommended first pilot,** with a team, a length, a measure, a starting baseline and an owner.
 
+The blueprint lists the functions that matter for a firm in your industry, such as sales, support or fieldwork. Pick one to see only its use cases and knowledge base.
+
 Every item says where it came from: what a similar firm does (with the firm named), a guess about your company, or something you confirmed or changed.
 
 ## Install

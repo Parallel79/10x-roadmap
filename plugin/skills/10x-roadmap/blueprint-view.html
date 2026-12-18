@@ -56,9 +56,6 @@
   .chip.trust { color: var(--muted); background: var(--soft); font-weight: 500; }
   .chip.new { color: #fff; background: var(--rev); }
   .basis a { color: inherit; }
-  details.also { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
-  details.also summary { cursor: pointer; font-size: 13px; font-weight: 600; }
-  details.also .team { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-right: 6px; }
   dl.pilot { display: grid; grid-template-columns: 110px 1fr; gap: 6px 12px; margin: 0; }
   dl.pilot dt { color: var(--muted); }
   dl.pilot dd { margin: 0; }
@@ -69,6 +66,17 @@
   .wiki button:disabled { opacity: .4; cursor: not-allowed; }
   .wiki .msg { font-size: 12px; color: var(--muted); margin-top: 6px; }
   .empty { color: var(--muted); }
+  .fbar { padding: 10px 20px; border-bottom: 1px solid var(--line); }
+  .fbar .k { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+  .fchips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .fchips button { font: inherit; font-size: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 3px 10px; cursor: pointer; }
+  .fchips button:hover { background: var(--soft); }
+  .fchips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .fchips button .n { opacity: .6; margin-left: 4px; }
+  .fbasis { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  h3.group { display: flex; justify-content: space-between; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 18px 0 2px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+  h3.group:first-of-type { margin-top: 4px; }
+  li.considered .text { color: var(--muted); }
   @media (max-width: 620px) {
     .wrap { grid-template-columns: minmax(0, 1fr); }
     nav { border-right: 0; border-bottom: 1px solid var(--line); display: flex; overflow-x: auto; gap: 4px; padding: 8px; }
@@ -81,9 +89,12 @@
 <script type="application/json" id="blueprint-data">
 {
   "company": "Company name",
-  "updated": "2026-12-17",
+  "industry": "Industry",
+  "updated": "2026-12-18",
   "signed_off": false,
   "question": { "text": "First question", "options": ["Yes", "No"], "tests": "Which item this checks" },
+  "functions": [],
+  "focus": "",
   "sections": [
     { "id": "use-cases", "title": "Use cases", "items": [] },
     { "id": "people", "title": "People and roles", "items": [] },
@@ -105,11 +116,21 @@
   var data = JSON.parse(document.getElementById('blueprint-data').textContent);
   var LABELS = { 'peer pattern': 'peer', 'guess': 'guess', 'guess about this firm': 'guess', 'confirmed': 'confirmed', 'revised': 'revised' };
   var CHIP_TEXT = { peer: 'peer pattern', guess: 'guess', confirmed: 'confirmed', revised: 'revised' };
+  var WIDE = ['', 'whole company', 'all', 'company-wide', 'company wide', 'all functions', 'everyone'];
   var open = data.open || 'use-cases';
+  var functions = (data.functions || []).map(function (f) { return typeof f === 'string' ? { name: f } : f; }).filter(function (f) { return f && f.name; });
+  var focus = norm(data.focus);
+  if (focus && !functions.some(function (f) { return norm(f.name) === focus; })) focus = '';
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function norm(s) { return String(s == null ? '' : s).trim().toLowerCase(); }
   function kind(item) { return LABELS[(item.label || '').toLowerCase()] || 'guess'; }
   function settled(item) { var k = kind(item); return k === 'confirmed' || k === 'revised'; }
+  function fnOf(item) { var f = norm(item['function'] || item.team); return WIDE.indexOf(f) >= 0 ? '' : f; }
+  function known(f) { return functions.some(function (x) { return norm(x.name) === f; }); }
+  // An item shows under the filter if it belongs to that function or to the whole company.
+  function visible(item) { var f = fnOf(item); return !focus || !f || f === focus; }
+  function also() { return (data.also || []).filter(visible); }
 
   function totals() {
     var t = { confirmed: 0, revised: 0, peer: 0, guess: 0 };
@@ -119,9 +140,10 @@
 
   function railEntries() {
     var list = data.sections.map(function (s) {
-      var done = s.items.filter(settled).length;
-      var fresh = s.items.some(function (i) { return i.change; });
-      return { id: s.id, title: s.title, n: done + '/' + s.items.length, fresh: fresh };
+      var shown = s.items.filter(visible);
+      var done = shown.filter(settled).length;
+      var fresh = shown.some(function (i) { return i.change; });
+      return { id: s.id, title: s.title, n: done + '/' + shown.length, fresh: fresh };
     });
     list.push({ id: 'gaps', title: 'Gaps', n: String(data.gaps.length), fresh: data.gaps.some(function (g) { return g.change; }) });
     var p = data.pilot || {}; var need = [p.use_case, p.measure, p.baseline, p.owner].filter(Boolean).length;
@@ -143,6 +165,50 @@
     return h + '</li>';
   }
 
+  function alsoHtml(a) {
+    return '<li class="considered"><div class="row"><span class="text">' + esc(a.text) + '</span><span class="chip trust">also considered</span></div>' + ((a.basis || a.url) ? '<div class="basis">' + esc(a.basis || '') + srcLink(a.url) + '</div>' : '') + '</li>';
+  }
+
+  // Groups: company-wide first, then each function in order, then anything with an unlisted function.
+  function groups(items, alsoList) {
+    var out = [];
+    function take(list, test) { return list.filter(test); }
+    var wide = take(items, function (i) { return !fnOf(i); });
+    if (wide.length) out.push({ name: 'Whole company', items: wide, also: [] });
+    functions.forEach(function (f) {
+      var key = norm(f.name);
+      if (focus && key !== focus) return;
+      out.push({ name: f.name, items: take(items, function (i) { return fnOf(i) === key; }), also: take(alsoList, function (a) { return fnOf(a) === key; }), fn: true });
+    });
+    var other = take(items, function (i) { return fnOf(i) && !known(fnOf(i)); });
+    var otherAlso = take(alsoList, function (a) { return !fnOf(a) || !known(fnOf(a)); });
+    if (other.length || otherAlso.length) out.push({ name: 'Other', items: other, also: otherAlso });
+    return out;
+  }
+
+  function sectionHtml(s) {
+    var items = s.items.filter(visible);
+    var isUse = s.id === 'use-cases';
+    var alsoList = isUse ? also() : [];
+    var title = '<h2>' + esc(s.title) + (focus ? ' · ' + esc(nameOf(focus)) : '') + '</h2>';
+    var grouped = functions.length && (isUse || s.items.some(fnOf));
+    if (!grouped) {
+      if (!items.length && !alsoList.length) return title + '<p class="empty">' + (s.items.length ? 'Nothing here for this function.' : 'Drafting…') + '</p>';
+      return title + '<ul class="items">' + items.map(itemHtml).join('') + alsoList.map(alsoHtml).join('') + '</ul>';
+    }
+    var h = title;
+    groups(items, alsoList).forEach(function (g) {
+      if (!isUse && !g.items.length) return;
+      h += '<h3 class="group"><span>' + esc(g.name) + '</span><span>' + g.items.length + (isUse && g.also.length ? ' + ' + g.also.length + ' considered' : '') + '</span></h3>';
+      if (!g.items.length && !g.also.length) { h += '<p class="empty">Looked at. No peer example found yet.</p>'; return; }
+      h += '<ul class="items">' + g.items.map(itemHtml).join('') + g.also.map(alsoHtml).join('') + '</ul>';
+    });
+    if (h === title) h += '<p class="empty">' + (s.items.length ? 'Nothing here for this function.' : 'Drafting…') + '</p>';
+    return h;
+  }
+
+  function nameOf(key) { var f = functions.filter(function (x) { return norm(x.name) === key; })[0]; return f ? f.name : key; }
+
   function mainHtml() {
     if (open === 'gaps') {
       if (!data.gaps.length) return '<h2>Gaps</h2><p class="empty">None found yet.</p>';
@@ -156,15 +222,21 @@
       return '<h2>Recommended first pilot</h2><dl class="pilot">' + rows.map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + (r[1] ? esc(r[1]) : '<span class="empty">to settle</span>') + '</dd>'; }).join('') + '</dl>';
     }
     var s = data.sections.filter(function (x) { return x.id === open; })[0] || data.sections[0];
-    if (!s.items.length) return '<h2>' + esc(s.title) + '</h2><p class="empty">Drafting…</p>';
-    var h = '<h2>' + esc(s.title) + '</h2><ul class="items">' + s.items.map(itemHtml).join('') + '</ul>';
-    var also = data.also || [];
-    if (s.id === 'use-cases' && also.length) {
-      h += '<details class="also"><summary>Also considered: what peers do (' + also.length + ')</summary><ul class="items">' + also.map(function (a) {
-        return '<li><div class="row"><span class="text">' + (a.team ? '<span class="team">' + esc(a.team) + '</span>' : '') + esc(a.text) + '</span></div>' + ((a.basis || a.url) ? '<div class="basis">' + esc(a.basis || '') + srcLink(a.url) + '</div>' : '') + '</li>';
-      }).join('') + '</ul></details>';
-    }
-    return h;
+    return sectionHtml(s);
+  }
+
+  function countFor(key) {
+    var use = (data.sections.filter(function (s) { return s.id === 'use-cases'; })[0] || { items: [] }).items;
+    return use.filter(function (i) { return fnOf(i) === key; }).length + (data.also || []).filter(function (a) { return fnOf(a) === key; }).length;
+  }
+
+  function fbarHtml() {
+    if (!functions.length) return '';
+    var all = '<button data-fn="" aria-pressed="' + !focus + '">All functions</button>';
+    var chips = functions.map(function (f) { var key = norm(f.name); return '<button data-fn="' + esc(key) + '" aria-pressed="' + (key === focus) + '">' + esc(f.name) + '<span class="n">' + countFor(key) + '</span></button>'; }).join('');
+    var sel = focus ? functions.filter(function (f) { return norm(f.name) === focus; })[0] : null;
+    var basis = sel && sel.basis ? '<div class="fbasis">' + esc(sel.basis) + '</div>' : '';
+    return '<div class="fbar"><div class="k">Functions' + (data.industry ? ' in ' + esc(data.industry) : '') + '</div><div class="fchips">' + all + chips + '</div>' + basis + '</div>';
   }
 
   var WIKI_MESSAGE = 'Set up my 10x Wiki from this blueprint.';
@@ -194,9 +266,10 @@
     document.getElementById('app').innerHTML =
       '<header><h1>AI blueprint: ' + esc(data.company) + '</h1><div class="sub">' + (data.signed_off ? 'Signed off' : 'Draft') + ' · updated ' + esc(data.updated) + '</div>' +
       '<div class="counts"><span class="chip confirmed">' + t.confirmed + ' confirmed</span><span class="chip revised">' + t.revised + ' revised</span><span class="chip peer">' + t.peer + ' peer pattern</span><span class="chip guess">' + t.guess + ' guess</span></div>' +
-      '<div class="strip">' + segs + '</div></header>' + q +
+      '<div class="strip">' + segs + '</div></header>' + q + fbarHtml() +
       '<div class="wrap"><nav aria-label="Sections">' + rail + '</nav><main>' + mainHtml() + '</main></div>' + wikiHtml();
     Array.prototype.forEach.call(document.querySelectorAll('nav button'), function (b) { b.onclick = function () { open = b.getAttribute('data-id'); render(); }; });
+    Array.prototype.forEach.call(document.querySelectorAll('.fchips button'), function (b) { b.onclick = function () { focus = b.getAttribute('data-fn'); render(); }; });
     var go = document.getElementById('wiki-go');
     if (go) go.onclick = function () {
       var msg = document.getElementById('wiki-msg');
