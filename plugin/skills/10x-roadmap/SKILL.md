@@ -8,12 +8,25 @@ description: Build an AI blueprint for a company. Runs a short intake, briefs fr
 Run the chain in order. Do not skip a step. Do not open with a blank canvas.
 
 1. **Intake.** Follow [references/intake.md](references/intake.md). Industry, company type and size, what they sell, customers, main tools. Under a minute.
-2. **Briefing.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It returns a draft blueprint with every item labelled and sourced. The client does not see the briefing.
-3. **Interview.** Follow [references/interviewer.md](references/interviewer.md). Show the draft first. Then ask one yes, no or pick-one question at a time, most likely wrong first.
-4. **Close.** Recommend one first pilot with a measure, list the open gaps, and offer the wiki setup if the 10x Wiki connector is connected.
-5. **Librarian.** Only after sign-off and only on a yes. Follow [references/librarian.md](references/librarian.md).
+2. **Tell the client what happens next.** The briefing takes a few minutes, so say so before you start. See "While you build the draft" below.
+3. **Briefing.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It returns a draft blueprint with every item labelled and sourced. The client does not see the briefing.
+4. **Interview.** Follow [references/interviewer.md](references/interviewer.md). Show the draft first. Then ask one yes, no or pick-one question at a time, most likely wrong first.
+5. **Close.** Recommend one first pilot with a measure, list the open gaps, and offer the wiki setup if the 10x Wiki connector is connected.
+6. **Librarian.** Only after sign-off and only on a yes. Follow [references/librarian.md](references/librarian.md).
 
 Every path in this skill and its reference files is relative to this skill's folder (the folder holding this SKILL.md). Read each reference file when you reach its step, not before.
+
+## While you build the draft
+When the client confirms the intake, your reply must open with this message, written as text before your first tool call in that turn. Reading files first and talking later is a failure: the client would wait minutes in silence. Use this shape, in your own words:
+
+> Thanks, that's enough to start. Here's what happens next. It takes a few minutes.
+> 1. I look at what firms like yours (name their industry) already do with AI, from published examples.
+> 2. I draft your blueprint: use cases, people and roles, systems and data, knowledge base, AI agents and governance, plus one recommended first pilot.
+> 3. I show you the draft and we check it together, one quick question at a time. You correct anything I got wrong.
+
+Then, while you work, post one short line of text right before the tool calls of each stage, e.g. "Reading examples from e-commerce and distribution firms…", "Checking how firms handle the handbook, onboarding and policies…", "Drafting your blueprint…", "Picking the first pilot…". One line each, no more than four in all.
+
+Never name files, folders, peer-pattern IDs or "the briefing". Never show draft items in these lines; the draft comes all at once with the interviewer's first message.
 
 ## The blueprint view
 The client sees the blueprint beside the chat, built from [blueprint-view.html](blueprint-view.html).
@@ -39,4 +52,4 @@ The client sees the blueprint beside the chat, built from [blueprint-view.html](
 - `open`: the section id to show open: the one your current question is about, or `pilot` at the close.
 
 ### The set-up button
-The view never writes to the wiki. Its button only copies "Set up my 10x Wiki from this blueprint." for the client to paste. When that message arrives in chat, start the librarian (step 5) if the blueprint is signed off; otherwise say what still needs confirming.
+The view never writes to the wiki. Its button only copies "Set up my 10x Wiki from this blueprint." for the client to paste. When that message arrives in chat, start the librarian (step 6) if the blueprint is signed off; otherwise say what still needs confirming.

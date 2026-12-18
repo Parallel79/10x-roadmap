@@ -56,7 +56,9 @@ Write "unknown" for a field you can't guess. Don't pad.
 ## Output
 Do not write or save files. Everything stays in this conversation.
 
-After the client says yes, write the profile in your reply, in this form, then move straight on to the briefing step:
+After the client says yes:
+1. Before any tool call, reply with the "what happens next" message from "While you build the draft" in SKILL.md.
+2. Then go on to the briefing with the profile in this form. The client already confirmed it, so do not show it again:
 
 ```
 # Intake profile
