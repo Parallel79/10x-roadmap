@@ -8,13 +8,13 @@ Build files live in the private repo Parallel79/10x-roadmap-plugin-dev, cloned i
 - `dev/evals/results.md`: every test run, failures included, and what it taught.
 
 ## Where we are (18 Dec 2026)
-- v0.4.0 is the current version (research first, then the client's blueprint); v0.3.1 was the last one checked in Cowork. Install: `/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap`. Not yet submitted to the Claude directory.
-- Since v0.2: the persona scans every function and researches the web (v0.2.0); the views filter by function (v0.3.0); use cases follow a fixed format (v0.3.1). v0.4.0: the first view is research the client picks from; one open question asks for the problem slowing them down most; the blueprint view holds only their picks and that problem (plan: `dev/docs/research-first-plan.md`).
-- Test results for every version are in `dev/evals/results.md`. v0.4.0 not yet checked in Cowork.
+- v0.5.0 is the current version (blueprint view organised by function); v0.3.1 was the last one checked in Cowork. Install: `/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap`. Not yet submitted to the Claude directory.
+- Since v0.2: the persona scans every function and researches the web (v0.2.0); the views filter by function (v0.3.0); use cases follow a fixed format (v0.3.1). v0.4.0: the first view is research the client picks from; one open question asks for the problem slowing them down most; the blueprint view holds only their picks and that problem (plan: `dev/docs/research-first-plan.md`). v0.5.0: the blueprint view opens on one card per function; a function opens to its use cases, each with what it needs (agent, knowledge, data, governance, people). Use cases carry `id` and `title`; other items link with `use_case`; the pilot with `use_case_id`.
+- Test results for every version are in `dev/evals/results.md`. v0.4.0 and v0.5.0 not yet checked in Cowork.
 - Build order steps 1 to 8 done. Open: Shahed plays the audit-firm scenario before that client sees it.
 - Library expansion runs in its own repo, Parallel79/10x-usecases (plan: `dev/docs/10x-usecases-plan.md`).
 
-Next: Shahed checks v0.4.0 in Cowork; pull in the expanded library when 10x-usecases exports it; directory submission.
+Next: Shahed checks v0.5.0 in Cowork; pull in the expanded library when 10x-usecases exports it; directory submission.
 
 Open decisions (Shahed): when to submit; final icon (taken once, at the first portal save), license and data handling answers; "knowledge base" or "memory bank"; whether one sign-off yes confirms every item.
 
@@ -45,7 +45,8 @@ Open decisions (Shahed): when to submit; final icon (taken once, at the first po
   Continue with `-r <session_id>`. Read tool calls and text from the stream.
 - Test one reference alone with `--append-system-prompt "$(cat <file>)"` plus the skill folder path.
 - Stand-in servers in `dev/evals/harness/mock-10x-wiki/`: `server.mjs` (10x Wiki) and `artifact-server.mjs` (an artifact panel; `claude -p` has none).
-- View check: for both views, the HTML outside the JSON block (`research-data`, `blueprint-data`) must equal its template; no internal IDs (AC-, SA-, EC-, PO-).
+- View check: `python3 -I dev/evals/harness/check_views.py <artifacts.jsonl>`. For both views, the HTML outside the JSON block must equal its template; no internal IDs (AC-, SA-, EC-, PO-). For the blueprint, every use case has `id` and `title`, every `use_case` link and `pilot.use_case_id` resolves, every agent is linked.
+- Render check: `node dev/evals/harness/render_check.cjs <view.html> <out-dir>` (needs playwright on `NODE_PATH`): light and dark, 1100px and 390px, console errors, every function shown, needs per use case, contrast.
 - Thoroughness test: after any persona change, run the five profiles in `dev/evals/runs/thoroughness/` (`run4.sh`) and grade with `python3 -I dev/evals/harness/grade_thoroughness.py dev/evals/runs/thoroughness plugin/skills/10x-roadmap/peer-patterns`. Read the research too; the grader checks form, not judgment.
 - Cowork can't run headless, and driving the desktop app takes over the user's screen. Ask Shahed to run it, then read the window through the accessibility tree.
 

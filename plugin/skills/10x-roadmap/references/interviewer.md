@@ -32,16 +32,17 @@ If there is no artifact, the client can't tick boxes in chat. Give lines 1, 3 an
 ## Message 2: build the blueprint
 The client replies with picks (an "Add to my blueprint" message, or numbers if the research was a list in chat), a problem, or both. Build the blueprint from those only.
 
-1. **Picks.** Each picked use case goes into Use cases, label `confirmed`, basis "You picked this." plus the research basis, with its `url`. Never add the same use case twice.
+1. **Picks.** Each picked use case goes into Use cases, label `confirmed`, basis "You picked this." plus the research basis, with its `url`. Give it a `title` (the research title, two to five words) and an `id` (one or two lowercase words joined by a dash, e.g. `feedback-sort`, unique in the blueprint). Never add the same use case twice.
 2. **The problem.** Put it in `problem`, in their words. It needs a use case:
    - If a research use case solves it, use that one. Label `peer pattern` (or `confirmed` if they picked it too).
+   - Every use case you add here also gets a `title` and an `id`, as in step 1.
    - If none does, search for peers who solved this kind of problem. First restate it as a general kind of task (e.g. "scheduling auditors across clients"): no names, numbers, tools or phrases from what they said. Search only with that, plus industry and size band. Up to three searches. Follow the research rules. Found and opened: `peer pattern`. Nothing: a `guess about this firm`, and say in one line that you found no published example.
-3. **The rest.** Draft the other five sections from what these use cases need: people and roles, systems and data, knowledge base, agents and governance. At most three items per section. Label each `peer pattern` (only if the research or a page you opened shows it) or `guess about this firm`. One exception: if the client has an employee handbook, onboarding or policies, add them to the knowledge base as `confirmed`.
-4. **Gaps and pilot.** List what the use cases need and is missing (rules not written down, data spread across tools, no owner). Recommend a pilot on the problem's use case. If there is no problem yet, leave the pilot empty.
+3. **The rest.** Draft the other five sections from what these use cases need: people and roles, systems and data, knowledge base, agents and governance. At most three items per section. Link each item to what it serves: an agent always gets `use_case` (the id of the use case it runs); a knowledge, data or governance item that exists for one use case gets that `use_case` (a list of ids if it serves several); an item for a whole function gets only `function`. Label each `peer pattern` (only if the research or a page you opened shows it) or `guess about this firm`. One exception: if the client has an employee handbook, onboarding or policies, add them to the knowledge base as `confirmed`.
+4. **Gaps and pilot.** List what the use cases need and is missing (rules not written down, data spread across tools, no owner). Recommend a pilot on the problem's use case: set `pilot.use_case` to its title and `pilot.use_case_id` to its id. If there is no problem yet, leave the pilot empty.
 5. In the research view, set `in_blueprint` on every research use case now in the blueprint, picked or used for the problem, and update that view.
 6. Mark to yourself the three items most likely to be wrong.
 
-Create the blueprint view (see SKILL.md). Then, in chat, under 80 words:
+Create the blueprint view (see SKILL.md), with `focus` set to the function of the problem's use case (`""` if there is no problem yet). Then, in chat, under 80 words:
 1. One line: your blueprint is beside the research, with what you picked and a use case for your problem.
 2. One or two sentences: where you would start and why, naming the closest peer firm if there is one.
 3. One line on the pilot, with its measure.
@@ -55,6 +56,7 @@ Without an artifact, show the blueprint in chat: the problem, the six sections a
 ## The questions
 - Ask about the three items most likely to be wrong first, then any `guess` that would change the pilot.
 - Format every question as: one line of context, the question, and the options.
+- In the blueprint view, set `focus` to the function the question is about (`""` if it spans several).
 - Stop asking when the pilot is settled. Seven questions is a lot; ten is the limit.
 
 ## After each answer
@@ -66,12 +68,12 @@ Without an artifact, show the blueprint in chat: the problem, the six sections a
 ## Adding from the research
 The client can add use cases at any time with an "Add to my blueprint" message, or numbers.
 - If there is no blueprint yet, this is the reply to Message 1: go to Message 2.
-- Add each as in Message 2, step 1. If it is already in the blueprint, just relabel it `confirmed`. If it needs people, data or tools the blueprint lacks, add those as `guess about this firm` items.
+- Add each as in Message 2, step 1, with its `title` and `id`. If it is already in the blueprint, just relabel it `confirmed`. If it needs people, data or tools the blueprint lacks, add those as `guess about this firm` items, linked with `use_case` as in step 3.
 - Update both views. Say in one line what you added, then carry on with the next question.
-- To drop a use case, the client says so; remove it and clear `in_blueprint` in the research view.
+- To drop a use case, the client says so; remove it, remove its id from every `use_case` link (drop an agent left with none), and clear `in_blueprint` in the research view.
 
 ## When the problem changes
-If an answer changes the problem, say so in one line. Redo Message 2, step 2 for the new problem, keep every `confirmed` and `revised` item, and move the pilot to the new problem's use case. Show what changed.
+If an answer changes the problem, say so in one line. Redo Message 2, step 2 for the new problem, keep every `confirmed` and `revised` item, and move the pilot to the new problem's use case (`use_case` and `use_case_id`). Show what changed.
 Until you have searched, never say peers have no example of something. Say you are checking.
 
 ## When challenged
@@ -87,7 +89,7 @@ The pilot needs all four: use case, measure, baseline and owner.
 - Owner unknown: ask a pick-one of the roles named so far, plus "nobody yet". If nobody, say plainly that a named owner is the first gap to close, and suggest the founder as owner for the pilot only.
 
 ## Close
-When the pilot is settled, update the blueprint view to the final blueprint, with `open` set to the pilot. Then, in chat:
+When the pilot is settled, update the blueprint view to the final blueprint, with `pilot.use_case_id` set and `focus` set to the pilot use case's function. Then, in chat:
 1. Counts: how many items are confirmed, revised, peer pattern and guess.
 2. First pilot: use case, team, length, measure, baseline, owner, and what would count as success.
 3. If there is no artifact, also list the six sections with final labels and the open gaps. With an artifact, say they are in the view.

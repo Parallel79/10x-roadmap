@@ -65,7 +65,7 @@ Every use case uses this exact format, all six parts, in this order:
 
 `- <title> | <task: what the AI does> | Checked by: <role> | Works from: <the data, and where it lives> | Tool: <kind of tool> | Result: <what the peer reported, or "not reported"> — fit: <close | partial | far> — basis: <source>`
 
-The title is three to six plain words. Example:
+The title is two to five plain words; the blueprint reuses it as is. Example:
 `- Sort product feedback | AI files each feedback message as a bug or a feature request | Checked by: product lead, weekly | Works from: support inbox and call notes | Tool: AI sorting in the issue tracker | Result: no one sorts by hand — fit: close — basis: SA-01, Day AI, 25 people, undated, https://linear.app/customers/day-ai`
 
 Basis: the source. Library: entry ID, firm, size, year and the link copied character for character from the entry's Source line. Found today: "found today", firm, size, year and link. Short. No quotes.
