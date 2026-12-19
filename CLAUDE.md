@@ -32,7 +32,7 @@ Open decisions (Shahed): when to submit; final icon (taken once, at the first po
 - The four agents are reference files in `plugin/skills/10x-usecases/references/`, not `agents/`: claude.ai chat ignores plugin agents, and three of the four talk to the client.
 - Before every commit that touches `plugin/`: `claude plugin validate . && claude plugin validate plugin --strict`, and bump `version` in `plugin/.claude-plugin/plugin.json`. Installed copies, Cowork included, only update when it changes.
 - Commit build files (results, scenarios, decisions) from inside `dev/`.
-- The full pre-public history is in the private repo Parallel79/10x-roadmap-plugin (remote `archive`). Never push old-history branches to `origin`.
+- The full pre-public history is in the private repo Parallel79/10x-usecases-plugin-archive (remote `archive`; was 10x-roadmap-plugin). Never push old-history branches to `origin`.
 
 ## How to work
 - Test by running, not by reading. Every change gets a scenario run before it is done; record it in `dev/evals/results.md`.
