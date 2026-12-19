@@ -1,9 +1,9 @@
 ---
-name: 10x-roadmap
+name: 10x-usecases
 description: Build an AI blueprint for a company. Runs a short intake, shows what similar firms already do with AI, by function, from Parallel79's curated 10xUsecases library, lets the client pick use cases from it, asks for the problem slowing them down most, then builds and confirms the blueprint one question at a time and ends with a recommended first pilot. Use when someone asks for their AI blueprint, AI roadmap, or where AI should start in their company.
 ---
 
-# 10xRoadmap
+# 10xUsecases
 
 Run the chain in order. Do not skip a step.
 

@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "10x-roadmap",
+      "name": "10x-usecases",
       "source": "./plugin",
       "version": "0.6.0",
       "description": "Builds an AI blueprint for your company in one short conversation, ending with one recommended first pilot.",

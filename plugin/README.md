@@ -1,11 +1,11 @@
-# 10xRoadmap
+# 10xUsecases
 
 Find out where AI should start in your company, in one short conversation.
 
 Most AI planning starts with a long list of ideas. This plugin starts with the problem that is slowing you down most.
 
 1. It asks who you are and what you sell.
-2. It shows what similar firms already do with AI, function by function, from Parallel79's 10xUsecases library, with a source for each example, and shows it to you.
+2. It shows what similar firms already do with AI, function by function, from the 10xUsecases library, with a source for each example.
 3. You tick the examples that fit you and add them to your blueprint, and you tell it the one problem you most want fixed.
 4. It builds your blueprint from those, then checks it with you one quick question at a time: yes, no, or pick one. When you push back, it changes the blueprint and tells you what changed.
 
@@ -24,18 +24,18 @@ Every item says where it came from: what a similar firm does (with the firm name
 In Claude Code:
 
 ```
-/plugin install 10x-roadmap --marketplace Parallel79/10x-roadmap
+/plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin
 ```
 
 ## Use
 
-Type `/10x-roadmap`, or ask Claude: "Build my AI blueprint." or "Where should AI start in our company?"
+Type `/10x-usecases`, or ask Claude: "Build my AI blueprint." or "Where should AI start in our company?"
 
 The research and your blueprint appear beside the chat, and the blueprint updates after every answer. In Claude Code they are saved as `research.html` and `blueprint.html` in your working folder, and you pick from the research by number in the chat.
 
 ## Where the examples come from
 
-Every example comes from **10xUsecases**, Parallel79's curated library of what real firms do with AI: each one names the firm and links to a source page we opened and checked. The plugin does not search the web; you can always ask your Claude to do that yourself. Today the library covers:
+Every example comes from the 10xUsecases library, Parallel79's curated list of what real firms do with AI: each one names the firm and links to a source page we opened and checked. You can browse it at https://usecases.10xwiki.com. The plugin does not search the web; you can always ask your Claude to do that yourself. Today the library covers:
 
 - Audit and compliance firms
 - B2B software (SaaS) companies
@@ -44,7 +44,7 @@ Every example comes from **10xUsecases**, Parallel79's curated library of what r
 
 For other industries the research draws on the shared teams only, so it is thinner. Every example links to its source.
 
-The plugin ships with a copy of the library and also comes with the optional 10xUsecases connector (https://usecases.10xwiki.com). Connected, it reads the latest version; without it, it reads the copy. Both hold the same kind of list, so the research works the same way.
+The plugin ships with a copy of the library and also comes with the optional 10xUsecases connector. Connected, it reads the latest version; without it, it reads the copy. Both hold the same kind of list, so the research works the same way.
 
 ## Optional: set up your 10x Wiki
 
@@ -64,4 +64,4 @@ AGPL-3.0-only. See [LICENSE](LICENSE).
 
 ## Support
 
-Open an issue at https://github.com/Parallel79/10x-roadmap/issues.
+Open an issue at https://github.com/Parallel79/10x-usecases-plugin/issues.
