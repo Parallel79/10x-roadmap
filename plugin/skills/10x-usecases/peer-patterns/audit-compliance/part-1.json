@@ -11,7 +11,7 @@
     "finance": "Finance",
     "people": "People"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 42,
   "how_to_use": [
     "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
@@ -36,7 +36,7 @@
       "trust_level": "suggests",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Linford & Co. LLP, CPA firm doing SOC 2, HITRUST, ISO 27001 and ISO 42001 work.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -65,7 +65,7 @@
       "result": "About 25% more prospects become clients.",
       "size_band": "under-20",
       "sells_to": "small",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Agate CPA, 6 people.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -148,7 +148,7 @@
       "trust_level": "suggests",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Bennett Thrasher, Top 100 firm, 500+ staff. No results reported.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -200,7 +200,7 @@
       "trust_level": "suggests",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "A-LIGN, large SOC 2 / ISO firm.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -227,7 +227,7 @@
       "trust_level": "suggests",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Thoropass, software company with an in-house CPA audit firm. Secureframe offers a similar feature (vendor claim).",
       "last_checked": "2026-12-17",
       "sources": [
@@ -261,7 +261,7 @@
       "trust_level": "suggests",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Thoropass.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -379,7 +379,7 @@
       "tool_kind": "Firm's own AI audit tool",
       "trust_level": "suggests",
       "size_band": "300+",
-      "sells_to": "unknown",
+      "sells_to": "enterprise",
       "sells_by": "unknown",
       "about": "Coalfire, large security assessor.",
       "last_checked": "2026-12-17",
@@ -436,7 +436,7 @@
       "trust_level": "drafts",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "LSL, LLP, IPA Top 200 firm, financial audit.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -464,7 +464,7 @@
       "trust_level": "drafts",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Thomson Reuters product launch; named users Oberlander Financial Services and Sensiba.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -491,8 +491,8 @@
       "tool_kind": "Firm-wide audit platforms with AI agents",
       "trust_level": "drafts",
       "size_band": "300+",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "enterprise",
+      "sells_by": "sales-team",
       "about": "KPMG Clara, Deloitte Omnia, PwC. Direction only.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -537,7 +537,7 @@
       "tool_kind": "Audit platform with AI review",
       "trust_level": "suggests",
       "size_band": "300+",
-      "sells_to": "unknown",
+      "sells_to": "enterprise",
       "sells_by": "unknown",
       "about": "Deloitte. Wells CPA (11 people, AC-14) also uses AI to check draft reports for consistency.",
       "last_checked": "2026-12-17",
@@ -575,7 +575,7 @@
       "trust_level": "drafts",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Eventus Advisory Group, Memphis.",
       "last_checked": "2026-12-17",
       "sources": [
@@ -602,7 +602,7 @@
       "tool_kind": "Firm-wide audit platforms with AI agents",
       "trust_level": "suggests",
       "size_band": "300+",
-      "sells_to": "unknown",
+      "sells_to": "enterprise",
       "sells_by": "unknown",
       "about": "Deloitte Omnia \"tutor mode\", KPMG Clara, EY Canvas. Direction only.",
       "last_checked": "2026-12-17",
@@ -878,7 +878,7 @@
       "result": "The partner says the time saved goes into testing, follow-up and deeper analysis of the risks found. No figure given.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "GRF CPAs & Advisors, Bethesda, Maryland. The firm says it \"employs over 200 staff and more than 70 licensed CPAs\".",
       "last_checked": "2026-12-18",
       "sources": [
@@ -907,7 +907,7 @@
       "result": "One auditor estimates that an error check on a plan document went from 60 to 90 minutes to about 15 minutes (vendor case study).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Kimberlin Company, PLLC, Chandler, Arizona firm (founded 2012) that audits employee benefit plans. Headcount not stated.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -936,7 +936,7 @@
       "result": "The firm's president says staff no longer spend two hours going through guidance by hand.",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Smith + Howard, Atlanta, a 750-employee firm.",
       "last_checked": "2026-12-18",
       "sources": [

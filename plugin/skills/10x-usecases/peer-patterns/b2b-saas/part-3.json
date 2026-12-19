@@ -12,7 +12,7 @@
     "people": "People",
     "it-and-security": "IT and security"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 68,
   "part": 3,
   "parts": 3,
@@ -30,7 +30,7 @@
       "trust_level": "acts alone",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "HockeyStack, marketing and sales analytics software, 51 to 100 employees.",
       "last_checked": "2026-12-18",
       "sources": [

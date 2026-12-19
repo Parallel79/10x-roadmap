@@ -8,7 +8,7 @@
     "marketing": "Marketing",
     "meetings": "Meetings"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 67,
   "part": 2,
   "parts": 3,
@@ -27,7 +27,7 @@
       "result": "The firm found only about 2% of thousands of warnings were worth acting on, which is why it built the tool; no after figures given.",
       "size_band": "300+",
       "sells_to": "enterprise",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "WRITER, an enterprise AI platform company, 400+ employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -118,7 +118,7 @@
       "result": "The firm runs three times as many social campaigns a month (vendor-reported).",
       "size_band": "20-100",
       "sells_to": "consumers",
-      "sells_by": "unknown",
+      "sells_by": "partners",
       "about": "Newman's Own, food, drink and pet treat brand; the CEO says \"We're 50 people running a very big business\".",
       "last_checked": "2026-12-18",
       "sources": [
@@ -228,7 +228,7 @@
       "result": "More content without adding staff; new hires writing on-brand content within about three weeks; better search rankings (vendor-reported).",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Old Dominion Freight Line, one of the largest less-than-truckload freight carriers in the US.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -255,7 +255,7 @@
       "result": "New campaign pieces every three weeks; the VP says work that would have taken two years took three months (vendor-reported).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Savista, US billing and payment services provider for hospitals and health systems, working with over 770 healthcare facilities.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -282,7 +282,7 @@
       "result": "15 times as many assets; time to concept, produce and approve campaigns cut by 75%; site visit rate six times the benchmark (as told to Digiday by the firm).",
       "size_band": "300+",
       "sells_to": "consumers",
-      "sells_by": "unknown",
+      "sells_by": "self-serve",
       "about": "Wyndham Hotels & Resorts, hotel chain with $1.43 billion annual revenue.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -368,7 +368,7 @@
       "result": "About 30 hours a week saved across management, recruiting and client teams (vendor's figure).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Bee Techy, web development agency, Los Angeles, 50 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -407,7 +407,7 @@
       "result": "Sales managers save 3 to 5 hours a week of data entry; about 20 hours a week saved across the firm on notes and recaps (vendor's figures).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "LevelUp Leads, sales development and appointment-setting agency, about 60 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -502,7 +502,7 @@
       "result": "50% fewer people in meetings; staff report saving 15 to 30 minutes a day on notes (vendor's figures).",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Instrument, design company working for brands such as Nike and Google, \"350+ teammates\" per its careers page.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -529,7 +529,7 @@
       "result": "Prep for key meetings down from a full day to about an hour; 70% less admin after meetings (vendor's figures).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "SmartPM, project schedule analysis software for builders, developers and owners.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -652,8 +652,8 @@
       "tool_kind": "HR system with an AI assistant",
       "trust_level": "acts alone",
       "size_band": "unknown",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
       "about": "Childcare Worldwide, nonprofit.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -709,7 +709,7 @@
       "trust_level": "acts alone",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Zapier.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -738,7 +738,7 @@
       "result": "Support tickets down 30%.",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "BambooHR.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -766,7 +766,7 @@
       "trust_level": "suggests",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Cursor, software, 100+ people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -793,7 +793,7 @@
       "result": "Time for new hires to get up to speed down by up to 60% (as reported).",
       "size_band": "100-300",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Abacum, finance software, about 180 people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -847,8 +847,8 @@
       "tool_kind": "AI in the office suite (Microsoft 365 Copilot)",
       "trust_level": "drafts",
       "size_band": "unknown",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "sales-team",
       "about": "Disparti Law Group, law firm, 4 offices.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -876,7 +876,7 @@
       "trust_level": "suggests",
       "size_band": "unknown",
       "sells_to": "small",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Xenium HR, HR services for small firms.",
       "last_checked": "2026-12-18",
       "sources": [

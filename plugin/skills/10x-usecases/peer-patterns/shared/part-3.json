@@ -8,7 +8,7 @@
     "marketing": "Marketing",
     "meetings": "Meetings"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 67,
   "part": 3,
   "parts": 3,
@@ -132,7 +132,7 @@
       "result": "No manual resume review for the bottom 80% of applicants (vendor-reported).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "CacheFly, content delivery network, roughly 30 team members, fully remote.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -159,8 +159,8 @@
       "tool_kind": "Hiring system with AI screening (Workable)",
       "trust_level": "suggests",
       "size_band": "unknown",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
       "about": "Saskatchewan Roughriders, community-owned Canadian football club, about 80 year-round staff plus about 100 seasonal hourly roles.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -217,7 +217,7 @@
       "result": "Grew from about 20 to about 60 staff in three to four months with the equivalent of 1.5 recruiters (vendor-reported).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Starbridge, software for teams that sell to government and schools, about 60 staff after growing from about 20.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -243,7 +243,7 @@
       "trust_level": "acts alone",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Finite State, security software for makers of connected devices, about 75 staff.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -270,7 +270,7 @@
       "result": "The people team says feedback quality is more consistent (no number given).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Kayzen, advertising software for app marketers, 94 staff, offices in Berlin, Bengaluru and London.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -296,7 +296,7 @@
       "trust_level": "drafts",
       "size_band": "100-300",
       "sells_to": "consumers",
-      "sells_by": "unknown",
+      "sells_by": "self-serve",
       "about": "The Jerky Outlet (Dore Corporation), family-owned chain of 14 stores in Michigan, 120 staff.",
       "last_checked": "2026-12-18",
       "sources": [

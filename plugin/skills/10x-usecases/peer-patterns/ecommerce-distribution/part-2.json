@@ -10,7 +10,7 @@
     "operations-and-finance": "Operations and finance",
     "people": "People"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 51,
   "part": 2,
   "parts": 2,
@@ -29,7 +29,7 @@
       "result": "1,800 products went from research to live in 10 business days; the vendor reports over 95% faster time to market. Return on ad spend rose from 9x to 17x over the same period, not credited to the AI alone.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "self-serve",
       "about": "ADA (Australian Defence Apparel) LEGEAR division, supplier of military, police and outdoor gear from 70+ brands; describes itself as a small team.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -467,7 +467,7 @@
       "result": "Excess stock down 10% (vendor case study). Single alerts have shown $100,000 to $200,000 of excess stock at one location that could be used elsewhere.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Distributor Wire & Cable (Denver, USA), master distributor of specialty electrical wire and cable to electrical wholesalers, with online ordering for trade accounts; founded 2008.",
       "last_checked": "2026-12-18",
       "sources": [

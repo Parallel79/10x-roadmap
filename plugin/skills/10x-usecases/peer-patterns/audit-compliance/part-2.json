@@ -11,7 +11,7 @@
     "finance": "Finance",
     "people": "People"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 42,
   "part": 2,
   "parts": 2,
@@ -96,7 +96,7 @@
       "result": "Fewer hours on employee benefit plan audits in the first year (firm's words, vendor case study; no figure given).",
       "size_band": "100-300",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "LSL, LLP, Irvine, California, financial statement and government audits, 190 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -124,7 +124,7 @@
       "result": "Sample work of hundreds of transactions went from hours to minutes in many cases (firm's words, vendor case study).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Sanville & Company, boutique audit and tax firm for broker-dealers and funds, about 20 people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -259,7 +259,7 @@
       "result": "Summing up a long document went from about 45 minutes to 10-15 minutes, with human review (firm's own figure).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Gilberts Chartered Accountants, St Albans, UK, audit, accounts and tax firm, around 40 people.",
       "last_checked": "2026-12-18",
       "sources": [

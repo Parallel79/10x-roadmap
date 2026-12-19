@@ -10,7 +10,7 @@
     "operations-and-finance": "Operations and finance",
     "people": "People"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 51,
   "how_to_use": [
     "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
@@ -35,7 +35,7 @@
       "trust_level": "drafts",
       "size_band": "unknown",
       "sells_to": "consumers",
-      "sells_by": "unknown",
+      "sells_by": "self-serve",
       "about": "Hey Pharma, 5 support agents, 5,600 tickets a month.",
       "last_checked": "2026-12-18",
       "sources": [

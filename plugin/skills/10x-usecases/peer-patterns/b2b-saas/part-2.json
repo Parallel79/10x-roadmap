@@ -12,7 +12,7 @@
     "people": "People",
     "it-and-security": "IT and security"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 68,
   "part": 2,
   "parts": 3,
@@ -31,7 +31,7 @@
       "result": "Migrations that took up to eight hours now take about 75% less time; more onboarding work handled without adding staff (vendor figures).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Storable, property management software for self-storage, marina, campground and RV businesses.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -58,7 +58,7 @@
       "result": "Hundreds of close-out documents now made automatically across 600+ live projects; before, close-out and other project documents took about an hour per project (vendor figures).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Actabl, software for hotels and hospitality businesses.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -85,7 +85,7 @@
       "result": "Same-day detailed follow-ups; account management gets the full launch history at handover (no figures given).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Fulcrum, cloud manufacturing software for small and mid-sized manufacturers.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -112,7 +112,7 @@
       "result": "Removed a manual step from every weekly check-in (no figure given).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Clutch, account-opening and loan-application software for credit unions; services team of about a dozen engagement managers and sixteen engineers running 100+ live projects.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -139,7 +139,7 @@
       "result": "Caught 2 early risk situations before they became escalations and surfaced 14 product requests (vendor figures).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Virtuous, fundraising and CRM software for nonprofits.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -166,7 +166,7 @@
       "result": "One hour saved per new customer on retraining (vendor figure).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "UltraCamp, management software for camps and retreats; 11-50 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -195,7 +195,7 @@
       "result": "All onboarding follow-ups automated; avoided hiring another full-time employee and let the founder step back from onboarding (vendor-reported).",
       "size_band": "under-20",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Laudable, SaaS, four employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -224,7 +224,7 @@
       "result": "Frees up 10 to 20 hours a week, by the team member's own account.",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Anthropic, maker of the Claude AI models, sold to businesses and developers.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -253,7 +253,7 @@
       "result": "Tasks that took hours now take minutes, with reporting time down by about 70% (billing operations team, as the firm reports).",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Zuora, subscription billing and revenue software.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -282,7 +282,7 @@
       "result": "Up to 15 minutes saved per non-disclosure agreement and 30 minutes to an hour off each master services agreement negotiation (Docusign internal data).",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Docusign, e-signature and contract software.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -310,8 +310,8 @@
       "trust_level": "drafts",
       "result": "Tasks that took an hour now take 10 minutes, the lawyer says (vendor-reported).",
       "size_band": "unknown",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "enterprise",
+      "sells_by": "mix",
       "about": "Jasper, AI content platform for marketing teams; legal team of 3.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -338,7 +338,7 @@
       "result": "Answers that would have taken days of manual collation now take minutes (vendor-reported).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Speechmatics, speech-to-text and voice AI software, Cambridge UK, 51 to 200 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -424,7 +424,7 @@
       "result": "About 2 to 4 hours a day saved on reviewing applications; 2 to 3 hires a month with no recruiter (as reported by the vendor).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Lindy, makes AI assistants that work in Slack and meetings for businesses, 50 employees, San Francisco.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -453,7 +453,7 @@
       "result": "Application screening time cut by 50% (as reported by the vendor).",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Workleap, people management software for growing small and mid-size firms, 400 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -506,7 +506,7 @@
       "trust_level": "drafts",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Greenhouse, hiring software.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -533,7 +533,7 @@
       "result": "Interview scorecards submitted rose from about 80% to 93.3% (as reported by the vendor).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Lovable, software creation platform, Stockholm; tripled in size in 2026.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -571,7 +571,7 @@
       "trust_level": "suggests",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Asana, work management software.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -599,7 +599,7 @@
       "trust_level": "acts alone",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Clay, a data and AI platform for sales and marketing teams, 50-100 employees per the case study.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -625,7 +625,7 @@
       "trust_level": "drafts",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "GraniteStack, an Australian firm whose platform lets businesses build and launch software products, 25 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -651,7 +651,7 @@
       "trust_level": "acts alone",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "AssemblyAI, speech-to-text and voice AI tools for developers, under 100 people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -678,7 +678,7 @@
       "result": "Access requests that took several days now take seconds; 16 automated workflows across the company (vendor case study).",
       "size_band": "300+",
       "sells_to": "enterprise",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Mirakl, software for running online marketplaces, about 800 employees served by a 7-person IT team.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -707,7 +707,7 @@
       "result": "More than 300 alerts a month; about 10 investigations a week now reach an engineer.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Aircall, a cloud phone system for sales and support teams.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -736,7 +736,7 @@
       "result": "504 hours saved in one quarter.",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Webflow, a website building and hosting platform, 800+ employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -791,8 +791,8 @@
       "trust_level": "suggests",
       "result": "Reports take hours to build instead of weeks; 24 people across 4 departments now use them (vendor figures).",
       "size_band": "100-300",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "small",
+      "sells_by": "mix",
       "about": "Kit, email marketing software for creators, 114 team members.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -848,7 +848,7 @@
       "result": "About 30% time saved on sorting and routing tickets (vendor-reported).",
       "size_band": "100-300",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Merge, software that connects business apps for other software firms, 101 to 200 employees.",
       "last_checked": "2026-12-18",
       "sources": [

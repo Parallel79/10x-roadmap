@@ -8,7 +8,7 @@
     "marketing": "Marketing",
     "meetings": "Meetings"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 67,
   "how_to_use": [
     "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
@@ -88,7 +88,7 @@
       "result": "65% less invoice processing time; 99% accuracy on invoice details by month six; 84% of invoices processed with no one touching them; bill-paying close one day shorter; about 2.5 of a planned 3 staff freed for other work (vendor-reported; the staff and close figures also come from automated payments, not only the AI).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Diesel Direct, fuel delivery and transport company in Massachusetts with several brands and customers in all 50 states.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -146,7 +146,7 @@
       "result": "Bill paying went from three combined days a week to 10 to 15 minutes a day while the controller covered alone, as headcount grew from 86 to over 450 with no added finance staff (vendor-reported; this comes from the whole new set-up, including approval routing and payments, not the AI alone).",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Hightouch, software that helps marketing teams use data from their data warehouse; over 450 employees, two-person accounting team.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -172,7 +172,7 @@
       "trust_level": "drafts",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Posit, open-source data science software company, nearly 400 employees, 9-person accounting team.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -225,7 +225,7 @@
       "trust_level": "acts alone",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Multiverse, UK company that trains staff in AI, data and technology skills through apprenticeships.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -254,7 +254,7 @@
       "result": "The agent collects 40 to 50% of subscription expenses with no one involved (customer-reported). The page also credits 50 hours a month saved on collecting and forwarding receipts, but that comes from the whole switch (receipt scanning in the app, automatic blocking), not the agent alone (vendor-reported).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Donna, AI assistant for field sales teams, made by Dealside BV (Netherlands); grew fast in 2024 and 2025.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -283,7 +283,7 @@
       "result": "Money owed by customers down nearly 30%; average days to get paid fell from more than 120 to about 81 (vendor-reported, after the whole new billing set-up, not the AI alone).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Carson Living, US remote doorman and building access service for apartment buildings, 50-100 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -312,7 +312,7 @@
       "result": "Average time to collect fell from about 45 to 25 days and overdue invoices halved (vendor-reported; this comes from the whole new billing set-up, not the AI alone).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Cortex, software that helps engineering teams track and raise the quality of their software, 50-100 employees, two-person finance team.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -341,7 +341,7 @@
       "result": "Contract-to-invoice went from hours or a full day to under 30 seconds; one wrong invoice since going live, caught in minutes. Before this, collections had fallen six figures behind.",
       "size_band": "under-20",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "SaaStr, events and media for software founders (sponsorships from about $45K to $400K), run by 3 people and more than 20 AI agents.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -408,8 +408,8 @@
       "trust_level": "acts alone",
       "result": "Faster monthly turnaround for the cash burn report (no figure given).",
       "size_band": "unknown",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "enterprise",
+      "sells_by": "sales-team",
       "about": "Alokai, e-commerce platform for multi-store brands; \"a remote, global team of 100+ people\" (own about page); two-person finance team.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -438,7 +438,7 @@
       "result": "The agent does about two hours of work on each request before a person sees it, about 26 hours of buying work a month, across more than 50 requests so far. An earlier one-month manual audit had found more than $80,000 in duplicate licences and missed auto-renewals (vendor-reported).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Browserbase, cloud browser infrastructure for AI agents; a single Chief of Staff runs the financial operation.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -546,7 +546,7 @@
       "result": "In a 30-day window, 88.7% of requests were sorted or handled by AI, including those then passed to the team (vendor case study).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Thinkific, a platform for creators and organisations to sell online courses and learning products, with a remote workforce.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -573,7 +573,7 @@
       "result": "50-60% of requests resolved without a person; staff satisfaction up from 84% to 94%; no new IT hires despite 20% company growth (vendor case study).",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Bloomerang, a software company with a lean IT team supporting a growing staff.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -629,7 +629,7 @@
       "result": "Vanta says its agent handles 80% of the firm's security questionnaire work; the operations manager says it acted like a 0.4 full-time hire during the first six months. ISO 27001 certification came in April 2026 with three minor issues at audit, and upkeep now takes under 20 minutes a week, both from the whole compliance software, not only the AI (vendor-reported).",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Hive Legal, a 35-person B Corp law firm in Melbourne doing corporate and commercial work for clients in regulated sectors.",
       "last_checked": "2026-12-18",
       "sources": [

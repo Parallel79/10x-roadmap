@@ -12,7 +12,7 @@
     "people": "People",
     "it-and-security": "IT and security"
   },
-  "library_version": "2",
+  "library_version": "116",
   "count": 68,
   "how_to_use": [
     "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
@@ -37,7 +37,7 @@
       "trust_level": "acts alone",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Day AI, about 25 people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -64,7 +64,7 @@
       "result": "Nearly 300 suggestions accepted.",
       "size_band": "100-300",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Clay, grew from 50 to 200 people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -90,7 +90,7 @@
       "trust_level": "drafts",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Linear, maker of the issue tracker, using its own agent.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -118,7 +118,7 @@
       "trust_level": "drafts",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Anthropic.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -145,7 +145,7 @@
       "trust_level": "suggests",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "GitHub.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -173,7 +173,7 @@
       "trust_level": "drafts",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Zapier.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -225,7 +225,7 @@
       "trust_level": "drafts",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "OpenAI.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -252,8 +252,8 @@
       "tool_kind": "CRM AI connected to the call recorder and Slack",
       "trust_level": "acts with approval",
       "size_band": "unknown",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "small",
+      "sells_by": "sales-team",
       "about": "Owner.com, restaurant software, nearly $100M a year in recurring revenue.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -279,7 +279,7 @@
       "trust_level": "acts alone",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Anthropic. The clearest public example of an AI moving up the trust ladder.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -306,7 +306,7 @@
       "trust_level": "acts alone",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Zapier.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -334,7 +334,7 @@
       "trust_level": "suggests",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Gainsight.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -361,7 +361,7 @@
       "trust_level": "drafts",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "ComplyCube, 20+ people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -387,7 +387,7 @@
       "trust_level": "drafts",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Perk, 500 to 5,000 people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -439,7 +439,7 @@
       "result": "Share of questions the AI resolved went from about 55% to 75% in two months.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Pupil Progress, education software.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -467,7 +467,7 @@
       "trust_level": "acts alone",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Vanta.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -494,7 +494,7 @@
       "result": "Executive reviews now run entirely from AI-written reports.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Together AI, 201 to 500 people.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -521,7 +521,7 @@
       "result": "97% of AI-written updates used unedited.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Triptease, hospitality software.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -547,7 +547,7 @@
       "trust_level": "acts with approval",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Zapier.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -671,7 +671,7 @@
       "result": "70% of the AI reviewer's comments accepted over 12 weeks; an estimated 24 engineering hours saved a week (vendor figures). Separately, since adopting AI coding in 2026, code shipped per quarter grew from 800,000 to 2 million lines.",
       "size_band": "20-100",
       "sells_to": "enterprise",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "SquaredUp, UK observability software, about 95 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -698,7 +698,7 @@
       "result": "Every employee committed code to production in Q1 2026; about 108 changes tagged as made with Codex; the quarterly three-day bug-fixing event was dropped; fewer production incidents than in earlier quarters.",
       "size_band": "20-100",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Kapwing, online video editing software, about 25 people with about a dozen engineers.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -727,7 +727,7 @@
       "result": "Expected to free up about 80 development hours a month, with about 30% of changes going through AI review (the firm's estimate).",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "sales-team",
       "about": "Funnel, marketing data software (Sweden), more than 300 employees.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -784,7 +784,7 @@
       "result": "99.7% of tests passing (5,083 of 5,100) after nine days and about $200 of AI tools, against a consultant quote of $200K-$300K and six months.",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "PagerDuty, incident response software; the product was Rundeck.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -813,7 +813,7 @@
       "result": "In one incident the fix it found brought CPU use down from 100% to about 56% and errors back to normal.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Stream, chat and video software for app makers, used in apps with more than a billion end users.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -841,7 +841,7 @@
       "trust_level": "suggests",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "SigNoz, open-source monitoring software.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -870,7 +870,7 @@
       "result": "The pipeline can produce a nearly publish-ready article in six to twelve minutes; the firm says it does not use it for volume.",
       "size_band": "100-300",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Ahrefs, SEO and marketing software, 150 teammates.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -925,7 +925,7 @@
       "result": "An ad that took 30 minutes now takes 30 seconds.",
       "size_band": "300+",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Anthropic, AI company.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -953,8 +953,8 @@
       "trust_level": "acts with approval",
       "result": "Vendor-reported 50% more search impressions and 46% more clicks in the first 28 days; about 5,000 content ideas; 5 posts a week from a one-person marketing team.",
       "size_band": "20-100",
-      "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_to": "mid-size",
+      "sells_by": "sales-team",
       "about": "Skio, subscription software for Shopify brands, 67 team members; part of Recharge. Sells to mid-market and larger brands.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -983,7 +983,7 @@
       "result": "Vendor-reported page updates down from 30 to 40 minutes to 5 to 10; case studies weekly instead of monthly; 10+ hours a week saved.",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Merge, software for product integrations and AI agent tools; one person runs content, SEO, PR and social.",
       "last_checked": "2026-12-18",
       "sources": [
@@ -1011,7 +1011,7 @@
       "trust_level": "suggests",
       "size_band": "unknown",
       "sells_to": "unknown",
-      "sells_by": "unknown",
+      "sells_by": "mix",
       "about": "Mixpanel, product analytics software.",
       "last_checked": "2026-12-18",
       "sources": [

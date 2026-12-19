@@ -8,10 +8,10 @@ Build files live in the private repo Parallel79/10x-usecases-plugin-dev, cloned 
 - `dev/evals/results.md`: every test run, failures included, and what it taught.
 
 ## Where we are (19 Dec 2026)
-- v0.6.0 is released: renamed from 10xRoadmap to 10xUsecases (one brand with the web library), use cases only from the 10xUsecases library, no web search. Install: `/plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin` (tested from GitHub in a clean config). Not yet submitted to the Claude directory.
+- v0.6.1 is released (19 Dec: bundled copy refreshed after the library filled in how firms sell). v0.6.0: renamed from 10xRoadmap to 10xUsecases (one brand with the web library), use cases only from the 10xUsecases library, no web search. Install: `/plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin` (tested from GitHub in a clean config). Not yet submitted to the Claude directory.
 - The flow: intake, then research by function from the library (the client ticks what fits), one open question for the problem slowing them down most, then a blueprint of their picks plus that problem, confirmed one yes, no or pick-one question at a time. The blueprint view opens on one card per function; use cases carry `id` and `title`, other items link with `use_case`, the pilot with `use_case_id`. History per version: `dev/evals/results.md`.
 - Last Cowork check: v0.3.1. v0.4.0 to v0.6.0 not yet checked in Cowork. Open: Shahed plays the audit-firm scenario before that client sees it.
-- The library is 10xUsecases (repo Parallel79/10x-usecases, live at https://usecases.10xwiki.com, plan: `dev/docs/10x-usecases-plan.md`). Close fits are rare until its entries fill in who firms sell to and how (mostly "unknown", which never counts as a match).
+- The library is 10xUsecases (repo Parallel79/10x-usecases, live at https://usecases.10xwiki.com, plan: `dev/docs/10x-usecases-plan.md`). How firms sell is now filled in for most entries; who they sell to is still mostly "unknown", which never counts as a match.
 
 Next: Shahed checks v0.6.0 in Cowork (connect 10xUsecases from the plugin's Connectors page); directory submission.
 
