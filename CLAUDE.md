@@ -3,7 +3,7 @@
 You are building a Claude plugin. The skill and its reference files are the product. This repo is public: client names and client data go only in `dev/` (private).
 
 ## Read first
-Build files live in the private repo Parallel79/10x-roadmap-plugin-dev, cloned into `dev/` (git-ignored). If missing: `git clone https://github.com/Parallel79/10x-roadmap-plugin-dev.git dev`.
+Build files live in the private repo Parallel79/10x-usecases-plugin-dev, cloned into `dev/` (git-ignored). If missing: `git clone https://github.com/Parallel79/10x-usecases-plugin-dev.git dev`.
 - `dev/docs/decisions.md`: what is decided.
 - `dev/evals/results.md`: every test run, failures included, and what it taught.
 
