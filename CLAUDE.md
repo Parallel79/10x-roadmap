@@ -8,13 +8,13 @@ Build files live in the private repo Parallel79/10x-roadmap-plugin-dev, cloned i
 - `dev/evals/results.md`: every test run, failures included, and what it taught.
 
 ## Where we are (19 Dec 2026)
-- v0.6.0 on branch `usecases-connector` (PR, not merged): use cases come only from 10xUsecases (connector or bundled copy), no web search. v0.5.0 is the released version (blueprint view organised by function); v0.3.1 was the last one checked in Cowork. Install: `/plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin`. Not yet submitted to the Claude directory.
+- v0.6.0 is released (merged 19 Dec 2026): renamed 10xUsecases, use cases only from the 10xUsecases library (connector or bundled copy), no web search. Install from GitHub tested in a clean config. v0.5.0 added the blueprint view organised by function; v0.3.1 was the last one checked in Cowork. Install: `/plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin`. Not yet submitted to the Claude directory.
 - Since v0.2: the persona scans every function and researches the web (v0.2.0); the views filter by function (v0.3.0); use cases follow a fixed format (v0.3.1). v0.4.0: the first view is research the client picks from; one open question asks for the problem slowing them down most; the blueprint view holds only their picks and that problem (plan: `dev/docs/research-first-plan.md`). v0.5.0: the blueprint view opens on one card per function; a function opens to its use cases, each with what it needs (agent, knowledge, data, governance, people). Use cases carry `id` and `title`; other items link with `use_case`; the pilot with `use_case_id`.
 - Test results for every version are in `dev/evals/results.md`. v0.4.0 and v0.5.0 not yet checked in Cowork.
 - Build order steps 1 to 8 done. Open: Shahed plays the audit-firm scenario before that client sees it.
 - The library is 10xUsecases (repo Parallel79/10x-usecases, live at https://usecases.10xwiki.com, plan: `dev/docs/10x-usecases-plan.md`). Close fits are rare until its entries fill in who firms sell to and how.
 
-Next: Shahed reviews and merges v0.6.0, checks it in Cowork (connect 10xUsecases from the plugin's Connectors page); directory submission.
+Next: Shahed checks v0.6.0 in Cowork (connect 10xUsecases from the plugin's Connectors page); directory submission.
 
 Open decisions (Shahed): when to submit; final icon (taken once, at the first portal save), license and data handling answers; "knowledge base" or "memory bank"; whether one sign-off yes confirms every item.
 
