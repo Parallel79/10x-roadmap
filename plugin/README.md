@@ -5,7 +5,7 @@ Find out where AI should start in your company, in one short conversation.
 Most AI planning starts with a long list of ideas. This plugin starts with the problem that is slowing you down most.
 
 1. It asks who you are and what you sell.
-2. It researches what similar firms already do with AI, function by function, with a source for each example, and shows it to you.
+2. It shows what similar firms already do with AI, function by function, from Parallel79's 10xUsecases library, with a source for each example, and shows it to you.
 3. You tick the examples that fit you and add them to your blueprint, and you tell it the one problem you most want fixed.
 4. It builds your blueprint from those, then checks it with you one quick question at a time: yes, no, or pick one. When you push back, it changes the blueprint and tells you what changed.
 
@@ -33,16 +33,18 @@ Type `/10x-roadmap`, or ask Claude: "Build my AI blueprint." or "Where should AI
 
 The research and your blueprint appear beside the chat, and the blueprint updates after every answer. In Claude Code they are saved as `research.html` and `blueprint.html` in your working folder, and you pick from the research by number in the chat.
 
-## Industries covered
+## Where the examples come from
 
-The research comes from a built-in library of published examples, with sources, plus a fresh web search for firms that match your size, customers and way of selling. The built-in library covers:
+Every example comes from **10xUsecases**, Parallel79's curated library of what real firms do with AI: each one names the firm and links to a source page we opened and checked. The plugin does not search the web; you can always ask your Claude to do that yourself. Today the library covers:
 
 - Audit and compliance firms
 - B2B software (SaaS) companies
 - E-commerce and product distributors
-- Employee handbook, onboarding and policies (used for every company)
+- Teams every company has: people, finance, marketing, IT and security, meetings
 
-For other industries it relies on the web search, so the research may be thinner. Every example links to its source.
+For other industries the research draws on the shared teams only, so it is thinner. Every example links to its source.
+
+The plugin ships with a copy of the library and also comes with the optional 10xUsecases connector (https://usecases.10xwiki.com). Connected, it reads the latest version; without it, it reads the copy. Both hold the same kind of list, so the research works the same way.
 
 ## Optional: set up your 10x Wiki
 
@@ -50,9 +52,11 @@ If you have the 10x Wiki connector, the plugin can set up a starting structure f
 
 ## Your data
 
-Everything runs inside your own Claude. The plugin has no server and sends nothing to Parallel79 or anyone else.
+Everything runs inside your own Claude. The plugin sends nothing about you or your company to Parallel79 or anyone else.
 
-If your Claude can search the web, the plugin uses it to find examples from similar firms. Searches use general terms only, such as your industry, size and team ("B2B SaaS 50 employees AI customer support"), never your company name or anything you told it. The only place it writes outside the chat is your own 10x Wiki, through your connector, and only after you say yes.
+If the 10xUsecases connector is connected, the plugin fetches one industry's list of examples from it, like opening a public web page: each request carries only an industry name (for example `b2b-saas`) and a page number. The service keeps no logs and sets no cookies. Privacy policy: https://usecases.10xwiki.com/privacy
+
+The plugin does no web searches. The only place it writes outside the chat is your own 10x Wiki, through your connector, and only after you say yes.
 
 ## License
 

@@ -1,8 +1,8 @@
 {
   "name": "10x-roadmap",
   "displayName": "10xRoadmap",
-  "version": "0.5.0",
-  "description": "Builds an AI blueprint for your company in one short conversation. It researches what similar firms already do with AI and shows it by function, you pick what fits and name the problem slowing you down most, and it builds your blueprint from those, confirms it one quick question at a time, and ends with one recommended first pilot and a way to measure it.",
+  "version": "0.6.0",
+  "description": "Builds an AI blueprint for your company in one short conversation. It shows what similar firms already do with AI, by function, from Parallel79's curated 10xUsecases library, you pick what fits and name the problem slowing you down most, and it builds your blueprint from those, confirms it one quick question at a time, and ends with one recommended first pilot and a way to measure it.",
   "author": {
     "name": "Parallel79",
     "url": "https://parallel79.com"
@@ -19,5 +19,6 @@
     "knowledge-base"
   ],
   "icon": "./icon.png",
-  "supportUrl": "https://github.com/Parallel79/10x-roadmap/issues"
+  "supportUrl": "https://github.com/Parallel79/10x-roadmap/issues",
+  "privacyPolicyUrl": "https://usecases.10xwiki.com/privacy"
 }

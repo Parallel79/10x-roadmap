@@ -1,0 +1,573 @@
+{
+  "industry": "ecommerce-distribution",
+  "name": "E-commerce distributors and online sellers",
+  "teams": {
+    "buying-and-inventory": "Buying and inventory",
+    "warehouse-and-fulfilment": "Warehouse and fulfilment",
+    "customer-support": "Customer support",
+    "marketing-and-content": "Marketing and content",
+    "marketplaces-and-listings": "Marketplaces and listings",
+    "operations-and-finance": "Operations and finance",
+    "people": "People"
+  },
+  "library_version": "2",
+  "count": 51,
+  "part": 2,
+  "parts": 2,
+  "count_in_part": 18,
+  "entries": [
+    {
+      "id": "EC-54",
+      "title": "AI researches and writes listings for an 1,800-item launch in 10 days; team reviews and approves",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "A tactical gear supplier that resells 70+ brands gives the AI only a product title and brand name. The AI finds the product details and writes titles, headlines, descriptions and feature bullets in the firm's voice. A built-in checker tests each one against the brand guidelines.",
+      "checker": "The team reviews, edits and approves the AI content before publishing.",
+      "data": "Product titles and brand names; product details found online; the firm's brand guidelines and past copy.",
+      "tool_kind": "AI product data and description tool linked to the online shop (Hypotenuse AI, Shopify)",
+      "trust_level": "acts with approval",
+      "result": "1,800 products went from research to live in 10 business days; the vendor reports over 95% faster time to market. Return on ad spend rose from 9x to 17x over the same period, not credited to the AI alone.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "ADA (Australian Defence Apparel) LEGEAR division, supplier of military, police and outdoor gear from 70+ brands; describes itself as a small team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Australian Defence Apparel (LEGEAR)",
+          "url": "https://hypotenuse.ai/customer-stories/australian-defence-apparel-ada-legear-cut-time-to-market-and-doubled-roas",
+          "title": "How Australian Defence Apparel (ADA) & LEGEAR Cut Time To Market By Over 95% and Doubled ROAS with Hypotenuse AI, Hypotenuse AI",
+          "quote": "Even their most recent launch of 1800 SKUs took just 10 days from start to publish.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-55",
+      "title": "Two-person online team at an electrical distributor uses AI to write thousands of product pages",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "An electrical wholesaler uploads spreadsheets of thousands of products. The AI pulls details from manufacturers' websites and writes a separate description for each variant, such as each cable length or colour. Set rules make sure key technical details for electricians are always included.",
+      "checker": "Not stated. The CEO says the output is good \"95% of the time\".",
+      "data": "Product spreadsheets (product codes) and manufacturers' websites.",
+      "tool_kind": "AI product description and data tool (Describely)",
+      "trust_level": "drafts",
+      "result": "About ten times faster than the old process, which reached around 100 descriptions a week even with outsourcing (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "self-serve",
+      "about": "GoSparky, UK electrical distributor (light bulbs to cables); two people run the whole online operation; about 4,500 products online, aiming for 30,000.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "GoSparky",
+          "url": "https://describely.ai/case-studies/go-sparky",
+          "title": "UK-Based Electrical Distributor Achieved 10x Efficiency for Product Expansion with Describely, Describely",
+          "quote": "Describely’s bulk import capability allowed Tony to upload spreadsheets with thousands of SKUs and generate descriptions at scale",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "GoSparky",
+          "url": "https://describely.ai/case-studies/go-sparky",
+          "title": "UK-Based Electrical Distributor Achieved 10x Efficiency for Product Expansion with Describely, Describely",
+          "quote": "Tony estimated that the overall process became approximately ten times faster.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-56",
+      "title": "AI sorts and fills in product details from 30+ brands' supplier files",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "A cycling, running and outdoor online retailer gets product files from suppliers in many different formats. AI reads them, puts each product in the right category and fills in details such as collar type or sleeve length, which staff used to add by hand.",
+      "checker": "Not stated. The page says manual work was cut, not removed.",
+      "data": "Supplier product files from 30+ brands, mapped into the retailer's catalogue.",
+      "tool_kind": "AI supplier data onboarding tool (Akeneo Supplier Data Manager)",
+      "trust_level": "drafts",
+      "result": "New product data takes much less time to process; the share of products online within two days rose above the firm's usual 90% (vendor-reported, no exact figure).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Alltricks, French online retailer of cycling, running and outdoor gear.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Alltricks",
+          "url": "https://www.akeneo.com/customer-story/alltricks/",
+          "title": "Alltricks customer story, Akeneo",
+          "quote": "Akeneo Supplier Data Manager saves us time by automatically categorizing and enriching product details.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Alltricks",
+          "url": "https://www.akeneo.com/customer-story/alltricks/",
+          "title": "Alltricks customer story, Akeneo",
+          "quote": "Alltricks implemented Supplier Data Manager, an AI-powered automation platform specializing in product data management.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-61",
+      "title": "AI takes the repetitive support questions; the brand stops hiring and moves its agents to new roles",
+      "kind": "use case",
+      "team": "people",
+      "task": "After hiring and training about 30 support agents in three months, the coffee brand chose an AI agent for the front line instead of hiring 30 more. It kept every agent and moved them to harder questions, a team covering marketplaces (Amazon, Walmart, TikTok Shop), training and keeping the help articles up to date.",
+      "checker": "One team member checks the AI's replies full-time; people take over anything the AI hands on.",
+      "data": "Customer tickets in the help desk (Gorgias).",
+      "tool_kind": "AI support agent (Yuma AI)",
+      "trust_level": "acts alone",
+      "result": "AI handles 70% of customer questions; every agent kept, no layoffs; agent work time saved equal to 4 months (as reported by the vendor).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Javvy Coffee, protein coffee brand selling online in the US, Canada, UK and EU; support team grew from 12 agents in July 2024 to 45.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Javvy Coffee",
+          "url": "https://yuma.ai/case-studies/javvy-coffee",
+          "title": "How Javvy Coffee achieved 70% automation and slashed response time from 24 Hours to 12 Minutes, with Yuma AI",
+          "quote": "Javvy retained every agent. No layoffs, no reduction in force. Instead, the team structure shifted.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-02-06",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-63",
+      "title": "AI checks every support reply so the manager can coach agents the same day",
+      "kind": "use case",
+      "team": "people",
+      "task": "AI reviews every support ticket, including those the AI agent handles, and gives daily feedback, flagging problems such as the wrong tone or the wrong saved reply. The manager can check in with the agent right away instead of waiting for a weekly session based on a small sample of tickets.",
+      "checker": "The customer care manager reads the flags and coaches the agent. She also trained the AI on the brand's own wording and tone so it stops flagging them.",
+      "data": "Support tickets in the help desk (Gorgias) and the brand's own wording.",
+      "tool_kind": "AI quality checks for support replies (Gorgias Auto QA)",
+      "trust_level": "suggests",
+      "result": "Manager's weekly review time down from over an hour to 15 minutes (75% less); 100% of tickets reviewed (as reported by the vendor).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "OSEA Malibu, family-run skincare brand from California; support team of five agents.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "OSEA Malibu",
+          "url": "https://www.gorgias.com/customers/osea-malibu",
+          "title": "OSEA Malibu customer story, Gorgias",
+          "quote": "Sare can immediately check in with an agent if Auto QA flags an issue, instead of waiting for weekly reviews.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-01-31",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-65",
+      "title": "Weekly team meeting ends with everyone sharing how they used AI",
+      "kind": "governance",
+      "team": "people",
+      "task": "Instead of formal AI training, the head of digital marketing at a cosmetics brand challenges her team every week to use AI in a new way. The last 15 minutes of the weekly team meeting go round the room, and each person explains how they used AI and whether it helped.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Tarte Cosmetics, cosmetics brand.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Tarte Cosmetics",
+          "url": "https://www.glossy.co/beauty/wellness/how-top-brands-are-training-employees-to-use-ai-tools-plus-news/",
+          "title": "Wellness Briefing: How top brands are training employees to use AI tools, plus news, Glossy",
+          "quote": "we set aside 15 minutes at the very end, and we go around in a circle, and we call on each person",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-06-03",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-71",
+      "title": "AI agent answers order tracking, returns and fit questions; staff spend the time saved on video fitting sessions",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "An AI agent on live chat and email answers order tracking, returns, exchanges and order changes, and answers product, sizing and fit questions, so customers don't wait for a person.",
+      "checker": "Not stated. Staff are freed for personal questions, such as body image and sizing worries, and run video fitting sessions over Zoom.",
+      "data": "Help articles, product descriptions, quizzes, FAQs and policies from the website, plus order data and the product catalogue.",
+      "tool_kind": "Help desk AI agent (Gorgias AI Agent)",
+      "trust_level": "acts alone",
+      "result": "About 54% of support handled by the AI on average, up to 60% at peak times; first reply time cut from over a day to minutes (vendor-reported).",
+      "size_band": "20-100",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Pepper, bra brand for small-chested bodies, 50 people, on track for $80M a year in sales.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Pepper",
+          "url": "https://www.gorgias.com/customers/pepper",
+          "title": "How Pepper's AI Agent Automates 54% of Support and Converts 19% of Conversations, Gorgias",
+          "quote": "Pepper’s customers love Penelope's instant support with order tracking, returns, exchanges, or modifications—without waiting for an agent.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-03-05",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-72",
+      "title": "AI sorts every message by topic for seven brands and drafts high-value advice for an expert to finish",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "For a group selling seven grill and outdoor-kitchen brands, the AI tags every incoming message by topic (such as grill advice, complaints or spare parts) and sends it to the right person. For high-value advice it writes a draft reply. Invoices, order status updates and loyalty points run through set workflows.",
+      "checker": "The expert who gets the request edits the AI's draft and sends it.",
+      "data": "Messages from email, Instagram, TikTok and the contact form; the brands' websites, product data, grill guides and question-and-answer pairs; invoices and product data from the warehouse system (Pickware).",
+      "tool_kind": "Help desk with AI sorting and drafting (Chatarmin armincx)",
+      "trust_level": "drafts",
+      "size_band": "20-100",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Babossa, German grill and outdoor kitchen group that makes its key products in its own factory; 7 brands, around 70 employees, €25–30M a year in sales.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Babossa",
+          "url": "https://chatarmin.com/en/case-studies/babossa-cx",
+          "title": "Babossa: Seven brands, five channels. One inbox, Chatarmin",
+          "quote": "For high-value advice, the AI prepares a draft that the expert refines and sends.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-01",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-73",
+      "title": "AI agent answers returns, exchanges and tracking in the customer's own language",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "An AI agent trained on the brand's guidelines answers email tickets about returns, exchanges, address checks and shipping updates, replying in the customer's own language, such as Spanish or Catalan.",
+      "checker": "The customer support team, working with an outside agency, keeps training and refining the AI's replies. No check of each reply is stated.",
+      "data": "Brand guidelines and tone of voice, and order and shipping data from the online shop (Shopify).",
+      "tool_kind": "Help desk AI agent (Gorgias AI Agent)",
+      "trust_level": "acts alone",
+      "result": "In the first month the AI handled 4,228 tickets, 40% of the total; the team avoided extra hires despite more tickets (vendor-reported).",
+      "size_band": "100-300",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Nude Project, Spanish streetwear brand selling online and in its own shops in nine cities; 215 employees (Forbes México, Nov 2025); five-person support team; about 15,000 tickets a month.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Nude Project",
+          "url": "https://www.gorgias.com/customers/nude-project",
+          "title": "How Nude Project Resolves 74% of Tickets in One Touch with Gorgias's AI Agent, Gorgias",
+          "quote": "Nude Project trained AI Agent to follow specific brand guidelines, allowing it to deliver fully personalized, automatic responses, reply in the customer’s native language, and provide faster response times.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-03-26",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Nude Project",
+          "url": "https://forbes.com.mx/nude-project-indumentaria-de-autor-para-artistas-y-amantes-de-la-moda/",
+          "title": "Nude Project: indumentaria de autor, para artistas y amantes de la moda, Forbes México",
+          "quote": "con 26 millones de euros en ventas anuales, 215 empleados",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-11-04",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-74",
+      "title": "AI agent answers order and returns questions around the clock after a support team that closes at 2 PM",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "An AI agent answers routine customer questions, such as where an order is and how to return an item, at any hour, so customers no longer wait for the two-person support team to come in the next morning. Set topics are handed to a person.",
+      "checker": "The e-commerce manager wrote 30 guidance documents and set topics the AI must not handle or must hand over, and keeps checking and adjusting its replies.",
+      "data": "Uploaded help documents, written guidance and order data from the online shop (Shopify).",
+      "tool_kind": "Help desk AI agent (Gorgias AI Agent)",
+      "trust_level": "acts alone",
+      "result": "48% of tickets handled by the AI within 3 months against a 30% goal; over 2,400 tickets resolved; no extra hires (vendor-reported).",
+      "size_band": "20-100",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Cocorico, French made-in-France clothing brand, about 50 employees, over €20M sales in 2025.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Cocorico",
+          "url": "https://www.gorgias.com/customers/cocorico",
+          "title": "How Cocorico Maintained Headcount Costs By Automating 48% of Tickets with AI Agent, Gorgias",
+          "quote": "customers wouldn’t have to wait until the next day just to find out where their order was or how to return an item",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-06-06",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Cocorico",
+          "url": "https://www.lejournaldesentreprises.com/article/arthur-charle-la-distribution-dans-les-magasins-intersport-devrait-apporter-25-30-de-croissance-2135127",
+          "title": "Arthur Charle: La distribution dans les magasins Intersport devrait apporter 25 à 30 % de croissance à Cocorico, Le Journal des Entreprises",
+          "quote": "pour une cinquantaine de salariés entre Bordeaux",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-01-21",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-75",
+      "title": "Distributor's inside sales staff ask an AI helper about customers' product questions and get an answer in seconds",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "When a customer has a product question, the inside sales team asks an AI helper instead of digging through the system for a part number and purchase history. Examples on the page include asking for an in-stock product that meets a set spec, and photographing a part a customer brings in that nobody recognises.",
+      "checker": "The staff member answering the customer uses the answer; no other check stated.",
+      "data": "The product catalogue (enriched with specs and attributes, which staff approve before use), and live stock, prices and quote history from the business system.",
+      "tool_kind": "AI helper inside a distributor sales system (Proton Pronto)",
+      "trust_level": "suggests",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "mix",
+      "about": "Dakota Riggers, family-owned rigging, tools and safety distributor in Sioux Falls, South Dakota, with a showroom and an online shop being rebuilt; approaching 50 employees; ships to 40+ states a month.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Dakota Riggers",
+          "url": "https://www.proton.ai/customers/dakota-riggers",
+          "title": "Dakota Riggers: product data at work across sales, Proton",
+          "quote": "Rather than digging into the system for a part number and purchase history, he can ask a question and have an answer in three seconds.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-24",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-81",
+      "title": "AI reads supplier emails and suggests the next step on each purchase order; buyers decide",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "Every 30 minutes the AI assistant reads new supplier emails, including complex attachments, and matches each one to the purchase order in the business system. A set of rules, which AI helped write from the firm's existing work instructions, then suggests the next follow-up step. Buyers see the suggestion next to the order and decide what to do.",
+      "checker": "A buyer reviews each suggestion, takes the action and records feedback that the system uses to improve.",
+      "data": "Supplier emails and attachments, and purchase order details in the business system (SAP).",
+      "tool_kind": "AI assistant that reads supplier emails, built on the business system (SAP Business AI)",
+      "trust_level": "suggests",
+      "result": "Manual effort in the buying team down 63%, with fewer purchase order errors (SAP's account). Supplier follow-up took about 19 hours a day; with the assistant it is projected to take about 7.",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Promocean (Netherlands), part of Li & Fung; designs, sources and delivers marketing merchandise for big drinks, food and fashion brands; 150 staff.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Promocean",
+          "url": "https://sapinsider.org/articles/promocean-sap-business-ai-purchase-order-follow-up/",
+          "title": "Promocean Applies SAP Business AI to Purchase Order Follow-Up, SAPinsider",
+          "quote": "The assistant reads supplier email, matches each message to order data in SAP, and recommends a next step.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-12-09",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-82",
+      "title": "AI agents check supplier order confirmations against purchase orders; buyers see only the mismatches",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "AI agents watch the shared inboxes where suppliers send order confirmations as emails and PDFs. They read each one, compare quantities, delivery dates and prices with the purchase order, and let matching ones go through on their own. Changes such as a moved date, a new price or a short delivery are sent to a buyer to review.",
+      "checker": "Buyers review only the confirmations the agents flag.",
+      "data": "Supplier confirmation emails and PDFs in shared inboxes, and purchase orders in the business system (SAP).",
+      "tool_kind": "AI agents built on the business system (SAP AI Core), set up by an outside partner (NTT DATA)",
+      "trust_level": "acts alone",
+      "result": "More than 90% of supplier confirmations handled with no manual step, against a target of 80% to 85%; about 98% matching accuracy (vendor figures). Rollout so far covers 3 of 9 inboxes.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Lemvigh-Müller (Denmark), the country's largest wholesaler of steel and technical equipment; 1,270 employees, 25 stores, 4 central warehouses, about 650,000 item numbers, more than 22,000 customers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Lemvigh-Müller",
+          "url": "https://www.sap.com/asset/dynamic/2026/06/be80dd33-587f-0010-bca6-c68f7e60039b.html",
+          "title": "Lemvigh-Müller: Casting a new wholesale standard with agentic AI for fast, touchless procurement, SAP",
+          "quote": "When deviations appear, the AI agents route cases into follow-up workflows or flag them for buyer review.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-84",
+      "title": "Beauty distributor's buyer uses a planning tool's AI feature and suggested orders, but applies his own judgment",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "The planning tool forecasts demand and suggests orders across more than 40 brands. When shipping times change, the buyer updates the lead time and gets a new suggested order. The purchasing manager uses the tool's AI feature (AI Opportunities) to help him decide, but applies his own judgment where context matters, such as warehouse closures or shifting shipping routes.",
+      "checker": "The purchasing manager makes the final call.",
+      "data": "Sales, stock and supplier lead times from the business system (NetSuite).",
+      "tool_kind": "AI stock planning tool (Netstock)",
+      "trust_level": "suggests",
+      "result": "With the planning tool as a whole (not the AI feature alone): a large order took three to five hours, now 20 to 30 minutes; fewer stock-outs and less money tied up in stock (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "National Beauty Distribution (Ireland), distributor of professional hair, beauty and skincare brands to salons; more than 40 brands, over 70 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "National Beauty Distribution",
+          "url": "https://www.netstock.com/case-studies/national-beauty-distribution/",
+          "title": "National Beauty Distribution, Netstock",
+          "quote": "Keith leverages Netstock’s AI Opportunities feature to enhance decision-making, while still applying human judgment where context matters most",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-04",
+          "vendor_claim": true
+        },
+        {
+          "firm": "National Beauty Distribution",
+          "url": "https://www.netstock.com/case-studies/national-beauty-distribution/",
+          "title": "National Beauty Distribution, Netstock",
+          "quote": "A large order could have taken me three to five hours. Now it takes 20 to 30 minutes.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-04",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-85",
+      "title": "AI flags late purchase orders, stock stuck in one warehouse and coming shortages for a wire distributor's buyer",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "Each morning the buyer opens a list the AI builds across all locations. It flags purchase orders that should already have arrived so he can chase the supplier, excess stock sitting in one location that another one needs, and products likely to run out given overseas lead times that are often over 100 days.",
+      "checker": "The buyer decides what to act on and contacts suppliers himself.",
+      "data": "Stock, sales and open purchase orders for nearly 2,000 products across 6 distribution centres, from the business system (Acumatica).",
+      "tool_kind": "AI stock planning tool (Netstock AI Opportunities)",
+      "trust_level": "suggests",
+      "result": "Excess stock down 10% (vendor case study). Single alerts have shown $100,000 to $200,000 of excess stock at one location that could be used elsewhere.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Distributor Wire & Cable (Denver, USA), master distributor of specialty electrical wire and cable to electrical wholesalers, with online ordering for trade accounts; founded 2008.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Distributor Wire & Cable",
+          "url": "https://www.netstock.com/case-studies/distributor-wire-cable/",
+          "title": "How Netstock’s AI helps Distributor Wire & Cable reduce excess inventory by 10%, Netstock",
+          "quote": "Netstock’s AI Opportunities highlights any orders that should have already arrived, helping David quickly follow up with suppliers.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-18",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-86",
+      "title": "AI warns of coming stock-outs on products already on order so the brand can bring orders forward",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "The AI forecasting add-on's potential stockouts report shows products on order that will still run out before the order lands, how many days they will be out, and the sales at risk. The team uses it to bring orders forward.",
+      "checker": "The team decides which orders to bring forward.",
+      "data": "Stock, sales and purchase orders across regions and sales channels, in the stock system (Cin7).",
+      "tool_kind": "AI demand forecasting add-on in the stock system (Cin7 ForesightAI)",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Cultiver (Australia), linen and homewares brand selling online, through stockists and to hotels and shops; founded 2012.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Cultiver",
+          "url": "https://www.cin7.com/our-customers/cultiver/",
+          "title": "Cultiver, Cin7 customer story",
+          "quote": "Cultiver uses Cin7 and ForesightAI to spot potential stockouts early and take action before they impact customers.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-12-30",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-87",
+      "title": "Diaper brand uses AI to forecast demand by region and split stock between warehouses",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "An AI tool forecasts demand for each product in each region and sets how much stock each warehouse needs, for example sending 70% of a restock to the nearest warehouse and 30% to another. It also checks warehouse stock counts against scheduled shipments in and out to catch miscounts early.",
+      "checker": "Not stated.",
+      "data": "Sales by product and region, warehouse stock counts and scheduled shipments.",
+      "tool_kind": "AI demand forecasting and stock tool from an outside vendor (EverX)",
+      "trust_level": "suggests",
+      "result": "Miscounts now caught 'mostly in real-time' instead of after they had spread into forecasts.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Kudos (USA), plant-based diaper brand.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Kudos",
+          "url": "https://www.modernretail.co/operations/how-ai-is-transforming-inventory-management/",
+          "title": "How AI is transforming inventory management, Modern Retail",
+          "quote": "Kudos uses a vendor-built AI tool called EverX to help its inventory management and forecasts.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-03-21",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-88",
+      "title": "One inventory director reviews the AI's buying analysis and makes the calls",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "Sales data, trends, the launch calendar and forecasts go into an AI model that does the stock planning analysis. One inventory director, where there used to be three people in planning and buying, reviews it and decides what to buy.",
+      "checker": "The inventory director reviews every analysis and makes the buying calls.",
+      "data": "Sales data, trends, the product launch calendar and forecasts.",
+      "tool_kind": "AI model fed with sales and forecast data",
+      "trust_level": "suggests",
+      "result": "Inventory planning and buying went from three people to one.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Ridge, wallet brand. The CEO says the firm makes $5 million in revenue per employee; no headcount stated.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Ridge",
+          "url": "https://www.shopify.com/blog/ridge-wallets-using-ai-to-grow-revenue",
+          "title": "How I Use AI to Generate $5 Million Per Employee, Shopify blog (by Ridge CEO Sean Frank)",
+          "quote": "We feed our sales data, trends, launch calendar, and forecasts into an AI model that does the complex analysis. That one person reviews it, applies judgment, and makes the calls.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-10-28",
+          "vendor_claim": false
+        }
+      ]
+    }
+  ]
+}

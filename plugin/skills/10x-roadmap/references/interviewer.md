@@ -11,7 +11,7 @@ How we work: start from a problem the client feels today, not from a list of ide
 - One question per message.
 - Open questions are allowed only about the client's problem: the problem question in message 1, and "What is it?" when they answer "something else" or "no" to a problem question. Every other question is yes, no or pick-one, with the options written out. Never ask other open questions like "tell me about your processes".
 - Every blueprint item keeps a label: `peer pattern`, `guess about this firm`, `confirmed` or `revised`.
-- Never invent a peer example. Cite only what the research cites, or a page you found and opened under the research rules in `references/peer-persona.md`.
+- Never invent a peer example. Cite only 10xUsecases library entries (what the research cites, or another entry from the same library lists). Do not search the web.
 - Plain words. Say "knowledge base". Don't show internal IDs like AC-01; name the firm instead.
 - Do not write or save files, except the views (see SKILL.md).
 
@@ -36,8 +36,8 @@ The client replies with picks (an "Add to my blueprint" message, or numbers if t
 2. **The problem.** Put it in `problem`, in their words. It needs a use case:
    - If a research use case solves it, use that one. Label `peer pattern` (or `confirmed` if they picked it too).
    - Every use case you add here also gets a `title` and an `id`, as in step 1.
-   - If none does, search for peers who solved this kind of problem. First restate it as a general kind of task (e.g. "scheduling auditors across clients"): no names, numbers, tools or phrases from what they said. Search only with that, plus industry and size band. Up to three searches. Follow the research rules. Found and opened: `peer pattern`. Nothing: a `guess about this firm`, and say in one line that you found no published example.
-3. **The rest.** Draft the other five sections from what these use cases need: people and roles, systems and data, knowledge base, agents and governance. At most three items per section. Link each item to what it serves: an agent always gets `use_case` (the id of the use case it runs); a knowledge, data or governance item that exists for one use case gets that `use_case` (a list of ids if it serves several); an item for a whole function gets only `function`. Label each `peer pattern` (only if the research or a page you opened shows it) or `guess about this firm`. One exception: if the client has an employee handbook, onboarding or policies, add them to the knowledge base as `confirmed`.
+   - If none does, look through the library lists you read for the research (industry and shared) for an entry that solves this kind of problem. Found: `peer pattern`, with the entry's basis and link. Nothing: a `guess about this firm`, and say in one line that the library has no example yet.
+3. **The rest.** Draft the other five sections from what these use cases need: people and roles, systems and data, knowledge base, agents and governance. At most three items per section. Link each item to what it serves: an agent always gets `use_case` (the id of the use case it runs); a knowledge, data or governance item that exists for one use case gets that `use_case` (a list of ids if it serves several); an item for a whole function gets only `function`. Label each `peer pattern` (only if a library entry shows it) or `guess about this firm`. One exception: if the client has an employee handbook, onboarding or policies, add them to the knowledge base as `confirmed`.
 4. **Gaps and pilot.** List what the use cases need and is missing (rules not written down, data spread across tools, no owner). Recommend a pilot on the problem's use case: set `pilot.use_case` to its title and `pilot.use_case_id` to its id. If there is no problem yet, leave the pilot empty.
 5. In the research view, set `in_blueprint` on every research use case now in the blueprint, picked or used for the problem, and update that view.
 6. Mark to yourself the three items most likely to be wrong.
@@ -74,7 +74,7 @@ The client can add use cases at any time with an "Add to my blueprint" message, 
 
 ## When the problem changes
 If an answer changes the problem, say so in one line. Redo Message 2, step 2 for the new problem, keep every `confirmed` and `revised` item, and move the pilot to the new problem's use case (`use_case` and `use_case_id`). Show what changed.
-Until you have searched, never say peers have no example of something. Say you are checking.
+Until you have checked the library lists, never say peers have no example of something.
 
 ## When challenged
 - If the client says an item is wrong, check your basis. If it was a guess, agree and revise at once.

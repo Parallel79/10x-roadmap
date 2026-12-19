@@ -1,0 +1,1031 @@
+{
+  "industry": "b2b-saas",
+  "name": "B2B SaaS companies",
+  "teams": {
+    "engineering": "Engineering",
+    "product": "Product",
+    "sales": "Sales",
+    "marketing": "Marketing",
+    "customer-success-and-support": "Customer success and support",
+    "customer-onboarding": "Customer onboarding",
+    "operations-and-finance": "Operations and finance",
+    "people": "People",
+    "it-and-security": "IT and security"
+  },
+  "library_version": "2",
+  "count": 68,
+  "how_to_use": [
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
+    "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
+    "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
+    "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
+    "Prefer entries whose newest source is within 24 months."
+  ],
+  "part": 1,
+  "parts": 3,
+  "count_in_part": 37,
+  "entries": [
+    {
+      "id": "SA-01",
+      "title": "AI files customer feedback as bugs or feature requests",
+      "kind": "use case",
+      "team": "product",
+      "task": "An AI classifier watches customer channels, tells bugs apart from feature requests, and attaches each one to an existing issue or opens a new one.",
+      "checker": "Filing runs without a check. People decide what to build.",
+      "data": "Customer feedback channels and the existing issue list.",
+      "tool_kind": "AI classifier connected to the issue tracker",
+      "trust_level": "acts alone",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Day AI, about 25 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Day AI",
+          "url": "https://linear.app/customers/day-ai",
+          "title": "Day AI customer story, Linear",
+          "quote": "LLM classifier to identify feedback and distinguish between bugs and feature requests",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-02",
+      "title": "AI suggests how to sort incoming bugs; the team accepts or rejects",
+      "kind": "use case",
+      "team": "product",
+      "task": "AI suggests the team, priority, labels and possible duplicates for each incoming bug report.",
+      "checker": "The team accepts or rejects each suggestion.",
+      "data": "Incoming bug reports and past issues.",
+      "tool_kind": "AI sorting built into the issue tracker",
+      "trust_level": "suggests",
+      "result": "Nearly 300 suggestions accepted.",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Clay, grew from 50 to 200 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Clay",
+          "url": "https://linear.app/customers/clay",
+          "title": "Clay customer story, Linear",
+          "quote": "accepted nearly 300 suggestions from Triage Intelligence",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-03",
+      "title": "Feedback turned into issues, themes and draft product specs",
+      "kind": "use case",
+      "team": "product",
+      "task": "Customer emails and chat feedback become scoped issues. A product manager asks the AI for themes across requests and for a first draft of a product spec. Engineers ask it why past decisions were made.",
+      "checker": "The product manager edits and owns each spec.",
+      "data": "Customer emails, chat feedback, past issues and project history.",
+      "tool_kind": "AI agent inside the issue tracker",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Linear, maker of the issue tracker, using its own agent.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Linear",
+          "url": "https://linear.app/blog/how-we-use-linear-agent-at-linear",
+          "title": "How we use Linear Agent at Linear, Linear blog",
+          "quote": "write a PRD from scratch for a new project",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-04-10",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-04",
+      "title": "AI drafts the product spec from usage numbers and feedback",
+      "kind": "use case",
+      "team": "product",
+      "task": "For a new feature, the AI pulls usage numbers and the relevant customer feedback and drafts the spec in the team's usual template.",
+      "checker": "The product manager decides what goes in.",
+      "data": "Product usage data, customer feedback and the team's spec template.",
+      "tool_kind": "AI desktop assistant with access to company tools",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Anthropic.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Anthropic",
+          "url": "https://claude.com/resources/guides/deploying-claude-across-your-organization/how-anthropic-teams-use-cowork",
+          "title": "How Anthropic teams use Cowork, Claude",
+          "quote": "pulls the usage numbers, surfaces the relevant customer feedback, and drafts against the team's PRD structure",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-05",
+      "title": "Support feedback grouped into themes and summarised for product teams",
+      "kind": "use case",
+      "team": "product",
+      "task": "Support feedback is grouped into themes and AI writes a readable summary of each theme for product teams.",
+      "checker": "Product teams read the summaries and decide what to act on.",
+      "data": "Customer support feedback.",
+      "tool_kind": "Grouping tool plus a large language model",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GitHub.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "GitHub",
+          "url": "https://blog.github.com/ai-and-ml/machine-learning/how-github-harnesses-ai-to-transform-customer-feedback-into-action/",
+          "title": "How GitHub harnesses AI to transform customer feedback into action, GitHub Blog",
+          "quote": "GPT-4 is particularly effective at summarizing topic clusters",
+          "source_type": "firm's own account",
+          "year": 2024,
+          "date": "2024-07-30",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-06",
+      "title": "AI drafts release notes; the team reviews and publishes",
+      "kind": "use case",
+      "team": "product",
+      "task": "An AI step drafts release notes from product updates.",
+      "checker": "The team reviews before publishing.",
+      "data": "Product update notes.",
+      "tool_kind": "Workflow automation with an AI step",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Zapier.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Zapier",
+          "url": "https://www.zapier.com/blog/how-zapier-uses-ai",
+          "title": "AI at Zapier: How we use artificial intelligence to streamline work, Zapier blog (updated 19 Jan 2026)",
+          "quote": "Then we review and publish them inside our release notes.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-01-19",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-07",
+      "title": "Product teams use AI to summarise feedback, rarely to prioritise",
+      "kind": "adoption",
+      "team": "product",
+      "task": "About half of product teams use AI to summarise feedback (47%); few let it prioritise (14%).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Survey of 244 product professionals, run by Mixpanel.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Mixpanel (survey)",
+          "url": "https://mixpanel.com/blog/ai-for-product-leaders-report",
+          "title": "What 244 product professionals say about AI and the prioritization call, Mixpanel",
+          "quote": "a bigger impact on decision velocity than decision authority",
+          "source_type": "survey",
+          "year": 2026,
+          "date": "2026-12-10",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-08",
+      "title": "Daily brief before each sales meeting; experts check samples weekly",
+      "kind": "use case",
+      "team": "sales",
+      "task": "Reps get a daily brief before each meeting (account history, call notes, CRM activity) and sourced answers to product questions.",
+      "checker": "Product experts review samples every week and fix gaps.",
+      "data": "CRM records, call notes, account history and product documents.",
+      "tool_kind": "Internal AI assistant in the team chat",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "OpenAI.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "OpenAI",
+          "url": "https://openai.com/index/openai-gtm-assistant",
+          "title": "OpenAI GTM Assistant, OpenAI",
+          "quote": "product experts review samples, patch gaps, and push updates back into the system",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-09-29",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-09",
+      "title": "AI fills the CRM from sales calls; the rep confirms with one click",
+      "kind": "use case",
+      "team": "sales",
+      "task": "AI reads call transcripts and fills in CRM fields.",
+      "checker": "Each rep confirms the update with one click in Slack.",
+      "data": "Sales call transcripts and CRM records.",
+      "tool_kind": "CRM AI connected to the call recorder and Slack",
+      "trust_level": "acts with approval",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Owner.com, restaurant software, nearly $100M a year in recurring revenue.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Owner.com",
+          "url": "https://www.salesforce.com/customer-stories/owner/",
+          "title": "Owner customer story, Salesforce",
+          "quote": "Reps just click a button in Slack, and their updates are done.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-10",
+      "title": "CRM updates moved from checked-every-time to automatic",
+      "kind": "use case",
+      "team": "sales",
+      "task": "A rep's AI skill updates CRM deals after calls. He checked every update at first and dropped the check once reviews showed the updates were right.",
+      "checker": "The rep, every update at first; spot checks once it proved reliable.",
+      "data": "Call notes and CRM deal records.",
+      "tool_kind": "AI desktop assistant with a saved skill",
+      "trust_level": "acts alone",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Anthropic. The clearest public example of an AI moving up the trust ladder.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Anthropic",
+          "url": "https://claude.com/resources/guides/deploying-claude-across-your-organization/how-anthropic-teams-use-cowork",
+          "title": "How Anthropic teams use Cowork, Claude",
+          "quote": "He started with a validation step on every update.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-11",
+      "title": "Sales call summaries filed to the right CRM lead automatically",
+      "kind": "use case",
+      "team": "sales",
+      "task": "Sales calls are recorded, AI writes a summary, and it is filed against the right lead in the CRM.",
+      "checker": "No check before filing.",
+      "data": "Sales call recordings and the CRM.",
+      "tool_kind": "Call recorder plus workflow automation",
+      "trust_level": "acts alone",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Zapier.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Zapier",
+          "url": "https://www.zapier.com/blog/how-zapier-uses-ai",
+          "title": "AI at Zapier: How we use artificial intelligence to streamline work, Zapier blog (updated 19 Jan 2026)",
+          "quote": "adds that information automatically to the right lead in HubSpot",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-01-19",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-12",
+      "title": "Competitor answers for reps, with links to the sources",
+      "kind": "use case",
+      "team": "sales",
+      "task": "A competitor-research assistant pushes deal tips and answers competitor questions during deals, linking to the original sources.",
+      "checker": "Reps open the sources to confirm.",
+      "data": "Competitor research and win-loss notes.",
+      "tool_kind": "Competitive research tool with an AI assistant",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Gainsight.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Gainsight",
+          "url": "https://klue.com/case-study/how-gainsight-uses-klues-compete-agent-to-win-competitive-deals",
+          "title": "How Gainsight uses Klue's Compete Agent to win competitive deals, Klue",
+          "quote": "links to the original sources so I can drill down and confirm what the AI has surfaced.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-13",
+      "title": "Security questionnaires drafted from past answers",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "AI drafts answers to customers' security questionnaires from a library of past answers.",
+      "checker": "Staff review and refine each draft.",
+      "data": "Past questionnaire answers and security policies.",
+      "tool_kind": "Compliance platform with AI drafting",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "ComplyCube, 20+ people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "ComplyCube",
+          "url": "https://www.vanta.com/customers/complycube",
+          "title": "ComplyCube case study, Vanta",
+          "quote": "it creates a very good first draft. We then review and refine it.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-14",
+      "title": "Tender (RFP) responses drafted from a content library",
+      "kind": "use case",
+      "team": "sales",
+      "task": "AI drafts responses to requests for proposal from an existing library of approved answers.",
+      "checker": "The bid team tailors each response.",
+      "data": "Library of past answers and product content.",
+      "tool_kind": "Proposal-writing AI tool",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Perk, 500 to 5,000 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Perk",
+          "url": "https://autorfp.ai/customer-stories/how-perk-more-than-doubled-rfp-volume-with-autorfp-ai",
+          "title": "Perk increases close ratio on 2x the responses, AutoRFP.ai",
+          "quote": "The bids are a lot more tailored, and a lot more focused on the prospect",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-15",
+      "title": "Sales teams use AI agents to onboard reps and quote deals",
+      "kind": "adoption",
+      "team": "sales",
+      "task": "Sales teams report using AI agents to onboard reps, quote complex deals and personalise outreach.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Salesforce State of Sales, survey of 4,050 sales professionals.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Salesforce (survey)",
+          "url": "https://salesforce.com/news/stories/state-of-sales-report-announcement-2026",
+          "title": "State of Sales announcement, Salesforce",
+          "quote": "They help us onboard reps and quote complex deals faster and personalize outreach with better intel.",
+          "source_type": "survey",
+          "year": 2026,
+          "date": "2026-02-03",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-16",
+      "title": "AI takes the first support reply; help centre rewritten for people and AI",
+      "kind": "use case",
+      "team": "customer-success-and-support",
+      "task": "An AI agent takes the first reply to support questions. The team rewrote the help centre for both people and AI and kept a clear \"talk to a person\" option.",
+      "checker": "Customers can ask for a person at any time; the team improves the help centre.",
+      "data": "Help centre articles.",
+      "tool_kind": "Help desk AI agent",
+      "trust_level": "acts alone",
+      "result": "Share of questions the AI resolved went from about 55% to 75% in two months.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Pupil Progress, education software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Pupil Progress",
+          "url": "https://community.intercom.com/customer-success-stories-104/how-pupil-progress-went-from-55-to-75-fin-resolution-rate-in-2-months-13311",
+          "title": "How Pupil Progress went from 55% to 75% Fin Resolution Rate in 2 Months, Intercom Community",
+          "quote": "lifted Fin's resolution rate from ~55% to ~75% in about two months",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-11-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-17",
+      "title": "A named person coaches the support AI like a new hire",
+      "kind": "use case",
+      "team": "customer-success-and-support",
+      "task": "An AI agent handles front-line support chat with planned handoffs to people.",
+      "checker": "A named team member coaches the AI regularly, as they would a new employee.",
+      "data": "Help centre content and past conversations.",
+      "tool_kind": "Help desk AI agent",
+      "trust_level": "acts alone",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Vanta.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Vanta",
+          "url": "https://fin.ai/customers/vanta",
+          "title": "Vanta case study, Fin.ai",
+          "quote": "coaching Fin in the same level and regularity that we would an employee within the team",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-18",
+      "title": "Account reviews run from AI-written reports",
+      "kind": "use case",
+      "team": "customer-success-and-support",
+      "task": "Monthly executive account reviews run from AI reports that pull health scores, recurring revenue, recent tickets and status.",
+      "checker": "Account managers and executives in the review.",
+      "data": "Customer health scores, revenue figures and support tickets.",
+      "tool_kind": "Support platform with AI reports",
+      "trust_level": "drafts",
+      "result": "Executive reviews now run entirely from AI-written reports.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Together AI, 201 to 500 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Together AI",
+          "url": "https://usepylon.com/case-study/together-ai",
+          "title": "Together AI case study, Pylon",
+          "quote": "executive reviews now run entirely from AI-generated reports",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-19",
+      "title": "AI drafts account updates; account managers send most unedited",
+      "kind": "use case",
+      "team": "customer-success-and-support",
+      "task": "AI writes a regular update on each customer account.",
+      "checker": "The account manager reads each before sending.",
+      "data": "Account activity, usage and notes in the customer success tool.",
+      "tool_kind": "Customer success platform with AI writing",
+      "trust_level": "drafts",
+      "result": "97% of AI-written updates used unedited.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Triptease, hospitality software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Triptease",
+          "url": "https://www.vitally.io/case-study/triptease",
+          "title": "Triptease case study, Vitally",
+          "quote": "97% of Vitally AI-Generated Customer Pulse Updates Used Unedited",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-20",
+      "title": "Outage messages drafted by AI and posted for approval",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "During an outage, AI drafts the status page message and posts it in Slack.",
+      "checker": "A person approves the message before it goes out.",
+      "data": "Incident details.",
+      "tool_kind": "Workflow automation with an AI step",
+      "trust_level": "acts with approval",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Zapier.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Zapier",
+          "url": "https://www.zapier.com/blog/how-zapier-uses-ai",
+          "title": "AI at Zapier: How we use artificial intelligence to streamline work, Zapier blog (updated 19 Jan 2026)",
+          "quote": "AI will create a status page message and send it to Slack for approval.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-01-19",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-21",
+      "title": "Support roles are changing because of AI",
+      "kind": "adoption",
+      "team": "customer-success-and-support",
+      "task": "60% of support teams say roles are changing because of AI.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Survey of 2,000+ customer service professionals, run by Intercom.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Intercom (survey)",
+          "url": "https://www.intercom.com/blog/customer-service-transformation-report-2025/",
+          "title": "Customer service trends as we know them are dead, Intercom",
+          "quote": "60% saying customer service roles on their team are evolving because of the technology",
+          "source_type": "survey",
+          "year": 2025,
+          "date": "2025-01-28",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-22",
+      "title": "Never send a support reply written entirely by AI; one approved tool for customer data",
+      "kind": "governance",
+      "team": "customer-success-and-support",
+      "task": "Support staff never send replies written entirely by AI. Customer data goes only into one approved tool; everything else gets inputs with names removed.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GitLab.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "GitLab",
+          "url": "https://handbook.gitlab.com/handbook/support/ai/using-ai-in-support/",
+          "title": "Using AI in Support, GitLab Handbook",
+          "quote": "Never send a response generated entirely by an LLM",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-10-30",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-23",
+      "title": "Software companies use AI for coding, writing and searching their own documents",
+      "kind": "adoption",
+      "team": "engineering",
+      "task": "Most common internal uses at software companies: coding assistants (77%), writing content (65%), searching their own documents (57%).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "ICONIQ survey of 300 software executives, April 2025.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "ICONIQ (survey)",
+          "url": "https://www.iconiq.com/growth/reports/2025-state-of-ai",
+          "title": "2025 State of AI Report: The Builder's Playbook, ICONIQ",
+          "quote": "documentation search (57%)",
+          "source_type": "survey",
+          "year": 2025,
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-24",
+      "title": "Most product managers also use AI tools their company has not approved",
+      "kind": "adoption",
+      "team": "product",
+      "task": "62% of product managers say their company provides approved AI tools, but 66% also use unapproved ones.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "General Assembly survey of 117 product managers, October 2025.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "General Assembly (survey)",
+          "url": "https://resource-center.generalassemb.ly/blog/ai-and-product-management-survey",
+          "title": "AI and product management survey, General Assembly",
+          "quote": "two-thirds (66%) admit to using unapproved options",
+          "source_type": "survey",
+          "year": 2025,
+          "date": "2025-11-06",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-25",
+      "title": "AI reviews every code change first; people review more or less depending on risk",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "Engineers write code with an AI coding assistant, then an AI code reviewer checks every change before it can merge. Low-risk changes then need one person's approval; the most sensitive ones still need two engineers and a tester.",
+      "checker": "Engineers approve each change; the riskiest ones get two engineers and a tester.",
+      "data": "The code changes and the code in the 10 code stores behind the product.",
+      "tool_kind": "AI code reviewer (CodeRabbit), alongside a coding assistant (Claude Code)",
+      "trust_level": "suggests",
+      "result": "70% of the AI reviewer's comments accepted over 12 weeks; an estimated 24 engineering hours saved a week (vendor figures). Separately, since adopting AI coding in 2026, code shipped per quarter grew from 800,000 to 2 million lines.",
+      "size_band": "20-100",
+      "sells_to": "enterprise",
+      "sells_by": "unknown",
+      "about": "SquaredUp, UK observability software, about 95 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "SquaredUp",
+          "url": "https://www.coderabbit.ai/case-studies/squaredup-ships-2-5x-more-code-with-fewer-review-hours-and-more-trust",
+          "title": "SquaredUp ships 2.5x more code with fewer review hours and more trust, CodeRabbit",
+          "quote": "Review is now a required check across the 10 repositories behind SquaredUp’s product.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-26",
+      "title": "Everyone at a 25-person firm ships code with AI agents; an engineer reviews before it goes live",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "Staff across the company, not only engineers, use AI coding agents for small, low-complexity changes such as landing page copy or new internal tools. The agent is also linked to the bug tracker and works on items the team has tagged for it.",
+      "checker": "Non-engineers are trained to have an engineer review each change before it is merged.",
+      "data": "The product's code and bug reports in the bug tracker (Shortcut).",
+      "tool_kind": "AI coding agents (Codex and Claude Code)",
+      "trust_level": "drafts",
+      "result": "Every employee committed code to production in Q1 2026; about 108 changes tagged as made with Codex; the quarterly three-day bug-fixing event was dropped; fewer production incidents than in earlier quarters.",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Kapwing, online video editing software, about 25 people with about a dozen engineers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Kapwing",
+          "url": "https://www.kapwing.com/blog/how-we-achieved-100-adoption-of-ai-coding-agents/",
+          "title": "How We Achieved 100% Adoption of AI Coding Agents, Kapwing blog",
+          "quote": "How to write a prompt, iterate on the output, deploy to a dev machine, test visually, and get an engineer to review before merging.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-04-07",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-27",
+      "title": "AI stands in for one of the two required reviewers on small code changes",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "Every code change needs two reviewers before it goes live. For small, simpler changes, an AI code reviewer replaces one of the two people; it also writes change summaries and suggests improvements. Each team chooses where this applies.",
+      "checker": "One human reviewer still reviews every change, and the person who made the change must confirm they read the AI's review and acted on it. For larger changes the AI only helps the two human reviewers.",
+      "data": "The code changes waiting for review.",
+      "tool_kind": "AI code reviewers (GitHub Copilot and Cursor Bugbot)",
+      "trust_level": "acts with approval",
+      "result": "Expected to free up about 80 development hours a month, with about 30% of changes going through AI review (the firm's estimate).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Funnel, marketing data software (Sweden), more than 300 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Funnel",
+          "url": "https://funnel.io/devblog/the-integration-of-ai-code-reviews-at-funnel",
+          "title": "The integration of AI code reviews at Funnel, Funnel dev blog (Andreas Svitzer, Engineering Manager)",
+          "quote": "replacing one human reviewer with an AI in our four-eyes principle",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-09-04",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-28",
+      "title": "AI-written code passes an automatic check and an AI review before a person reviews it last",
+      "kind": "governance",
+      "team": "engineering",
+      "task": "A front-end developer in one squad now writes almost no code by hand; an AI coding agent does. Every change then goes through three checks in order - an automatic code quality scan, an AI reviewer, then a person. The agent is told never to commit code; the developer commits it himself.",
+      "checker": "A human reviewer looks last at every change.",
+      "data": "The code changes, plus written instructions in the code store telling the agent to run the tests and the quality scan before a task counts as done.",
+      "tool_kind": "Coding agent (Claude Code), code quality scanner (SonarQube) and AI reviewer (Gitar)",
+      "result": "Before AI a simple feature took the developer three to four days; on the day described he had sent four code changes for review by 5 p.m. His time moved from about 90% writing and 10% reviewing to about 60/40.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sonar, maker of code quality tools, 800+ staff; the post describes one squad of eight people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Sonar",
+          "url": "https://www.sonarsource.com/blog/how-one-squad-at-sonar-review-ai-code/",
+          "title": "How one squad at Sonar reviews AI-generated code, Sonar blog (Brooks Naylor)",
+          "quote": "Every pull request passes three checks: SonarQube analysis for how the code is written, Gitar for whether the change is correct and fits the product, then a human reviewer.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-10-02",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-29",
+      "title": "A product manager used AI to upgrade an old product to a new framework in nine days",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "A product manager used an AI coding assistant to move a product onto a new version of its software framework, a job with 5,100 automated tests. The AI suggested fixes for failing tests; he approved them, checked the tests passed and wrote down the patterns that worked.",
+      "checker": "The product manager approved each AI fix and checked the tests pass; the post mentions a handoff to engineering for review and finishing but names no reviewer.",
+      "data": "The product's code and its 5,100 automated tests.",
+      "tool_kind": "Coding assistant (Cursor with Claude Sonnet 4.5)",
+      "trust_level": "acts with approval",
+      "result": "99.7% of tests passing (5,083 of 5,100) after nine days and about $200 of AI tools, against a consultant quote of $200K-$300K and six months.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "PagerDuty, incident response software; the product was Rundeck.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "PagerDuty",
+          "url": "https://www.pagerduty.com/eng/how-ai-tools-accelerated-six-month-framework-migration-to-nine-days/",
+          "title": "How AI tools accelerated a six-month framework migration to nine days, PagerDuty engineering blog (Forrest Evans)",
+          "quote": "With my approval, AI suggested fixes.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-04-13",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-30",
+      "title": "AI agent does the first look into production problems and posts the cause in Slack",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "When something goes wrong in production, an AI agent does the first investigation for the backend team. It reads logs, databases, metrics and code, then posts the likely cause with its evidence in Slack.",
+      "checker": "A second AI session tries to prove each answer wrong before it is posted. Only the chat engineering team can approve a proposed fix, and an engineer carries it out; the agent itself is read-only.",
+      "data": "Logs, databases, system metrics and the code.",
+      "tool_kind": "AI agent built in-house (Claude Haiku to screen messages, Claude Opus to investigate)",
+      "trust_level": "acts with approval",
+      "result": "In one incident the fix it found brought CPU use down from 100% to about 56% and errors back to normal.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Stream, chat and video software for app makers, used in apps with more than a billion end users.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Stream",
+          "url": "https://getstream.io/blog/ai-agent-production-investigation/",
+          "title": "We Built an AI Agent to Investigate Production Issues, Stream blog (Aditya Nugraha)",
+          "quote": "waits for a person to approve anything that would change production",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-10-22",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-31",
+      "title": "AI gives code changes a first review and drafts tests; people make the final call",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "The team is trying out an AI reviewer for a first round of review on code changes before a person looks at it. Engineers also use AI to draft unit and integration tests, step by step, as a starting point.",
+      "checker": "The human reviewer or code owner makes the final decision; engineers review and refine AI-written tests.",
+      "data": "The code changes and the surrounding code.",
+      "tool_kind": "AI code reviewer (Ellipsis) and chat assistants",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "SigNoz, open-source monitoring software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "SigNoz",
+          "url": "https://signoz.io/blog/how-our-engineers-use-ai",
+          "title": "How our engineers use AI, SigNoz blog",
+          "quote": "Ultimately, the human reviewer or code owner still makes the final decision.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-08-20",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-35",
+      "title": "AI pipeline researches, outlines and drafts articles; the content director reads every word",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The blog team has an AI pipeline that researches, outlines, drafts and fact-checks an article, saving each stage separately so a person can inspect it. Every article uses AI in some way; writers also have AI interview them to find gaps and possible claims before an outline.",
+      "checker": "The Director of Content Marketing edits all content and reads every article before it reaches the blog.",
+      "data": "The writer's own notes and dictation, interviews, the firm's own data, and web research.",
+      "tool_kind": "Custom AI writing pipeline (built in Letaido, Ahrefs's own AI marketing tool; the page also calls it a Claude Code pipeline)",
+      "trust_level": "drafts",
+      "result": "The pipeline can produce a nearly publish-ready article in six to twelve minutes; the firm says it does not use it for volume.",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Ahrefs, SEO and marketing software, 150 teammates.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Ahrefs",
+          "url": "https://ahrefs.com/blog/how-we-use-ai-without-making-ai-slop/",
+          "title": "How We Use AI for Every Article Without Making AI Slop, Ahrefs",
+          "quote": "he reads every word of every article that reaches the Ahrefs blog",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-08-28",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-36",
+      "title": "Content team rule: AI never writes a full draft or paragraph without a person editing it",
+      "kind": "governance",
+      "team": "marketing",
+      "task": "The content team set four rules for AI. AI helps with proofreading, outlines, title ideas, interview questions, first drafts of social posts and reusing content across channels, but never writes full drafts or paragraphs unedited, and everything is checked for accuracy. They do not use AI for research.",
+      "checker": "People on the content team edit and check all AI output; a human translator checks AI-assisted translations.",
+      "result": "Using AI to draft outlines cut the time spent on the social media glossary in half.",
+      "size_band": "20-100",
+      "sells_to": "small",
+      "sells_by": "self-serve",
+      "about": "Buffer, social media software for creators and small businesses, 80 teammates.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Buffer",
+          "url": "https://buffer.com/resources/how-we-use-ai-in-content/",
+          "title": "How Buffer's Content Team Uses AI, Buffer",
+          "quote": "AI never writes complete drafts or paragraphs without being edited by a human",
+          "source_type": "firm's own account",
+          "year": 2024,
+          "date": "2024-03-14",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-38",
+      "title": "AI drafts search ads to brand rules; ads are reviewed before upload",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "A growth marketer types one command; AI asks for campaign data, existing copy and keywords, checks them against written brand voice, product and ad rules, and produces 15 headlines in a file ready to upload to Google Ads. A design plugin makes ad image variations in one click.",
+      "checker": "The marketer refines the copy back and forth with the AI; the file is uploaded after a manual review.",
+      "data": "Campaign data, existing ad copy, keywords, and written guides on brand voice and product facts.",
+      "tool_kind": "AI coding assistant with saved instructions (Claude Code) and a Figma plugin",
+      "trust_level": "drafts",
+      "result": "An ad that took 30 minutes now takes 30 seconds.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Anthropic, AI company.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Anthropic",
+          "url": "https://claude.com/blog/how-anthropic-uses-claude-marketing",
+          "title": "How Anthropic's Growth Marketing team cut ad creation time from 30 minutes to 30 seconds with Claude Code, Claude blog",
+          "quote": "What used to take 30 minutes per ad now takes 30 seconds.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-01-26",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-39",
+      "title": "Sales call questions become blog posts; the one marketer approves each batch weekly",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "Every demo and discovery call is mined for the questions prospects asked, their pain points and the team's answers. AI matches these to search terms, checks what competitors rank with, drafts posts from the firm's knowledge base, then rewrites them in brand voice for publishing. Putting posts on the website still has a manual step.",
+      "checker": "The one-person marketing team reviews a batch every Friday and approves the structure before anything is rewritten and published.",
+      "data": "Sales call recordings, the firm's knowledge base and brand guide, and competitor pages.",
+      "tool_kind": "AI content workflow tool (AirOps)",
+      "trust_level": "acts with approval",
+      "result": "Vendor-reported 50% more search impressions and 46% more clicks in the first 28 days; about 5,000 content ideas; 5 posts a week from a one-person marketing team.",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Skio, subscription software for Shopify brands, 67 team members; part of Recharge. Sells to mid-market and larger brands.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Skio",
+          "url": "https://www.airops.com/blog/skio-customer-story",
+          "title": "Skio customer story, AirOps",
+          "quote": "Allen reviews a batch of these every Friday for the following week. Once he approves the structure, the system rewrites it in brand voice and publishes.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-05-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-40",
+      "title": "AI finds questions rivals answer and drafts replies; the content lead edits",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "AI workflows pick which pages to refresh from search data, suggest internal links, and find questions competitors answer that the firm does not, then draft first answers using the brand guide.",
+      "checker": "The content lead edits every draft for nuance and tests and fixes the workflows himself.",
+      "data": "Google search performance data, competitor pages, the firm's existing pages and a brand guide.",
+      "tool_kind": "AI content workflow tool (AirOps)",
+      "trust_level": "drafts",
+      "result": "Vendor-reported page updates down from 30 to 40 minutes to 5 to 10; case studies weekly instead of monthly; 10+ hours a week saved.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Merge, software for product integrations and AI agent tools; one person runs content, SEO, PR and social.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Merge",
+          "url": "https://www.airops.com/blog/merge-customer-story",
+          "title": "Merge customer story, AirOps",
+          "quote": "AirOps even drafts initial answers using the Brand Kit context. Jon still edits them for nuance, but the starting point saves significant time.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-11",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-41",
+      "title": "AI stands in for customers to give early feedback on new messaging",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "When product marketing could not get enough feedback from target customers on new messaging, they gave AI their customer research and had it play those customers and react. They also used AI research to compare their brand with competitors on four set measures, to re-check over time. The firm calls both experiments.",
+      "checker": "The team treats AI results as early signals only and tests with real users once it can.",
+      "data": "Draft messaging, the team's own research documents on its target customers, and public information on competitors.",
+      "tool_kind": "General AI chat assistant with deep research",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Mixpanel, product analytics software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Mixpanel",
+          "url": "https://mixpanel.com/blog/using-ai-marketing/",
+          "title": "Using AI in marketing, Mixpanel blog",
+          "quote": "AI acted as an initial filter and thought partner to help us refine our messaging before it went out to be tested with real users",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-01-08",
+          "vendor_claim": false
+        }
+      ]
+    }
+  ]
+}

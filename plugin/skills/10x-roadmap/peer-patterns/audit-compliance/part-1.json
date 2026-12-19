@@ -1,0 +1,1024 @@
+{
+  "industry": "audit-compliance",
+  "name": "Audit, attestation and certification firms",
+  "teams": {
+    "winning-work": "Winning work",
+    "scoping-and-planning": "Scoping and planning",
+    "fieldwork-and-delivery": "Fieldwork and delivery",
+    "review-and-quality": "Review and quality",
+    "reporting": "Reporting",
+    "scheduling-and-staffing": "Scheduling and staffing",
+    "finance": "Finance",
+    "people": "People"
+  },
+  "library_version": "2",
+  "count": 42,
+  "how_to_use": [
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
+    "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
+    "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
+    "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
+    "Prefer entries whose newest source is within 24 months."
+  ],
+  "part": 1,
+  "parts": 2,
+  "count_in_part": 33,
+  "entries": [
+    {
+      "id": "AC-01",
+      "title": "AI helps a SOC 2 / ISO firm accept clients and schedule audits",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "A SOC 2 and ISO audit firm uses AI for client acceptance, sampling, reviewing reports and scheduling audits that run in parallel. The AI makes no findings and does not talk to clients.",
+      "checker": "Auditors make every finding and own all client contact.",
+      "data": "Client intake details, audit schedules, evidence samples and draft reports.",
+      "tool_kind": "Not stated",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Linford & Co. LLP, CPA firm doing SOC 2, HITRUST, ISO 27001 and ISO 42001 work.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Linford & Co.",
+          "url": "https://linfordco.com/blog/ai-compliance-vs-assurance/",
+          "title": "AI Made Compliance Cheaper. It Didn't Make Assurance Cheaper, Linford & Co. blog",
+          "quote": "using AI for client acceptance, sampling of results, reviewing reports, and scheduling concurrent audits",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-09-23",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-02",
+      "title": "AI-built intake form screens out poor-fit prospects",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "A six-person CPA firm built a web intake form with AI tools. It screens out poor-fit prospects and sends good ones into the firm's task tool.",
+      "checker": "People take the call with good-fit prospects.",
+      "data": "Prospect answers on the form.",
+      "tool_kind": "Web form built with AI app builders (Claude, Lovable), connected to ClickUp",
+      "trust_level": "acts alone",
+      "result": "About 25% more prospects become clients.",
+      "size_band": "under-20",
+      "sells_to": "small",
+      "sells_by": "unknown",
+      "about": "Agate CPA, 6 people.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Agate CPA",
+          "url": "https://www.journalofaccountancy.com/issues/2026/aug/real-life-ways-small-firms-use-ai.html",
+          "title": "Real-life ways small firms use AI, Journal of Accountancy",
+          "quote": "We spend more time with prospects that are a potential good fit for us",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-08-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-03",
+      "title": "AI drafts and checks engagement letters",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "A small CPA firm uses AI to write and review engagement letters instead of checking its template against current standards by hand.",
+      "checker": "The firm owner.",
+      "data": "Engagement letter template and professional standards.",
+      "tool_kind": "Professional AI assistant for accountants (CoCounsel)",
+      "trust_level": "drafts",
+      "result": "Half an hour to an hour saved per engagement letter.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sam Brown, CPA, Inc., small firm in Ohio.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Sam Brown, CPA, Inc.",
+          "url": "https://tax.thomsonreuters.com/en/insights/case-studies/small-firm-big-leverage-sam-brown-cpa-inc-scales-advisory-and-streamlines-audits-with-ai",
+          "title": "Small firm, big leverage: Sam Brown CPA Inc., Thomson Reuters",
+          "quote": "With CoCounsel, I'm saving time — at least a half an hour to an hour on the engagement letters",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-04",
+      "title": "AI review of a prospect's financials wins the work",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "A mid-size firm uses AI to review board minutes and contracts, and ran it over a prospect's financials to find wrongly posted entries, which won the engagement.",
+      "checker": "Audit staff confirm what the AI flags.",
+      "data": "Board minutes, contracts and the prospect's financial records.",
+      "tool_kind": "Audit AI assistant (CoCounsel Audit)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Harris, Hardy & Johnstone, mid-size firm, about 4,500 clients.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Harris, Hardy & Johnstone",
+          "url": "https://tax.thomsonreuters.com/blog/scaling-your-audit-practice-with-ai-3-real-world-cocounsel-audit-case-studies/",
+          "title": "Scaling your audit practice with AI: 3 real-world CoCounsel Audit case studies, Thomson Reuters",
+          "quote": "The firm captured new business by using CoCounsel to surface mispostings in a prospect's financials.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-05",
+      "title": "AI suggests who to staff on each engagement",
+      "kind": "use case",
+      "team": "scheduling-and-staffing",
+      "task": "Resourcing software suggests staffing by skills, certifications, preferences and availability.",
+      "checker": "People make the staffing choice.",
+      "data": "Staff skills, certifications, preferences and calendars.",
+      "tool_kind": "AI resource planning tool (Dayshape)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Bennett Thrasher, Top 100 firm, 500+ staff. No results reported.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Bennett Thrasher",
+          "url": "https://www.newswire.com/news/bennett-thrasher-goes-live-with-dayshape-to-unlock-utilization-and-22386638",
+          "title": "Bennett Thrasher Goes Live With Dayshape, Newswire",
+          "quote": "Dayshape AI will take the heavy lifting from scheduling by surfacing suggestions and opportunities",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-07-18",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-06",
+      "title": "AI changes hiring, not headcount",
+      "kind": "adoption",
+      "team": "people",
+      "task": "A SOC and ISO firm says AI lets it do more with fewer people; it slowed hiring rather than cutting staff.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Schellman, Top 100 firm.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Schellman",
+          "url": "https://www.accountingtoday.com/news/at-schellman-ai-reshapes-a-firms-staffing-needs",
+          "title": "At Schellman, AI reshapes a firm's staffing needs, Accounting Today",
+          "quote": "do more things with fewer people",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-04-25",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-07",
+      "title": "AI matches client evidence to audit requests; a person confirms",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "AI suggests which uploaded file answers which audit request, across frameworks, and rates each match high, medium or low.",
+      "checker": "The client's team confirms each match; nothing reaches the auditor until a person does.",
+      "data": "Client evidence files and the audit request list.",
+      "tool_kind": "Audit firm's own client platform",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "A-LIGN, large SOC 2 / ISO firm.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "A-LIGN",
+          "url": "https://www.a-lign.com/articles/where-ai-fits-in-your-a-lign-audit",
+          "title": "Where AI fits in your A-LIGN audit, A-LIGN",
+          "quote": "Your team reviews each suggested match, and no file is submitted until a person validates it.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-08",
+      "title": "AI pre-checks client evidence before the auditor sees it",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "AI checks client evidence for missing documents and wrong dates or periods before fieldwork.",
+      "checker": "Auditors review after the pre-check.",
+      "data": "Client evidence files.",
+      "tool_kind": "Audit platform with AI evidence checks",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Thoropass, software company with an in-house CPA audit firm. Secureframe offers a similar feature (vendor claim).",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Thoropass",
+          "url": "https://thoropass.com/company/newsroom/introducing-first-pass-ai-driven-evidence-verification",
+          "title": "Thoropass Introduces First Pass AI, Thoropass newsroom",
+          "quote": "missing documents, incorrect time periods or date stamps, and evidence discrepancies",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "vendor_claim": false
+        },
+        {
+          "firm": "Secureframe",
+          "url": "https://secureframe.com/blog/announcing-ai-evidence-validation",
+          "title": "Announcing AI Evidence Validation, Secureframe",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-09",
+      "title": "Audit firm pulls evidence straight from the client's compliance tool",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "An audit firm connects both ways to the client's compliance tools (Vanta, Drata) so evidence arrives without re-uploading, then its AI reviews it.",
+      "checker": "Auditors.",
+      "data": "Evidence held in the client's compliance platform.",
+      "tool_kind": "Audit platform connected to compliance tools",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Thoropass.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Thoropass",
+          "url": "https://cioinfluence.com/security/thoropass-announces-strategic-partnerships-with-drata-and-vanta-to-advance-ai-native-cybersecurity-audits/",
+          "title": "Thoropass announces strategic partnerships with Drata and Vanta, CIO Influence",
+          "quote": "purpose-built AI that helps review evidence, test controls, surface potential issues earlier and reduce repetitive work",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-18",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-10",
+      "title": "Plain-English progress updates for audit clients",
+      "kind": "use case",
+      "team": "reporting",
+      "task": "AI turns technical audit notes into plain-English updates for clients on progress and missing evidence.",
+      "checker": "The audit team.",
+      "data": "Audit notes and evidence status.",
+      "tool_kind": "Firm's own SOC 2 client portal with AI",
+      "trust_level": "drafts",
+      "result": "Evidence submission and approval about 50% faster (firm's own claim).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Armanino, large firm, Audit Ally for SOC 2.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Armanino",
+          "url": "https://www.cpapracticeadvisor.com/2024/07/29/armanino-integrates-generative-ai-updates-to-audit-ally/108496/",
+          "title": "Armanino Integrates Generative AI Updates to Audit Ally, CPA Practice Advisor",
+          "quote": "reduced evidence submission and approval processes by approximately 50%",
+          "source_type": "interview or press",
+          "year": 2024,
+          "date": "2024-07-29",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-11",
+      "title": "Request and evidence agents rolled out in phases",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "A national firm's compliance and attestation practice rolled out AI agents for audit requests and evidence in phases, with review standards unchanged.",
+      "checker": "Professionals review and validate every engagement.",
+      "data": "Audit requests and client evidence.",
+      "tool_kind": "Audit platform with AI agents (Fieldguide)",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Weaver, national firm.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Weaver",
+          "url": "https://www.fieldguide.com/case-studies/weaver-scales-grc-services-with-fieldguide-to-deliver-transparency-and-accelerate-growth",
+          "title": "Weaver scales GRC services with Fieldguide, Fieldguide",
+          "quote": "our professionals are still integral to every engagement, reviewing and validating.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-11-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-12",
+      "title": "AI gives a pass or fail per control before the auditor reviews",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "A firm runs its own AI tool over client documents to give a pass or fail per control with feedback.",
+      "checker": "Auditors review afterwards.",
+      "data": "Client policies and evidence, mapped to controls.",
+      "tool_kind": "Firm's own AI audit tool",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sensiba LLP, Top 100 firm. Named client: Trinsic, 83 controls, SOC 2 Type I.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Sensiba",
+          "url": "https://sensiba.com/solutions/governance-risk-and-compliance/ai-powered-audits/",
+          "title": "AI Powered Audits, Sensiba",
+          "quote": "AI-generated scoring provides a clear pass/fail overview backed by practical, detailed feedback.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "vendor_claim": false
+        },
+        {
+          "firm": "Sensiba",
+          "url": "https://sensiba.com/resources/case-studies/trinsic/",
+          "title": "Trinsic case study, Sensiba",
+          "source_type": "firm's own account",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-13",
+      "title": "AI reviews client policies with page citations",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "AI reviews client policies and procedures and cites the page and section so a person can check each point.",
+      "checker": "Assessors check each cited point.",
+      "data": "Client policies and procedures.",
+      "tool_kind": "Firm's own AI audit tool",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Coalfire, large security assessor.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Coalfire",
+          "url": "https://coalfire.com/insights/news-and-events/press-releases/coalfire-launches-audit-ai-for-compliance-essentials-to-deliver-agentic-compliance-at-enterprise-scale",
+          "title": "Coalfire launches Audit AI for Compliance Essentials, Coalfire",
+          "quote": "accurate page and section citations to review directly in app",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-05-05",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-14",
+      "title": "AI as first reviewer of workpapers",
+      "kind": "use case",
+      "team": "review-and-quality",
+      "task": "An 11-person firm uses AI as the first reviewer of its own workpapers. It also checks draft reports for consistency.",
+      "checker": "No partner or manager reviews a client document until the auditor has answered every AI comment.",
+      "data": "Audit workpapers and draft reports.",
+      "tool_kind": "Closed AI platform approved by the firm",
+      "trust_level": "suggests",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Wells CPA, 11 people, nonprofit audits.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Wells CPA",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "No client-facing document is reviewed by a partner or manager until the auditor responds to all the AI's comments.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-15",
+      "title": "AI runs the test first; staff review the exceptions",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "An AI agent runs a full test procedure before staff open the workpaper.",
+      "checker": "Junior staff review the exceptions and learn the reasoning that way.",
+      "data": "Client financial data and test procedures.",
+      "tool_kind": "Audit platform with AI agents (Fieldguide)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "LSL, LLP, IPA Top 200 firm, financial audit.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "LSL, LLP",
+          "url": "https://www.fieldguide.com/case-studies/Agentic-Audits-Reshaped-Every-Role-LSL",
+          "title": "From Staff to Partner: How Agentic Audits Reshaped Every Role at LSL, Fieldguide",
+          "quote": "Now with AI they're reviewing more of the exceptions to build up their audit expertise and professional judgment.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-13",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-16",
+      "title": "AI matches samples to evidence and writes it up",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "AI matches sampled items to supporting evidence and writes up the match in the workpaper.",
+      "checker": "Auditors review the write-up.",
+      "data": "Samples and supporting documents.",
+      "tool_kind": "Audit AI tool (Thomson Reuters Audit Intelligence Test)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Thomson Reuters product launch; named users Oberlander Financial Services and Sensiba.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Thomson Reuters",
+          "url": "https://www.thomsonreuters.com/en/press-releases/2025/november/thomson-reuters-launches-agentic-ai-solutions-to-transform-tax-audit-and-accounting-workflows.html",
+          "title": "Thomson Reuters launches agentic AI solutions, Thomson Reuters",
+          "quote": "it automates the matching and documenting of samples to supporting evidence",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-11-05",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-17",
+      "title": "Big Four: AI agents do routine procedures, auditors decide",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "Big Four firms run AI agents for routine procedures, first drafts of memos and documentation, and checks for missing information.",
+      "checker": "Auditors keep every judgment call.",
+      "data": "Client financial data and audit files.",
+      "tool_kind": "Firm-wide audit platforms with AI agents",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "KPMG Clara, Deloitte Omnia, PwC. Direction only.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "KPMG",
+          "url": "https://kpmg.com/xx/en/media/press-releases/2025/04/kpmg-advances-ai-integration-in-kpmg-clara-smart-audit-platform.html",
+          "title": "KPMG advances AI integration in KPMG Clara smart audit platform, KPMG",
+          "quote": "our auditors are in control of the decision-making process",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-04-22",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Deloitte",
+          "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-expands-AI-capabilities-in-omnia-global-audit-platform.html",
+          "title": "Deloitte expands AI capabilities in Omnia global audit platform, Deloitte press release",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-07-15",
+          "vendor_claim": false
+        },
+        {
+          "firm": "PwC",
+          "url": "https://www.cfodive.com/news/pwc-exec-ushers-ai-assisted-audits-awaits-bigger-time-savings/832412/",
+          "title": "PwC exec ushers AI-assisted audits, CFO Dive",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-10-07",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-18",
+      "title": "AI checks draft reports for clarity and consistency",
+      "kind": "use case",
+      "team": "reporting",
+      "task": "AI does a first review of audit documentation and draft reports and suggests changes for clarity and consistency.",
+      "checker": "Auditors accept or reject each suggestion.",
+      "data": "Draft reports and audit documentation.",
+      "tool_kind": "Audit platform with AI review",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Deloitte. Wells CPA (11 people, AC-14) also uses AI to check draft reports for consistency.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Deloitte",
+          "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-expands-AI-capabilities-in-omnia-global-audit-platform.html",
+          "title": "Deloitte expands AI capabilities in Omnia global audit platform, Deloitte press release",
+          "quote": "perform initial reviews of audit documentation and suggest enhancements for clarity and consistency",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-07-15",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Wells CPA",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-19",
+      "title": "Memo drafting AI built on the firm's own past memos",
+      "kind": "use case",
+      "team": "reporting",
+      "task": "A firm loaded its library of past technical memos into an AI that drafts new memos.",
+      "checker": "A person reviews and corrects each memo.",
+      "data": "The firm's library of past accounting memos.",
+      "tool_kind": "Large language model over the firm's documents",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Eventus Advisory Group, Memphis.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Eventus Advisory Group",
+          "url": "https://www.journalofaccountancy.com/issues/2025/jun/real-life-ways-accountants-are-using-ai/",
+          "title": "Real-life ways accountants are using AI, Journal of Accountancy",
+          "quote": "took the organization's trove of accounting memos and prepared them for analysis by an LLM",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-06-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-21",
+      "title": "AI agents built on the firm's own method give training on the job",
+      "kind": "use case",
+      "team": "people",
+      "task": "Large firms build AI agents on their own audit method that give guidance and short training in the task at hand.",
+      "checker": "Supervisors and reviewers.",
+      "data": "The firm's audit method and guidance.",
+      "tool_kind": "Firm-wide audit platforms with AI agents",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Deloitte Omnia \"tutor mode\", KPMG Clara, EY Canvas. Direction only.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Deloitte",
+          "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-unveils-connected-agentic-intelligence-in-omnia.html",
+          "title": "Deloitte unveils connected agentic intelligence in Omnia, Deloitte",
+          "quote": "can provide on-demand micro-training in the context of the work being performed.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-06-24",
+          "vendor_claim": false
+        },
+        {
+          "firm": "KPMG",
+          "url": "https://kpmg.com/us/en/media/news/kpmg-unveils-next-era-of-ai-enabled-human-assured-audit-with-us-launch-of-kpmg-clara-intelligence.html",
+          "title": "KPMG unveils next era of AI-enabled, human-assured audit, KPMG",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-11-17",
+          "vendor_claim": false
+        },
+        {
+          "firm": "EY",
+          "url": "https://www.ey.com/en_us/newsroom/2026/04/ey-launches-enterprise-scale-agentic-ai-to-redefine-the-audit-experience-for-the-ai-era",
+          "title": "EY launches enterprise-scale agentic AI, EY",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-04-07",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-23",
+      "title": "Tell clients the AI rules up front",
+      "kind": "governance",
+      "team": "winning-work",
+      "task": "The firm tells clients that auditors do not rely on AI output alone, client data is not used to train AI, and its own AI system is ISO 42001 certified.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "A-LIGN.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "A-LIGN",
+          "url": "https://www.a-lign.com/articles/where-ai-fits-in-your-a-lign-audit",
+          "title": "Where AI fits in your A-LIGN audit, A-LIGN",
+          "quote": "Your data is never used to train the model, and the model doesn't retain your files.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-24",
+      "title": "No public chatbots for client data; a committee vets tools",
+      "kind": "governance",
+      "team": "review-and-quality",
+      "task": "A small firm bars public chatbots for client data and uses one closed platform; a large firm vets each AI tool through a committee before rollout.",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Wells CPA (11 people) and PKF O'Connor Davies (about 1,800).",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Wells CPA",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "he bars his professional staff from using ChatGPT because of concerns regarding confidential client data.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-25",
+      "title": "Approved tools only, privacy check first, qualified sign-off",
+      "kind": "governance",
+      "team": "review-and-quality",
+      "task": "Only AI tools with enterprise data protection for confidential prompts; a privacy impact check before personal data goes in; qualified staff sign off all work.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "RSM UK.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "RSM UK",
+          "url": "https://www.icaew.com/technical/audit-and-assurance/faculty-resources/audit-and-beyond/2025/articles/ai-a-larger-firms-perspective",
+          "title": "AI: a larger firm's perspective, ICAEW",
+          "quote": "Only Gen AI tools with enterprise data protection (EDP) may be used where prompt data is confidential.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-09-12",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-26",
+      "title": "Most accounting firms use AI without a written policy",
+      "kind": "adoption",
+      "team": "review-and-quality",
+      "task": "Survey of 206 accounting firms: 63% of firms using AI have no formal AI policy; 40% are comfortable putting client information into AI tools.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Rightworks survey (vendor-run).",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Rightworks (survey)",
+          "url": "https://www.cpapracticeadvisor.com/2026/11/16/ai-use-in-accounting-firms-surges-78-with-39-higher-revenue-per-employee/193930/",
+          "title": "AI Use in Accounting Firms Surges 78%, CPA Practice Advisor",
+          "quote": "Adoption has outrun governance as firms fear falling behind their peers",
+          "source_type": "survey",
+          "year": 2026,
+          "date": "2026-11-16",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-27",
+      "title": "Regulator and professional body: the auditor stays responsible",
+      "kind": "governance",
+      "team": "review-and-quality",
+      "task": "Firms limit what data goes into AI tools and keep the person using the tool responsible for its output. AICPA guidance requires supervision and review. Client consent may be needed before client data goes into AI.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "AICPA, PCAOB staff outreach, Journal of Accountancy.",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "AICPA",
+          "url": "https://www.aicpa-cima.com/news/article/aicpa-releases-guidance-to-help-auditors-address-the-use-of-ai-in-financial-reporting-and-auditing",
+          "title": "AICPA releases guidance to help auditors address the use of AI, AICPA & CIMA",
+          "quote": "auditors remain responsible for appropriate supervision, review and audit conclusions",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-10-13",
+          "vendor_claim": false
+        },
+        {
+          "firm": "PCAOB (via CPA Practice Advisor)",
+          "url": "https://www.cpapracticeadvisor.com/2024/07/23/how-auditors-are-currently-using-generative-ai/108316/",
+          "title": "How auditors are currently using generative AI, CPA Practice Advisor",
+          "source_type": "interview or press",
+          "year": 2024,
+          "date": "2024-07-23",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Journal of Accountancy",
+          "url": "https://www.journalofaccountancy.com/issues/2026/aug/accounting-ethics-in-the-age-of-ai.html",
+          "title": "Accounting ethics in the age of AI, Journal of Accountancy",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-08-05",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-28",
+      "title": "What a firm AI policy covers",
+      "kind": "governance",
+      "team": "review-and-quality",
+      "task": "An approved-tools list; using unapproved tools treated as a quality issue; limits on client data; AI never makes client-service decisions.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Journal of Accountancy (citing a PCPS survey) and Thomson Reuters (general advice).",
+      "last_checked": "2026-12-17",
+      "sources": [
+        {
+          "firm": "Journal of Accountancy",
+          "url": "https://www.journalofaccountancy.com/issues/2026/jul/drafting-an-ai-policy-that-actually-works.html",
+          "title": "Drafting an AI policy that actually works, Journal of Accountancy",
+          "quote": "AI should not be used to make, finalize, or support decisions related to client services.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-07-01",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Thomson Reuters",
+          "url": "https://tax.thomsonreuters.com/blog/how-to-use-ai-in-audit-without-creating-inspection-risk/",
+          "title": "How to use AI in audit without creating inspection risk, Thomson Reuters",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-02",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-39",
+      "title": "AI reads client documents to flag risks and plan the audit; staff check its conclusions",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "Before fieldwork, AI reviews the client's financial statements, board minutes, policy manuals and other documents and points out possible risks, which the team uses to plan the audit.",
+      "checker": "Audit staff check that the AI is accurate and decide whether each risk it flags is real. The owner pushes junior staff not to accept a risk just because the AI named it.",
+      "data": "Client financial statements, board minutes, policy manuals and other client documents, kept inside the firm's own closed AI system.",
+      "tool_kind": "Professional AI assistant for accountants (CoCounsel)",
+      "trust_level": "suggests",
+      "result": "The firm's owner says the first document review takes two or three hours, against about a week for a midlevel staff member. The firm does more than 80 audits a year.",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Wells CPA, an 11-person firm in Columbus, Ohio that mainly audits not-for-profits.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Wells CPA",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "uses AI to review client financial statements, board minutes, policy manuals, and other documents to identify possible risks and plan the audit",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-40",
+      "title": "Junior staff use AI to work out risk levels and pick samples by risk",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "When junior staff must judge how likely each part of the accounts is to be seriously wrong (the \"inherent risk\"), the owner has them ask an AI assistant first; it gives an answer broken down to each specific claim the accounts make. A separate AI tool from the same vendor splits the client's transactions into smaller groups and picks samples based on risk.",
+      "checker": "The staff member reads and judges the AI's answer; the owner says \"you still have to read it\".",
+      "data": "Client transaction data and the firm's audit method and professional standards.",
+      "tool_kind": "Professional AI assistant for accountants (CoCounsel Audit) and a sampling tool (Thomson Reuters Audit Intelligence Analyze)",
+      "trust_level": "suggests",
+      "result": "The owner says picking a sample went from about three hours to about five minutes (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "The Forde Firm, a nonprofit audit and accounting firm in Jacksonville, Florida. Headcount not stated.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "The Forde Firm",
+          "url": "https://tax.thomsonreuters.com/en/insights/case-studies/three-nonprofit-focused-firms-modernize-audits-with-thomson-reuters-audit-intelligence-and-cocounsel",
+          "title": "Three nonprofit-focused firms modernize audits with CoCounsel and Audit Intelligence, Thomson Reuters",
+          "quote": "If I tell them they have to assess the inherent risk of material misstatement, I say go put it in CoCounsel.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-04-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-41",
+      "title": "AI suggests a first list of audit risks; the team decides what goes in",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "An AI agent inside the firm's audit software reads current and prior-year financial figures, existing risks, controls and chosen documents, and suggests risks specific to the engagement. The team starts from that list rather than a blank page.",
+      "checker": "Auditors. No suggestion goes into the file unless an auditor accepts or edits it.",
+      "data": "Current and prior-year financial figures, last year's risks and controls, and selected client documents in the firm's audit software.",
+      "tool_kind": "AI agent in audit software (Caseware Verity Risk Suggestion Agent)",
+      "trust_level": "suggests",
+      "result": "The partner says the time saved goes into testing, follow-up and deeper analysis of the risks found. No figure given.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GRF CPAs & Advisors, Bethesda, Maryland. The firm says it \"employs over 200 staff and more than 70 licensed CPAs\".",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "GRF CPAs & Advisors",
+          "url": "https://www.cpapracticeadvisor.com/2026/10/07/caseware-rolls-out-verity-powered-risk-suggestion-agent-for-audit-teams/191248/",
+          "title": "Caseware Rolls Out Verity-Powered Risk Suggestion Agent for Audit Teams, CPA Practice Advisor",
+          "quote": "Caseware’s Risk Suggestion Agent gives our teams a strong starting point, helping us identify and consider relevant risks more efficiently",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-10-07",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-42",
+      "title": "AI answers questions about long retirement plan documents and controls reports, with page references; auditors check them",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "In audits of 401(k) retirement plans, auditors upload plan documents (often 150 pages or more, with several amendments) and ask AI which terms and amendments apply, for example when checking which employees were eligible. They also ask it to go through the reports on the controls at the plan's outside service providers (SOC 1 reports) and match the relevant controls to the areas they will test, then copy the results into their working papers.",
+      "checker": "The auditors check each answer against the page references the AI gives. They take harder questions to their director.",
+      "data": "401(k) plan documents and amendments, service providers' controls reports, and the tool's built-in professional guidance.",
+      "tool_kind": "Professional AI assistant for accountants (CoCounsel Audit)",
+      "trust_level": "suggests",
+      "result": "One auditor estimates that an error check on a plan document went from 60 to 90 minutes to about 15 minutes (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Kimberlin Company, PLLC, Chandler, Arizona firm (founded 2012) that audits employee benefit plans. Headcount not stated.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Kimberlin Company, PLLC",
+          "url": "https://tax.thomsonreuters.com/en/insights/case-studies/how-kimberlin-company-accelerated-401-k-audits-with-cocounsel-audit",
+          "title": "How Kimberlin Company accelerated 401(k) audits with CoCounsel Audit, Thomson Reuters",
+          "quote": "auditors prompt CoCounsel to map specific controls to their testing focus areas, then copy structured results directly into workpapers.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-06",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-43",
+      "title": "AI finds the right accounting rules while the audit is planned",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "While planning an audit, staff ask AI where the relevant accounting rules are for a specific issue, instead of searching through the guidance by hand.",
+      "checker": "Not stated. The accountants then apply the standards the AI points them to.",
+      "data": "Accounting standards and guidance.",
+      "tool_kind": "General AI assistants with business-grade security (the firm's approved tools include Claude Enterprise and Microsoft Copilot)",
+      "trust_level": "suggests",
+      "result": "The firm's president says staff no longer spend two hours going through guidance by hand.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Smith + Howard, Atlanta, a 750-employee firm.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Smith + Howard",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "At Smith + Howard, generative AI tools have cut research time during the planning process significantly",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-50",
+      "title": "AI checking software goes through every draft of the accounts first; auditors judge what it flags",
+      "kind": "use case",
+      "team": "review-and-quality",
+      "task": "AI checking software goes through each draft set of financial statements, checking that the figures add up, cross-references and prior-year figures match, and that numbers and their descriptions agree. It flags unclear items as \"maybe\" and carries earlier checks forward, so later drafts show only what changed. MHA picked it after a side-by-side trial of two tools on the same accounts, then made it the standard in every office.",
+      "checker": "Auditors review the flags and apply their own judgement, especially on items marked \"maybe\".",
+      "data": "Draft financial statements for thousands of audits a year, and the prior year's statements.",
+      "tool_kind": "Financial statement checking software the vendor describes as AI-powered (Caseware Validate)",
+      "trust_level": "suggests",
+      "result": "In MHA's trial, the average adding-up check fell from 25 to 12 minutes and a full first-pass review from 58 to 42 minutes, with no false passes. HLB Mann Judd Perth reports about 600 hours saved a year, with 40 to 50% saved on later drafts (vendor stories).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "MHA, UK accounting firm, about 1,900 professionals in more than 20 offices. Also HLB Mann Judd Perth, Australian accounting and audit firm with \"10 Partners and a team of 90\", about 300 sets of accounts a year.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "MHA",
+          "url": "https://www.caseware.com/uk/resources/success-stories/uk-firm-cuts-financial-statement-review-times-with-caseware-validate",
+          "title": "UK Firm Cuts Financial Statement Review Times with Caseware Validate, Caseware",
+          "quote": "Validate identified issues that could be missed in manual reviews. It flagged inconsistencies or potential errors more reliably.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-15",
+          "vendor_claim": true
+        },
+        {
+          "firm": "HLB Mann Judd Perth",
+          "url": "https://www.caseware.com/au/resources/success-stories/hlb-mann-judd-perth",
+          "title": "HLB Mann Judd Perth, Caseware",
+          "quote": "the beauty of Validate is in the first statement version all the casting and referencing and prior-year references are handled by the software",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-04-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-51",
+      "title": "AI checks that the financial statements add up and agree, and helps with disclosure checklists; auditors confirm the results",
+      "kind": "use case",
+      "team": "review-and-quality",
+      "task": "AI does the \"tie-out\" of draft financial statements (checking that every figure adds up and agrees with the supporting numbers) and helps with disclosure checklists (lists of everything the accounts must state), flagging gaps and inconsistencies a human reviewer might miss.",
+      "checker": "The auditor confirms the results and does not assume that anything the tool did not flag is correct. The partner says staff move \"from a doer to a reviewer\" on this task.",
+      "data": "Draft financial statements (the example given is over 100 pages) and disclosure checklists.",
+      "tool_kind": "AI review tools (product not named)",
+      "trust_level": "suggests",
+      "result": "A tie-out of over 100 pages used to take nearly two days of staff time; the firm says AI speeds this up but gives no new figure.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "The Bonadio Group, US CPA firm, more than 1,000 professionals.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "The Bonadio Group",
+          "url": "https://news.bloomberglaw.com/business-and-practice/ai-must-test-not-replace-auditors-professional-skepticism",
+          "title": "AI Must Test, Not Replace, Auditors' Professional Skepticism, Bloomberg Law",
+          "quote": "AI can accelerate the process while identifying inconsistencies that a human reviewer might overlook, but the auditor must still confirm the results.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-11-18",
+          "vendor_claim": false
+        }
+      ]
+    }
+  ]
+}

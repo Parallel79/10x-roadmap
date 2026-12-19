@@ -1,0 +1,920 @@
+{
+  "industry": "shared",
+  "name": "Shared teams (every company)",
+  "teams": {
+    "people": "People",
+    "finance": "Finance",
+    "it-and-security": "IT and security",
+    "marketing": "Marketing",
+    "meetings": "Meetings"
+  },
+  "library_version": "2",
+  "count": 67,
+  "part": 2,
+  "parts": 3,
+  "count_in_part": 31,
+  "entries": [
+    {
+      "id": "IS-16",
+      "title": "In-house AI agents sort cloud security alerts into fix now, ticket or park; people approve risky actions",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "The security team built AI agents that gather context on each cloud security warning, group related warnings into one incident and decide whether to fix it now, raise a ticket with an owner, or park it, with the evidence for the decision. Fixed rules double-check each call and anything touching access rights or the network needs a person's approval.",
+      "checker": "Security engineers approve high-risk actions and can override the AI's decision; the team tracks how often they do.",
+      "data": "Warnings from the firm's cloud security and scanning tools, plus details of its cloud setup.",
+      "tool_kind": "In-house AI agents (Cerebro, released as open source)",
+      "trust_level": "acts with approval",
+      "result": "The firm found only about 2% of thousands of warnings were worth acting on, which is why it built the tool; no after figures given.",
+      "size_band": "300+",
+      "sells_to": "enterprise",
+      "sells_by": "unknown",
+      "about": "WRITER, an enterprise AI platform company, 400+ employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "WRITER",
+          "url": "https://writer.com/engineering/cerebro-ai-security-alert-triage-system/",
+          "title": "Cerebro: An open source agentic system for security alert triage, WRITER",
+          "quote": "Cerebro gathers context across fragmented systems, connects the findings to real infrastructure topology, deduplicates related problems into single incidents and makes the triage call with evidence, not vibes.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-03-23",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "IS-17",
+      "title": "AI researches a new software supplier's public security information and writes the first report, halving review time",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "When staff ask to use a new online service, an AI agent searches the web, reads the supplier's security, privacy and compliance pages and answers a set list of review questions with confidence scores, producing a summary report. Reviewers read the summary, then ask the supplier only the few questions it couldn't answer.",
+      "checker": "The security management team, plus any other teams involved in approving the service.",
+      "data": "The supplier's public website, security pages, privacy policy and terms, plus the staff member's description of how they'll use the service.",
+      "tool_kind": "In-house AI agent on a general AI model (GPT-4o)",
+      "trust_level": "drafts",
+      "result": "Average people-hours to review an external service cut by about 50%, along with other changes to the review process.",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Mercari, a large Japanese online marketplace company.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Mercari",
+          "url": "https://engineering.mercari.com/en/blog/entry/20241215-llms-at-work/",
+          "title": "LLMs at Work: Outsourcing Vendor Assessment Toil to AI, Mercari Engineering",
+          "quote": "the Security Management Team decided to leverage code and Large Language Models to enable us to move fast",
+          "source_type": "firm's own account",
+          "year": 2024,
+          "date": "2024-12-15",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "IS-18",
+      "title": "Written AI rules for staff - approved tools, no customer data unless allowed, new tools go through supplier approval",
+      "kind": "governance",
+      "team": "it-and-security",
+      "task": "The company's public handbook sets out how staff may use AI. It names the AI tools provided (Claude and Google's AI in Workspace), bans sharing customer data with AI tools except where the policy allows, requires people to review AI output before relying on it, and routes any new AI tool through a security, data and budget check. Giving an AI agent a login needs advance approval, the narrowest access, and revoking it when the job is done.",
+      "checker": "Managers approve AI agent access, with the CTO for production systems; new AI tools are reviewed for security, data handling and budget before approval.",
+      "data": "The staff handbook; the approved tool list is kept in the compliance software (Vanta) and in approval requests on GitHub.",
+      "tool_kind": "Staff AI usage policy",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "FlowFuse, a company selling a platform for building and running Node-RED industrial applications.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "FlowFuse",
+          "url": "https://flowfuse.com/handbook/company/security/ai-development-and-customer-data/",
+          "title": "AI Development and Customer Data Policy, FlowFuse Handbook",
+          "quote": "Do not share customer data with AI tools except as explicitly permitted by this policy.",
+          "source_type": "firm's own account",
+          "vendor_claim": false
+        },
+        {
+          "firm": "FlowFuse",
+          "url": "https://flowfuse.com/handbook/company/security/ai-development-and-customer-data/",
+          "title": "AI Development and Customer Data Policy, FlowFuse Handbook",
+          "quote": "Other AI tools may be approved on a case-by-case basis through the vendor approval process.",
+          "source_type": "firm's own account",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "MK-01",
+      "title": "Social media manager plans campaigns, writes posts and checks results with an AI assistant",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The social media manager uses an AI assistant to plan social campaigns months ahead, write posts, captions and hashtags, write briefs for influencers, and look at how campaigns performed.",
+      "checker": "The social media manager.",
+      "data": "Campaign plans, briefs and campaign results in the firm's office files.",
+      "tool_kind": "Office AI assistant (Microsoft 365 Copilot)",
+      "trust_level": "drafts",
+      "result": "The firm runs three times as many social campaigns a month (vendor-reported).",
+      "size_band": "20-100",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Newman's Own, food, drink and pet treat brand; the CEO says \"We're 50 people running a very big business\".",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Newman's Own",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot/newman-s-own-how-a-small-company-uses-copilot-to-make-a-big/ba-p/4393468",
+          "title": "Newman's Own: How a small company uses Copilot to make a big impact, Microsoft Community Hub",
+          "quote": "Copilot has been instrumental in helping Newman’s Own launch social media campaigns, organizing and planning months ahead, creating posts, captions and hashtags, and analyzing campaign performance.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-03-17",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MK-02",
+      "title": "Firm with no marketing team drafts articles, press releases and social posts with AI from its shared files",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "Staff who share marketing work between them use an AI assistant connected to the company's shared files to draft marketing articles, press releases and social media posts, and to research new industries before reaching out to prospects.",
+      "checker": "Not stated.",
+      "data": "Company documents in the shared file store (SharePoint).",
+      "tool_kind": "Office AI assistant (Microsoft 365 Copilot)",
+      "trust_level": "drafts",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Joos, UK phone charging station network (power bank rental), around 45 employees across Europe, North America, Ghana and China.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Joos",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot/grow-your-business-with-copilot-for-microsoft-365-july-2024/ba-p/4192143",
+          "title": "Grow your Business with Copilot for Microsoft 365 - July 2024, Microsoft Community Hub",
+          "quote": "Having Copilot link to our SharePoint makes it so much easier to draft marketing articles, press releases and social media content.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MK-03",
+      "title": "AI writes a long blog article every day in the firm's own voice, and turns it into social posts",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "A small marketing team uses an AI blog writer set up with the firm's brand voice to write a 2,000-word article every day, then uses AI to rework that content into social posts and web pages, so the firm relies less on paid search ads.",
+      "checker": "Not stated.",
+      "data": "The firm's brand voice settings and existing content in its website and marketing system.",
+      "tool_kind": "Marketing platform with AI writing (HubSpot Content Hub, AI Blog Writer, Brand Voice, Content Remix)",
+      "trust_level": "drafts",
+      "result": "Content output up 250% and leads from search and the website up 216% (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Franchise Brokers Association (FBA), a group of franchise brokers who help people find a franchise to buy; HubSpot tags it Mid-Market (51-500 employees).",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Franchise Brokers Association",
+          "url": "https://www.hubspot.com/case-studies/franchise-brokers-association",
+          "title": "How FBA Boosted Lead Generation 216% by Powering Sales and Marketing with HubSpot's AI, HubSpot",
+          "quote": "After adopting HubSpot's AI, Breeze, FBA increased content production by 250%, improved lead generation by 216%, and saw a 63% revenue boost",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MK-04",
+      "title": "AI turns campaign ideas into matching social posts, ads and landing page copy, tested against each other",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The marketing team brainstorms a campaign, then uses an AI assistant to write and polish the social posts, LinkedIn and Google ads to match the landing page, and compares versions with A/B tests and reports.",
+      "checker": "The marketing team; the marketing director says the human touch is still needed.",
+      "data": "Campaign templates, landing pages and email and ad results in the marketing system.",
+      "tool_kind": "Marketing platform with an AI assistant (HubSpot Breeze Assistant)",
+      "trust_level": "drafts",
+      "result": "Email click-through up 25%; time on landing pages up from under a minute to three to four minutes; campaign build time cut from weeks to days (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sandler, global sales training and professional development firm; over 230 franchise offices in 30 countries; no staff figure.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Sandler",
+          "url": "https://www.hubspot.com/case-studies/sandler",
+          "title": "Sandler Drives 25% More Engagement and 4x Sales Leads by Creating Personalized Experiences with Breeze, HubSpot",
+          "quote": "The marketing team starts with brainstorming campaign templates, then relies on the AI Assistant in Marketing Hub to optimize everything—from social copy to LinkedIn and Google ads",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MK-05",
+      "title": "Freight carrier's lean marketing team writes blog, social, email and search content with AI trained on its trade terms",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The marketing team uses an AI writing tool set up with the firm's brand voice and freight terms (such as bill of lading) to turn agency briefs into long articles and to write blog posts, social posts, email, search-focused web content and executive quotes.",
+      "checker": "Team members refine the AI's first drafts.",
+      "data": "Briefs, the firm's brand voice and trade vocabulary loaded into the tool.",
+      "tool_kind": "AI writing tool for marketing (Jasper)",
+      "trust_level": "drafts",
+      "result": "More content without adding staff; new hires writing on-brand content within about three weeks; better search rankings (vendor-reported).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Old Dominion Freight Line, one of the largest less-than-truckload freight carriers in the US.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Old Dominion Freight Line",
+          "url": "https://www.jasper.ai/case-studies/old-dominion-freight-line",
+          "title": "How Old Dominion Freight Line Uses Jasper to Deliver on its Brand Promise, Jasper",
+          "quote": "Jasper now supports OD's content creation across the board: blog posts, social media, SEO, email, internal communications, and executive quotes.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MK-06",
+      "title": "Expert interviews and talk recordings go into AI, which turns them into emails, social posts, blogs and landing pages",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The marketing team records interviews with in-house experts and their talks at events, loads them into an AI tool with a separate writing voice for each senior leader, and has it produce email series, social posts, blog posts and landing page copy from each piece.",
+      "checker": "Not stated; the team works with the experts on the main pieces.",
+      "data": "Recorded expert interviews and talks, plus set writing voices for each leader.",
+      "tool_kind": "AI writing tool for marketing (Jasper)",
+      "trust_level": "drafts",
+      "result": "New campaign pieces every three weeks; the VP says work that would have taken two years took three months (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Savista, US billing and payment services provider for hospitals and health systems, working with over 770 healthcare facilities.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Savista",
+          "url": "https://www.jasper.ai/case-studies/savista",
+          "title": "How Savista Built a High-Impact Content Engine with Jasper, Jasper",
+          "quote": "SME interviews and event recordings are now stored in Jasper's Knowledge Base, serving as a foundation for content creation.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MK-07",
+      "title": "Hotel group's in-house team makes many versions of ad images and videos from real hotel photos, then keeps the best performers",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The in-house marketing team uses an AI tool to edit and create many versions of images and video from real photos of its hotels for paid and own Instagram posts, and tracks how each version performs to focus on the best ones.",
+      "checker": "Not stated. The firm is still deciding whether AI should create images of people.",
+      "data": "Real photos of the firm's hotels, plus Instagram and media results.",
+      "tool_kind": "AI image and video tool for ads (Adora)",
+      "trust_level": "drafts",
+      "result": "15 times as many assets; time to concept, produce and approve campaigns cut by 75%; site visit rate six times the benchmark (as told to Digiday by the firm).",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Wyndham Hotels & Resorts, hotel chain with $1.43 billion annual revenue.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Wyndham Hotels & Resorts",
+          "url": "https://digiday.com/marketing/marketings-upper-middle-embraces-ai-creative-production/",
+          "title": "Marketing's upper middle embraces AI creative production, Digiday",
+          "quote": "Wyndham’s in-house marketing team uses the software to rapidly edit and create multiple versions of assets based on real images of its hotel estate.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-10-02",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "MK-08",
+      "title": "Medical device maker's marketing team translates product descriptions with AI, and native speakers review",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The marketing team translates product descriptions and information sheets for doctors and retailers into more than a dozen languages with an AI translation tool, so it relies less on outside translation agencies.",
+      "checker": "Native speakers review the translations.",
+      "data": "Product descriptions and information sheets.",
+      "tool_kind": "AI translation tool (DeepL)",
+      "trust_level": "drafts",
+      "result": "The firm expects savings in the high five figures a year (vendor-reported).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "medi, German medical device maker active in over 90 markets, about 3,000 employees worldwide.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "medi",
+          "url": "https://www.deepl.com/en/customer-stories/medi",
+          "title": "How medi ensures high-quality, efficient translations worldwide, DeepL",
+          "quote": "Right now, medi uses DeepL primarily in marketing—for example, in product descriptions, or information documents for doctors and retailers.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-12-18",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MK-09",
+      "title": "Garage door company shares one AI chat account so it learns how the firm writes, and asks AI for campaign ideas",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "Marketing, the CEO and the sales director use one shared AI chat account so it learns the company's writing voice; the marketing lead also asks the AI in the firm's job management software to suggest and write campaigns, for example from unsold quotes.",
+      "checker": "The director of sales and marketing.",
+      "data": "Past company writing; unsold quotes, overdue invoices and customer history in the job management software.",
+      "tool_kind": "AI chat assistant (ChatGPT) and AI in job management software (ServiceTitan Marketing Pro, Atlas)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Lowry Overhead Doors (Lowry Doors), Utah garage door repair and installation company founded in 1950, with roughly 20 trucks.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Lowry Overhead Doors",
+          "url": "https://www.servicetitan.com/podcasts/mastering-servicetitan/jen-alonso-interview-3",
+          "title": "Do More With Less: How Lowry Doors Beat the 5 Biggest Barriers to AI Adoption, ServiceTitan",
+          "quote": "Marketing, the CEO, and the sales director all used the same ChatGPT account so it would learn how the company writes",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-01",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-01",
+      "title": "AI note taker tracks every action item and writes the client recap after each call",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "An AI note taker records meetings across the firm, lists the action items in a task list that is reviewed after the meeting, and produces a full recap that is sent to the client after each call. Hiring interview recaps go straight into the CRM.",
+      "checker": "Not stated. The page says recaps are trusted to run without supervision; action items are reviewed after each meeting.",
+      "data": "Meeting recordings from Google Meet; tasks in the note taker; the CRM.",
+      "tool_kind": "AI meeting note taker with task list and CRM link (Fireflies)",
+      "trust_level": "acts alone",
+      "result": "About 30 hours a week saved across management, recruiting and client teams (vendor's figure).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Bee Techy, web development agency, Los Angeles, 50 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Bee Techy",
+          "url": "https://fireflies.ai/blog/how-bee-techy-uses-fireflies-to-bring-accountability-to-every-meeting/",
+          "title": "How Bee Techy Uses Fireflies to Bring Accountability to Every Meeting, Fireflies.ai",
+          "quote": "teams now state action items explicitly—knowing they will appear in Fireflies Tasks and be reviewed after the meeting",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-28",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Bee Techy",
+          "url": "https://fireflies.ai/blog/how-bee-techy-uses-fireflies-to-bring-accountability-to-every-meeting/",
+          "title": "How Bee Techy Uses Fireflies to Bring Accountability to Every Meeting, Fireflies.ai",
+          "quote": "After each call, Bee Techy sends a full recap to clients to ensure alignment and reduce misunderstandings.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-28",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-02",
+      "title": "AI meeting summaries and next steps go straight into the CRM, so no one types them up",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "An AI note taker records sales, client and internal calls, and sends the AI-written summary and action items into the CRM, so every next step agreed on a call is logged without anyone typing it up.",
+      "checker": "Not stated.",
+      "data": "Call recordings and transcripts; the CRM (HubSpot).",
+      "tool_kind": "AI meeting note taker linked to the CRM (Fireflies)",
+      "trust_level": "acts alone",
+      "result": "Sales managers save 3 to 5 hours a week of data entry; about 20 hours a week saved across the firm on notes and recaps (vendor's figures).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "LevelUp Leads, sales development and appointment-setting agency, about 60 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "LevelUp Leads",
+          "url": "https://fireflies.ai/blog/how-levelup-leads-keeps-every-client-sales-and-hiring-conversation-on-track/",
+          "title": "How LevelUp Leads Keeps Every Client, Sales, and Hiring Conversation on Track, Fireflies.ai",
+          "quote": "Fireflies automatically pushes AI-generated meeting summaries and action items directly into HubSpot.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-02-13",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-03",
+      "title": "AI writes searchable notes for client calls and internal catch-ups, then feeds client reports",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "An AI note taker records and transcribes client calls, internal catch-ups and one-to-ones, and writes short notes with next steps that anyone can search and share. The team builds client reports from the transcripts and summaries.",
+      "checker": "Not stated.",
+      "data": "Meeting recordings and transcripts across offices.",
+      "tool_kind": "AI meeting note taker (Jamie)",
+      "trust_level": "drafts",
+      "result": "Consultants save 5 to 15 minutes per meeting; reports that took up to 90 minutes now take a few (vendor's figures).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Renovata Cribb, executive search and advisory firm, 25 to 50 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Renovata Cribb",
+          "url": "https://www.meetjamie.ai/en/customer-stories/renovata-cribb",
+          "title": "How Renovata Cribb Elevates Executive Search with AI Summaries and Centralized Searchable Documentation, Jamie",
+          "quote": "Jamie records and transcribes meetings, then creates concise, structured notes that can be searched and shared.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-11-29",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Renovata Cribb",
+          "url": "https://www.meetjamie.ai/en/customer-stories/renovata-cribb",
+          "title": "How Renovata Cribb Elevates Executive Search with AI Summaries and Centralized Searchable Documentation, Jamie",
+          "quote": "Transcripts and summaries are now used to build in-depth reports and analyses",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-11-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-04",
+      "title": "Shared AI recaps replace half the meetings held just to get everyone on the same page",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "An AI note taker records client and internal calls and writes the recap, decisions and action items. Teams share the recaps instead of meeting again to catch up; the tool is linked to the CRM, and notes flow into the shared drive and task lists.",
+      "checker": "Not stated.",
+      "data": "Call recordings; the CRM (HubSpot), calendar, shared drive and project tools.",
+      "tool_kind": "AI meeting note taker linked to other work tools (Read AI)",
+      "trust_level": "drafts",
+      "result": "50% fewer catch-up meetings; recap time down from about 45 minutes to 15 minutes or less per call (vendor's figures).",
+      "size_band": "unknown",
+      "sells_to": "enterprise",
+      "sells_by": "unknown",
+      "about": "Clockwork, technology consultancy for large companies, \"45+ Clockworkers\" per its own site.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Clockwork",
+          "url": "https://www.read.ai/resources/clockwork-accelerates-complex-projects-with-read-ai-integrations",
+          "title": "Clockwork Accelerates Complex Projects with Read AI Integrations, Read AI",
+          "quote": "By sharing Read AI recaps, teams get on the same page asynchronously, reducing the need for redundant meetings.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-05",
+      "title": "One person attends and the AI takes the notes, so a second note-taker is no longer needed",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "An AI note taker records meetings and writes recaps with the video, so only one person needs to attend instead of one to talk and one to take notes. Colleagues ask questions of past meetings instead of reading every recap.",
+      "checker": "Not stated.",
+      "data": "Meeting recordings, linked to the shared drive and team chat.",
+      "tool_kind": "AI meeting note taker with search across past meetings (Read AI)",
+      "trust_level": "drafts",
+      "result": "50% fewer people in meetings; staff report saving 15 to 30 minutes a day on notes (vendor's figures).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Instrument, design company working for brands such as Nike and Google, \"350+ teammates\" per its careers page.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Instrument",
+          "url": "https://www.read.ai/resources/how-instrument-cut-meetings-in-half-and-scaled-creative-output",
+          "title": "How Instrument Cut Meetings in Half and Scaled Creative Output, Read AI",
+          "quote": "Now when only one representative from Instrument attends a meeting, Read AI ensures comprehensive documentation",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-06",
+      "title": "AI pulls a client's full meeting and email history for meeting prep, and drafts follow-up emails",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "Every client meeting is recorded. Staff search a client's whole history (past meetings, emails and CRM notes) in seconds to prepare, and the AI writes follow-up emails and summaries from saved prompts for each meeting type.",
+      "checker": "Not stated. New hires check AI answers with colleagues.",
+      "data": "Meeting recordings, the email inbox (Gmail) and the CRM (HubSpot).",
+      "tool_kind": "AI meeting assistant with search across meetings and email (Read AI)",
+      "trust_level": "drafts",
+      "result": "Prep for key meetings down from a full day to about an hour; 70% less admin after meetings (vendor's figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "SmartPM, project schedule analysis software for builders, developers and owners.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "SmartPM",
+          "url": "https://www.read.ai/resources/how-smartpm-scaled-customer-success-through-searchable-intelligence",
+          "title": "How SmartPM Scaled Customer Success Through Searchable Intelligence, Read AI",
+          "quote": "Strategic meeting preparation that once required a full day now takes about an hour.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "SmartPM",
+          "url": "https://www.read.ai/resources/how-smartpm-scaled-customer-success-through-searchable-intelligence",
+          "title": "How SmartPM Scaled Customer Success Through Searchable Intelligence, Read AI",
+          "quote": "SmartPM leverages Read AI to automate follow-up emails and summaries",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-07",
+      "title": "One approved AI note taker for all client calls instead of everyone bringing their own",
+      "kind": "governance",
+      "team": "meetings",
+      "task": "Staff were each using different AI note takers that IT had not approved. The vice president of web development tested six tools himself, with privacy first, and the firm made one (Fellow) the standard for client calls, so meeting notes are kept in one place and he can assure clients the tool is secure.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Go Fish Digital, digital marketing agency, Raleigh NC, \"140+ employees\".",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Go Fish Digital",
+          "url": "https://fellow.ai/customers/go-fish-digital",
+          "title": "Go Fish Digital standardizes on Fellow after testing six AI notetakers, Fellow",
+          "quote": "none of the tools had been evaluated and approved by Go Fish Digital’s IT team",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Go Fish Digital",
+          "url": "https://fellow.ai/customers/go-fish-digital",
+          "title": "Go Fish Digital standardizes on Fellow after testing six AI notetakers, Fellow",
+          "quote": "It’s now standard to include Fellow in client calls at Go Fish Digital.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "MT-08",
+      "title": "Guests' own AI note takers banned from the company's training sessions; anyone using one is removed",
+      "kind": "governance",
+      "team": "meetings",
+      "task": "The company banned outside AI note takers such as Otter.ai and Fireflies from the training sessions it runs for the insurance agents who sell its plans, because these tools store audio and transcripts on outside servers. Attendees must switch off auto-join and take notes by hand or by typing; anyone seen using one is removed from the session.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "BlueCross BlueShield of South Carolina, health insurer. Notice to the insurance agents who attend its training.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "BlueCross BlueShield of South Carolina",
+          "url": "https://southcarolinablues.com/en/home/agents/individuals-and-small-groups/news-and-events/2026/ai-note-taking-is-prohibited-effective-immediately.html",
+          "title": "AI Note-Taking Is Prohibited Effective Immediately, BlueCross BlueShield of South Carolina",
+          "quote": "Agents observed using unauthorized note-taking methods will be removed from the session.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-05-14",
+          "vendor_claim": false
+        },
+        {
+          "firm": "BlueCross BlueShield of South Carolina",
+          "url": "https://southcarolinablues.com/en/home/agents/individuals-and-small-groups/news-and-events/2026/ai-note-taking-is-prohibited-effective-immediately.html",
+          "title": "AI Note-Taking Is Prohibited Effective Immediately, BlueCross BlueShield of South Carolina",
+          "quote": "third-party AI note-taking assistants threaten our commitment to data security.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-05-14",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "PO-01",
+      "title": "HR assistant in Slack answers onboarding and policy questions",
+      "kind": "use case",
+      "team": "people",
+      "task": "An HR AI agent in Slack answers common onboarding and policy questions so HR answers fewer of them.",
+      "checker": "HR handles what the agent cannot answer.",
+      "data": "HR policies and onboarding documents.",
+      "tool_kind": "AI agent in the team chat",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "CloudGeometry, tech services, 100+ engineers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "CloudGeometry",
+          "url": "https://slack.com/customer-stories/cloudgeometry-story",
+          "title": "CloudGeometry Builds an AI-First Future with Slack, Slack",
+          "quote": "answers common onboarding and policy questions to free up HR capacity",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-02",
+      "title": "Answers from the handbook, with a citation to check",
+      "kind": "use case",
+      "team": "people",
+      "task": "An HR assistant answers routine questions from the handbook and policies and cites its source so answers can be checked.",
+      "checker": "Staff check the cited source; HR handles the rest.",
+      "data": "Employee handbook and policies.",
+      "tool_kind": "HR system with an AI assistant",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Childcare Worldwide, nonprofit.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Childcare Worldwide",
+          "url": "https://bamboohr.com/about-bamboohr/press-release/ask-bamboohr",
+          "title": "Introducing Ask BambooHR, BambooHR press release",
+          "quote": "employees asked me so many of the same questions.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-10-17",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-03",
+      "title": "Separate answer hubs for staff and managers",
+      "kind": "use case",
+      "team": "people",
+      "task": "A retailer loads its documents into separate AI hubs for hourly staff and for managers, with permissions so staff never get manager-only answers.",
+      "checker": "The 5-person HR team maintains the documents.",
+      "data": "Staff documents and manager instructions.",
+      "tool_kind": "HR system with an AI assistant",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Buehler's Fresh Foods, 14 grocery stores, 5-person HR team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Buehler's Fresh Foods",
+          "url": "https://www.dayforce.com/blog/how-upscale-grocer-buehlers-fresh-foods-unlocked-a-better-employee-experience-with-ai",
+          "title": "How upscale grocer Buehler's Fresh Foods unlocked a better employee experience with AI, Dayforce",
+          "quote": "one hub for hourly employees and one hub with instructions for managers",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-02-19",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-04",
+      "title": "Vetted answers only; anything else goes to a person",
+      "kind": "use case",
+      "team": "people",
+      "task": "The legal team answers internal policy questions in a Slack channel from about 100 vetted answers; anything else goes to the right person.",
+      "checker": "Legal vets every stored answer.",
+      "data": "About 100 vetted answers to policy questions.",
+      "tool_kind": "Chatbot built with workflow automation",
+      "trust_level": "acts alone",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Zapier.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Zapier",
+          "url": "https://community.zapier.com/show-tell-5/meet-your-legal-team-s-new-mvp-zapier-s-ai-powered-chatbot-48622",
+          "title": "Meet your legal team's new MVP: Zapier's AI-powered chatbot, Zapier Community (staff post)",
+          "quote": "employees can ask questions related to internal policies",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-04-02",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "PO-05",
+      "title": "AI helpdesk for policy, benefits and time off",
+      "kind": "use case",
+      "team": "people",
+      "task": "An AI helpdesk answers policy, benefits and time-off questions in chat and handles routine HR forms.",
+      "checker": "HR handles what the helpdesk passes on.",
+      "data": "HR policies, benefits information and HR forms.",
+      "tool_kind": "AI employee helpdesk",
+      "trust_level": "acts alone",
+      "result": "Support tickets down 30%.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "BambooHR.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "BambooHR",
+          "url": "https://www.moveworks.com/us/en/resources/blog/bamboohr-ai-customer-story",
+          "title": "BambooHR customer story, Moveworks",
+          "quote": "BambooHR has reduced overall support tickets by 30%",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-06-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-07",
+      "title": "Workspace AI as an onboarding buddy",
+      "kind": "use case",
+      "team": "people",
+      "task": "A workspace AI acts as an onboarding buddy, surfacing documents new hires did not know existed.",
+      "checker": "New hires and their managers.",
+      "data": "Company workspace documents.",
+      "tool_kind": "Workspace AI",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Cursor, software, 100+ people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Cursor",
+          "url": "https://www.notion.com/customers/cursor",
+          "title": "Cursor, Notion",
+          "quote": "onboarding buddy for new hires, surfacing relevant documents and context they didn't even know existed",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-08",
+      "title": "New-hire questions reveal gaps; AI drafts the missing page and an expert approves",
+      "kind": "use case",
+      "team": "people",
+      "task": "A Slack agent answers new-hire questions. Each week an automation finds gaps in what the knowledge base covers and drafts new pages.",
+      "checker": "A subject expert approves each page before it is published.",
+      "data": "Company knowledge base and new-hire questions.",
+      "tool_kind": "Knowledge base with an AI agent in Slack",
+      "trust_level": "drafts",
+      "result": "Time for new hires to get up to speed down by up to 60% (as reported).",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Abacum, finance software, about 180 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Abacum",
+          "url": "https://www.getguru.com/customers/abacum",
+          "title": "Abacum, Guru",
+          "quote": "auto-drafted into a new Guru card",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-30",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-09",
+      "title": "Searchable AI knowledge base speeds onboarding at an e-commerce firm",
+      "kind": "use case",
+      "team": "people",
+      "task": "An e-commerce company put its documents in a searchable AI knowledge base to speed onboarding and rely less on a few long-serving staff.",
+      "checker": "Not stated.",
+      "data": "Company documents and procedures.",
+      "tool_kind": "AI knowledge base",
+      "trust_level": "suggests",
+      "result": "20% faster onboarding.",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Ergode, global e-commerce, 600+ people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Ergode",
+          "url": "https://www.casestudies.com/company/bhyve/case-study/ergode-cuts-onboarding-time-by-20-with-bhyve",
+          "title": "Ergode achieves 20% faster onboarding with BHyve AI Knowledge Base, casestudies.com",
+          "quote": "This resulted in a 20% faster onboarding time",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-10",
+      "title": "Department heads draft procedures with AI",
+      "kind": "use case",
+      "team": "people",
+      "task": "Department heads draft standard operating procedures with AI in their word processor.",
+      "checker": "The department head.",
+      "data": "Existing procedures and notes.",
+      "tool_kind": "AI in the office suite (Microsoft 365 Copilot)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Disparti Law Group, law firm, 4 offices.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Disparti Law Group",
+          "url": "https://www.microsoft.com/en/customers/story/24663-disparti-law-group-microsoft-365",
+          "title": "Disparti Law Group, Microsoft",
+          "quote": "uses the tool to help draft standard operating procedures",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-07",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-11",
+      "title": "A council checks and updates the content AI answers from",
+      "kind": "use case",
+      "team": "people",
+      "task": "A firm moved templates and procedures into one knowledge base with AI answers and set up a council to check and update the content so staff trust it.",
+      "checker": "A knowledge council owns checking and updates.",
+      "data": "Templates and procedures.",
+      "tool_kind": "Knowledge base with AI answers",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "small",
+      "sells_by": "unknown",
+      "about": "Xenium HR, HR services for small firms.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Xenium HR",
+          "url": "https://getguru.com/customers/xenium-hr-centralized-knowledge",
+          "title": "Xenium HR, Guru",
+          "quote": "Knowledge Council was established to oversee content management, verification, and ongoing updates",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-08-28",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-12",
+      "title": "HR's top AI uses: staff chatbots and policy documents",
+      "kind": "adoption",
+      "team": "people",
+      "task": "HR leaders' top AI uses are chatbots for staff (43%) and admin, policies and document writing (42%).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Gartner survey of 179 HR leaders, January 2024.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Gartner (survey, via HR Leader)",
+          "url": "https://www.hrleader.com.au/tech/25196-ai-implementation-on-the-rise-yet-many-are-still-sceptical",
+          "title": "AI implementation on the rise, yet many are still sceptical, HR Leader",
+          "quote": "Administrative tasks, policies, document generation (42 per cent)",
+          "source_type": "survey",
+          "year": 2024,
+          "date": "2024-03-05",
+          "vendor_claim": false
+        }
+      ]
+    }
+  ]
+}
