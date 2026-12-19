@@ -8,7 +8,7 @@
     "marketing": "Marketing",
     "meetings": "Meetings"
   },
-  "library_version": "118",
+  "library_version": "298",
   "count": 67,
   "how_to_use": [
     "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. For sells_by, \"sales-team\" and \"mix\" match each other. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
@@ -71,6 +71,8 @@
           "title": "Faire, Notion",
           "quote": "Notion AI captures notes and action items",
           "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-09-18",
           "vendor_claim": true
         }
       ]
@@ -171,7 +173,7 @@
       "tool_kind": "Month-end close software with AI explanations (Numeric)",
       "trust_level": "drafts",
       "size_band": "300+",
-      "sells_to": "unknown",
+      "sells_to": "enterprise",
       "sells_by": "mix",
       "about": "Posit, open-source data science software company, nearly 400 employees, 9-person accounting team.",
       "last_checked": "2026-12-18",
@@ -475,6 +477,16 @@
           "title": "How Ammex Corp Modernized their Service Management with Atomicwork, Atomicwork",
           "quote": "a conversational AI system — something that could handle basic and repetitive inquiries using our knowledge base, without needing a teammate to step in",
           "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Ammex Corp",
+          "url": "https://www.atomicwork.com/blog/how-ammex-corp-modernizes-service-management",
+          "title": "How Atomicwork transformed Ammex Corp's service management with AI",
+          "quote": "We were looking for AI capabilities that could handle basic and repetitive inquiries using our knowledge base, all within a conversational interface.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-08-28",
           "vendor_claim": true
         }
       ]

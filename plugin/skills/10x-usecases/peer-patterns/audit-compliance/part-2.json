@@ -11,11 +11,11 @@
     "finance": "Finance",
     "people": "People"
   },
-  "library_version": "118",
-  "count": 42,
+  "library_version": "298",
+  "count": 57,
   "part": 2,
   "parts": 2,
-  "count_in_part": 9,
+  "count_in_part": 24,
   "entries": [
     {
       "id": "AC-52",
@@ -271,6 +271,442 @@
           "source_type": "firm's own account",
           "year": 2025,
           "date": "2025-07-14",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-95",
+      "title": "AI reads incoming client payments and payment notices so most payments match to the right invoice without a person",
+      "kind": "use case",
+      "team": "finance",
+      "task": "When clients pay the firm, AI reads the key details from each payment and its payment notice, and an app matches the payment to the open invoice and clears it. Only payments it cannot match go to a person.",
+      "checker": "The accounts receivable team clears by hand the 15% of payments the app matches but does not clear, and handles the 5% it cannot match.",
+      "data": "Incoming client payments and payment notices (remittance advices), and open invoices in the firm's accounting system (SAP).",
+      "tool_kind": "Low-code app with AI document reading (Microsoft Power Apps, Power Automate and AI Builder)",
+      "trust_level": "acts alone",
+      "result": "Payments matched and cleared with no manual work rose from 30% to 80%; only 5% now need manual processing; rebookings down 85%; 120,000 hours a year saved with the app in about half of the EY network (vendor-reported).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "EY, one of the Big Four audit and advisory networks; the global EY organization receives about 1.5 million client payments a year.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "EY",
+          "url": "https://www.microsoft.com/en/customers/story/25760-ey-global-services-limited-microsoft-power-platform",
+          "title": "EY Global Finance builds finance apps and agents with Microsoft Power Platform, Microsoft customer story",
+          "quote": "AI models implemented with AI Builder in Power Automate extract key information from payments and remittance advices (payment notifications).",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-11-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-96",
+      "title": "AI agent walks finance staff through posting journal entries and sends a batch for approval in under a minute",
+      "kind": "use case",
+      "team": "finance",
+      "task": "In the firm's own app for posting journal entries to its books, an AI agent guides staff through each step of the posting and makes bulk uploads easier, so a batch of journals goes for approval much faster.",
+      "checker": "Journals still go for approval after the agent helps submit them; the source does not say who approves.",
+      "data": "The firm's journal entries and its accounting system (SAP).",
+      "tool_kind": "AI agent inside a low-code app (Microsoft Copilot Studio in a Power Apps app)",
+      "trust_level": "drafts",
+      "result": "Submitting 20 journals for approval went from about 15 minutes to under 60 seconds with the agent; the app overall cut lead times by 95% and costs by over 37% (vendor-reported).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "EY, one of the Big Four audit and advisory networks; this is EY Global Finance's own bookkeeping.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "EY",
+          "url": "https://www.microsoft.com/en/customers/story/25760-ey-global-services-limited-microsoft-power-platform",
+          "title": "EY Global Finance builds finance apps and agents with Microsoft Power Platform, Microsoft customer story",
+          "quote": "Implementing the PowerPost agent with Microsoft Copilot Studio has fundamentally transformed our journal processing.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-11-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-97",
+      "title": "In a pilot, AI agents in the firm's own forecasting dashboard explain the latest numbers and answer what-if questions; people decide what to do",
+      "kind": "use case",
+      "team": "finance",
+      "task": "In a pilot in the firm's own finance team, a forecasting dashboard writes up what the numbers show as actual results come in, and three AI agents work like analysts on what-if questions (for example, what a 1% drop in GDP would do to the forecast), with a manager agent picking the best answer.",
+      "checker": "People in the finance team; the AI does not remove human oversight and someone still has to take action.",
+      "data": "Actual results as they come in and the firm's forecast, built on the drivers most linked to forecast accuracy.",
+      "tool_kind": "AI agents in a forecasting dashboard (built in-house)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "EY, one of the Big Four audit and advisory networks; Deirdre Ryan is its global finance transformation leader.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "EY",
+          "url": "https://www.cfo.com/news/how-ey-finance-transformation-team-approach-ai-strategy-deirdre-ryan-public-accounting-interview/751854/",
+          "title": "How EY's finance transformation team approaches AI strategy, CFO.com",
+          "quote": "It looks like a normal dashboard, but what makes it powerful is that as actuals come in, it generates AI-driven insights automatically.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-06-27",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-100",
+      "title": "AI tracks how staff spend their day and fills in their time, so partners see where the firm's hours go",
+      "kind": "use case",
+      "team": "finance",
+      "task": "An AI time tool records the work staff do as it happens and builds their time entries, replacing manual time entry. After a trial with client service teams, the firm turned off its old system and extended the tool to executives and admin staff who had never tracked time.",
+      "checker": "Not stated.",
+      "data": "Staff work activity, captured automatically as they work, sent to the firm's time records.",
+      "tool_kind": "Automatic time-tracking tool (Laurel)",
+      "trust_level": "drafts",
+      "result": "An extra 0.42 billable hours captured per person per day, and time sent in 0.02 days sooner (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GHJ, accounting and advisory firm in Los Angeles with audit, tax and advisory services; more than 250 professionals.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "GHJ",
+          "url": "https://www.ghjadvisors.com/marketplace/news/ghj-featured-in-fortune-on-transforming-future-of-work",
+          "title": "GHJ Featured in Fortune on Transforming the Future of Work, GHJ",
+          "quote": "Laurel’s solution uses AI to automatically track how professionals spend their time, replacing outdated, manual time entry systems.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-06-23",
+          "vendor_claim": false
+        },
+        {
+          "firm": "GHJ",
+          "url": "https://www.laurel.ai/customer-stories/ghj",
+          "title": "How Laurel unlocked firmwide time intelligence for GHJ's leadership team, Laurel",
+          "quote": "Laurel has helped GHJ capture an additional 0.42 billable hours per timekeeper per day while reducing time to submission by 0.02 days.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-101",
+      "title": "AI builds each person's timesheet during the day; they check it and send it in a few minutes",
+      "kind": "use case",
+      "team": "finance",
+      "task": "An AI time tool captures what staff and partners work on and has their time ready at the end of the day, so they no longer rebuild the day from memory before the 9 a.m. deadline.",
+      "checker": "Each professional, who opens the tool at the end of the day and spends a few minutes putting in their time.",
+      "data": "Staff work activity, captured automatically during the day, sent to the firm's time records.",
+      "tool_kind": "Automatic time-tracking tool (Laurel)",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Warren Averett, accounting and advisory firm based in Birmingham, Alabama; 750+ professionals.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Warren Averett",
+          "url": "https://www.laurel.ai/customer-stories/warren-averett",
+          "title": "How Warren Averett turned time entry into a competitive advantage, Laurel",
+          "quote": "Warren Averett brings AI to the timesheet, taking the work that doesn't need a person off its professionals' plates",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-106",
+      "title": "Firm-built AI helper suggests questions and background to know before a client meeting",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "The head of business development built an AI agent, called Wingman, that suggests what questions to ask and what to know before a client meeting. The firm says it is the most-used agent in the firm.",
+      "checker": "Not stated. The business development lead warns that being fast but wrong does no good.",
+      "data": "Not stated in detail; the firm also uses Microsoft Copilot, OpenAI and LinkedIn Sales Navigator in its business development work.",
+      "tool_kind": "Custom AI agent built by the firm (Wingman), alongside Microsoft Copilot and OpenAI",
+      "trust_level": "suggests",
+      "result": "The business development lead says AI has brought better answers faster, higher-quality touchpoints with clients and less admin, without fundamentally changing the sales process.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Armanino, a top 20 US accounting and consulting firm with an audit practice.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Armanino",
+          "url": "https://www.icpas.org/resources/publications/insight-magazine/article-search/detail/winter-2025/how-ai-is-changing-the-way-cpas-build-business",
+          "title": "How AI Is Changing the Way CPAs Build Business, Illinois CPA Society Insight magazine",
+          "quote": "He’s trained the agent to be able to suggest the types of questions we should ask and what information we should know before a client meeting.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-110",
+      "title": "AI scheduling shows who suits each job by skills, certifications and preferences; the staffing team decides",
+      "kind": "use case",
+      "team": "scheduling-and-staffing",
+      "task": "The firm's resource planning tool uses AI scheduling to show how well each person suits a piece of work, weighing location, skills, certifications, experience, work preferences, how busy they are and what they are already on. The firm uses it to staff engagements from a firm-wide view rather than by office or service line.",
+      "checker": "Not stated. The firm's talent deployment team makes the staffing decisions.",
+      "data": "Staff skills, certifications, experience, preferences and current assignments; hours worked, which flow in from the firm's HR and finance system (Workday).",
+      "tool_kind": "AI resource planning tool (Dayshape)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Plante Moran, US audit, tax, consulting and wealth management firm, nearly 4,000 professionals.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Plante Moran",
+          "url": "https://dayshape.com/customer-stories/plante-moran-goes-live-with-dayshape-intelligent-staffing-to-centralize-resource-management-and-improve-talent-deployment-and-utilization-across-the-firm",
+          "title": "Plante Moran implements Dayshape to streamline staffing, Dayshape",
+          "quote": "Dayshape's two AI scheduling modes, Assist and Advise, provide Plante Moran with a unified view of resource suitability",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-11-20",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-115",
+      "title": "AI drafts the loan and credit line notes from the loan agreements and flags missing disclosures; reviewers check",
+      "kind": "use case",
+      "team": "reporting",
+      "task": "While the firm prepares a client's financial statements for an audit or review, AI drafts the notes on loans and lines of credit straight from the underlying agreements. Inside the same document it also checks that totals add up, flags inconsistencies, spelling mistakes and missing or non-compliant disclosures.",
+      "checker": "The firm's reviewers. The firm says the AI prompts give reviewers \"a second pass\", and the team now spends its time on review and judgment rather than formatting.",
+      "data": "The client's loan and credit agreements, the firm's linked Excel workbooks, the prior year's statements, and the draft financial statements and notes.",
+      "tool_kind": "AI financial statement drafting and checking tool (Inscope)",
+      "trust_level": "drafts",
+      "result": "The cleared adding-up and tie-out checks are saved as a PDF for the file, closing a documentation gap the firm had flagged (vendor story). No time figure given.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "ATKG, San Antonio CPA firm founded 1982 and licensed to do audits; its assurance practice prepares financial statements for close to 100 private clients a year (audits and reviews).",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "ATKG",
+          "url": "https://www.inscope.co/customer-stories/atkg-reclaims-partner-hours-on-financial-statement-preparation-and-review",
+          "title": "ATKG Reclaims Partner Hours on Financial Statement Preparation and Review, Inscope",
+          "quote": "The team also leans on it for spellcheck, for surfacing missing or non-GAAP-compliant disclosures, and for drafting debt and line-of-credit disclosures from the underlying agreements",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-15",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-116",
+      "title": "AI rewrites the notes when accounts switch to the tax basis; staff review and approve the marked-up changes",
+      "kind": "use case",
+      "team": "reporting",
+      "task": "When a client's financial statements are switched from the usual accounting basis to the income tax basis, the AI assistant drafts the changed wording in every note as a marked-up copy showing each change, instead of staff rewriting each note by hand. The same tool also runs adding-up, consistency, proofreading and disclosure checks while the statements are being drafted.",
+      "checker": "The assurance team reviews, edits and approves the drafted notes. Reviewers then focus on the checks that need professional judgment.",
+      "data": "Prior-year financial statements, trial balances and workpapers in the firm's audit software (CCH Engagement), and the draft notes.",
+      "tool_kind": "AI financial statement drafting assistant (Inscope, assistant called Penny)",
+      "trust_level": "drafts",
+      "result": "Pre-footing and final review used to take up to about 12 hours per report; the firm reports savings of up to 9 hours per financial statement, about 75% (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "EARNEY, US accounting and advisory firm founded 1982 that offers audits, serving homeowners associations, nonprofits, private companies and franchisors; prepares hundreds of financial statements a year.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "EARNEY",
+          "url": "https://www.inscope.co/customer-stories/how-earney-brought-its-financial-statements-into-the-cch-engagement-workflow-with-inscope",
+          "title": "How EARNEY Brought Its Financial Statements Into the CCH Engagement Workflow With Inscope, Inscope",
+          "quote": "now drafts those changes as a redline, so the team’s job is to review, edit, and approve the drafted footnotes rather than rewrite",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-12-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-121",
+      "title": "AI disclosure checklist suggests missing accounting policies and notes before the final review",
+      "kind": "use case",
+      "team": "review-and-quality",
+      "task": "While the assurance team prepares a client's financial statements, AI scans the figures (for example, spotting long-term debt) and suggests accounting policies and notes that are missing, so gaps are caught before the final review instead of relying only on manual checklists. The same tool also automates the adding-up and cross-referencing of the statements.",
+      "checker": "Senior staff and reviewers. The vendor describes the AI as \"a second set of eyes\"; the final review stays with the firm.",
+      "data": "The draft financial statements and the Excel workbooks linked into them; audit testing stays in the firm's audit software (CCH).",
+      "tool_kind": "Financial statement drafting tool with an AI disclosure checklist (Inscope)",
+      "trust_level": "suggests",
+      "result": "Rolled out to the whole staff, partners to associates, during busy season (100% adoption, as reported by the vendor). No time figure given.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "McDirmit Davis, Orlando, Florida accounting firm founded 1984, offering audits, reviews, compilations and tax.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "McDirmit Davis",
+          "url": "https://www.inscope.co/customer-stories/from-crashing-word-docs-to-ai-powered-assurance-why-mcdirmit-davis-bet-on-inscope-for-financial-statement-preparation",
+          "title": "From \"Crashing Word Docs\" to AI-Powered Assurance, Why McDirmit Davis Chose Inscope, Inscope",
+          "quote": "It proactively scans financial data (e.g., identifying Long-Term Debt disclosure) and suggests missing accounting policies, catching omissions that human reviewers might overlook",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-02-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-122",
+      "title": "AI checks that the accounts add up, notes agree to the main statements and figures match last year; auditors judge",
+      "kind": "use case",
+      "team": "review-and-quality",
+      "task": "The firm runs financial statements through an AI checking tool that adds up the main statements, checks the notes agree with them and compares them with the prior year, then lists points worth a closer look. The firm has rolled this out across its audit practice.",
+      "checker": "The auditors. \"Judgement, scepticism, and the opinions stay with the auditors.\"",
+      "data": "The financial statements (current and prior year).",
+      "tool_kind": "AI financial statement checking tool (Trullion Financial Statement Validation)",
+      "trust_level": "suggests",
+      "result": "In one pre-engagement check, the tool surfaced a handful of points in a prospect's prior-year accounts within minutes, and the prospect became a client.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Johnston Carmichael, independent UK accountancy and advisory firm, almost 1,000 people, headquartered in Aberdeen.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Johnston Carmichael",
+          "url": "https://trullion.com/customer-stories/johnston-carmichael/",
+          "title": "How Johnston Carmichael Uses Trullion to Deliver Premium Services and Win New Clients, Trullion",
+          "quote": "casting the primary statements, agreeing disclosures back to the face, and comparing against the prior period",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-05-06",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-125",
+      "title": "An AI assistant answers job candidates' questions and books interviews; recruiters still pick who gets interviewed",
+      "kind": "use case",
+      "team": "people",
+      "task": "An AI assistant answers job candidates' questions at any hour (benefits, hours, how hiring works), suggests open roles that fit them, and sets up interview times with hiring managers.",
+      "checker": "Recruiters and hiring managers. The firm still screens every candidate by hand and decides who gets an interview.",
+      "data": "Open job listings, the firm's benefits and hiring information, and hiring managers' calendars.",
+      "tool_kind": "Recruiting chat assistant (Paradox, named \"Kai\")",
+      "trust_level": "acts alone",
+      "result": "Interview scheduling time cut by about 58%, from one hour to 25 minutes; more than 23,000 candidate questions handled in the first year, a third of them after 5 p.m. (as reported by KPMG).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "KPMG US, one of the Big Four audit, tax and advisory firms.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "KPMG",
+          "url": "https://fortune.com/2025/04/08/kpmgs-new-ai-bot-has-cut-interview-scheduling-time-by-almost-60-and-saved-more-than-1000-hours-for-the-talent-acquisition-team/",
+          "title": "KPMG's new AI bot has cut interview scheduling time by almost 60%, Fortune",
+          "quote": "she says the bot has already cut the time it takes for hiring managers to schedule interviews with job applicants by roughly 58%, dropping from one hour to just 25 minutes.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-04-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-127",
+      "title": "Audit staff ask an AI assistant accounting questions and get answers that point to the rules, so they learn as they work",
+      "kind": "use case",
+      "team": "people",
+      "task": "Audit staff type technical accounting questions in plain English and get an answer within minutes, with the accounting rules it is based on shown alongside, so they can check it and learn from it.",
+      "checker": "The staff member, who reads the cited rules and applies their own judgment rather than trusting the answer as is.",
+      "data": "Published accounting and auditing guidance held in the tool.",
+      "tool_kind": "AI research assistant for audit (Thomson Reuters CoCounsel Audit)",
+      "trust_level": "suggests",
+      "result": "Research that took staff 30 to 45 minutes now gives answers within minutes; adopted by more than 100 audit professionals (vendor claim).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sensiba LLP, a Top 75 US accounting firm (accounting, tax, risk assurance and consulting); over 100 people in its audit department use the tool.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Sensiba LLP",
+          "url": "https://tax.thomsonreuters.com/en/insights/case-studies/accelerating-audit-efficiency-how-sensiba-llp-streamlined-technical-research-and-document-management-with-cocounsel-audit",
+          "title": "How Sensiba LLP streamlined technical research and document management with CoCounsel Audit, Thomson Reuters",
+          "quote": "Instead of spending time researching a complex accounting issue, audit staff can now find solid responses within minutes, with relevant guidance displayed directly alongside the response.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-12",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-128",
+      "title": "An AI agent pulls together client information at the start of each audit to speed up risk assessment",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "A firm-built AI agent gathers information about the client from the firm's systems, sums it up and points out patterns, so auditors can assess risk and decide where to dig in faster when they design the audit.",
+      "checker": "The audit team, who use the insights to question their assumptions and make the calls.",
+      "data": "Client and engagement information held across the firm's systems, plus accounting guidance and rule updates used in research.",
+      "tool_kind": "Firm-built AI agent (EisnerAI Audit Design Agent, on Microsoft Azure AI Foundry)",
+      "trust_level": "suggests",
+      "result": "The firm says the agent touches all 18,000 audits it does (vendor story); no time saving reported.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "EisnerAmper, one of the largest US accounting and business advisory firms.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "EisnerAmper",
+          "url": "https://www.microsoft.com/en/customers/story/26018-eisneramper-microsoft-foundry",
+          "title": "EisnerAmper elevates assurance with an Azure AI Foundry-powered agent supporting 18,000 audits, Microsoft",
+          "quote": "the agent aggregates information across systems, synthesizes it, and surfaces key patterns auditors need to move faster and think deeper",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-27",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-129",
+      "title": "An AI agent tidies up clients' general ledger exports so associates have more time for planning and risk assessment",
+      "kind": "use case",
+      "team": "scoping-and-planning",
+      "task": "A custom-built AI agent reformats general ledgers exported from clients' accounting software into a shape auditors can use, the slow manual step that comes before audit work can begin.",
+      "checker": "Not stated. The firm's Digital Transformation Committee vets such tools before firmwide rollout.",
+      "data": "General ledger exports from clients' accounting software.",
+      "tool_kind": "Firm-built AI agent",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "PKF O'Connor Davies, a US accounting firm with 1,800 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "PKF O'Connor Davies",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "described a custom-built agent designed to address a recurring challenge: general ledgers exported from client accounting software are often in a format unsuitable for the auditor’s use",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
           "vendor_claim": false
         }
       ]

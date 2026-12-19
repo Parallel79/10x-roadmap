@@ -1,0 +1,482 @@
+{
+  "industry": "legal-accounting",
+  "name": "Law firms and accounting practices",
+  "teams": {
+    "winning-work": "Winning work and client intake",
+    "research": "Legal and tax research",
+    "drafting": "Drafting documents",
+    "review-and-due-diligence": "Document review and due diligence",
+    "client-work": "Client work (bookkeeping, tax returns, filings, case work)",
+    "client-communication": "Client communication",
+    "billing-and-finance": "Billing and finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 39,
+  "part": 2,
+  "parts": 2,
+  "count_in_part": 16,
+  "entries": [
+    {
+      "id": "LA-25",
+      "title": "AI platform automates parts of month-end close, transaction work and reconciliations for bookkeeping clients",
+      "kind": "use case",
+      "team": "client-work",
+      "task": "The firm's client accounting team uses an AI accounting platform that connects to each client's accounting system and automates key parts of the month-end close, transaction processing and account reconciliations.",
+      "checker": "Not stated.",
+      "data": "Each client's accounting system (ERP) and its transactions.",
+      "tool_kind": "AI accounting automation platform for accounting firms (Basis)",
+      "trust_level": "drafts",
+      "result": "The firm reports less manual effort and more consistent work; no figures given.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sikich, a US accounting, consulting and technology firm with about 2,500 people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Sikich",
+          "url": "https://www.sikich.com/insight/sikich-partners-with-basis-to-advance-ai-enabled-accounting-services/",
+          "title": "Sikich partners with Basis to advance AI-enabled accounting services, Sikich",
+          "quote": "The platform integrates with existing enterprise resource planning (ERP) systems and automates key components of month-end closing, transaction processing and reconciliation workflows",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-07-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-26",
+      "title": "AI prepares complex personal tax returns from client documents; staff review before sign-off",
+      "kind": "use case",
+      "team": "client-work",
+      "task": "The AI reads the client's tax documents (W-2s, 1099s, K-1s, brokerage and bank statements), prepares the full return with workpapers, and delivers it into the firm's tax software ready for review.",
+      "checker": "Firm professionals review the return and sign it off; the partner says the firm keeps control of the process.",
+      "data": "Client tax documents, and the firm's tax software.",
+      "tool_kind": "AI tax return preparation tool (Black Ore Tax Autopilot)",
+      "trust_level": "drafts",
+      "result": "A high net worth return with dozens of K-1s went from several days to ready for review in minutes (firm's partner, in the vendor's launch).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Maxwell Locke & Ritter, an Austin CPA firm in the US top 100 with \"170+ exceptional professionals\".",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Maxwell Locke & Ritter",
+          "url": "https://www.cpapracticeadvisor.com/2026/04/29/black-ore-launches-tax-autopilot-for-broad-availability/182311/",
+          "title": "Black Ore Launches Tax Autopilot for Broad Availability, CPA Practice Advisor",
+          "quote": "Now, it’s ready for review in minutes with high quality results, improving our efficiency while allowing us to maintain control over the process.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-04-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-27",
+      "title": "Solo practice moves client bookkeeping onto an AI accounting system; close drops from 18 days to 5",
+      "kind": "use case",
+      "team": "client-work",
+      "task": "An AI accounting system categorises client transactions and keeps the books up to date through the month. The owner built automatic monthly financial statements on top of it, and clients answer bookkeeping questions inside the system instead of by email.",
+      "checker": "The owner can review categorised transactions during the month and says he can come back and review when needed; when moving over, he advises running one parallel close first to check the numbers tie.",
+      "data": "Client bank feeds, payroll connections and ledgers moved from desktop accounting software.",
+      "tool_kind": "AI accounting system for bookkeepers (Digits)",
+      "trust_level": "acts alone",
+      "result": "Monthly close from 18 days to 5; bookkeeping time from about 108 to about 20 hours a month; 27 clients moved in about 40 hours.",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Elev8 CFO and Elevate Tax & Accounting, El Paso, Texas; an owner-run practice with 37 client engagements and no staff accountants.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Elev8 CFO",
+          "url": "https://www.cpapracticeadvisor.com/2026/07/21/how-an-ai-native-accounting-platform-helped-one-solo-firm-reclaim-90-hours-a-month-and-scale-advisory-without-hiring/187093/",
+          "title": "How an AI-Native Accounting Platform Helped One Solo Firm Reclaim 90 Hours a Month and Scale Advisory Without Hiring, CPA Practice Advisor",
+          "quote": "I can now completely leave the bookkeeping duties to the system",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-07-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-28",
+      "title": "Bookkeeper's own AI app sorts bank statement transactions by client profile and flags personal spending",
+      "kind": "use case",
+      "team": "client-work",
+      "task": "An app the owner built from a Claude skill reads redacted PDF bank statements, pulls the transactions into a spreadsheet, and classifies each one against the client's business profile (industry, vehicles, home office, known vendors). It flags what needs review and likely personal expenses, and checks totals against the source documents.",
+      "checker": "The file goes back to the owner's team for review.",
+      "data": "Clients' bank statements (PDF, redacted) and a profile of each client's business.",
+      "tool_kind": "General AI assistant used to build a small in-house app (Claude)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "small",
+      "sells_by": "unknown",
+      "about": "Home Time Business Services, a bookkeeping, payroll, tax and CFO advisory firm for small business owners.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Home Time Business Services",
+          "url": "https://gusto.com/partner-resources/what-ai-looks-like-inside-an-accounting-practice",
+          "title": "6 Accounting Firms Using AI to Work Smarter, Gusto",
+          "quote": "It classifies each transaction against that client's business profile, accounting for industry, vehicles, home office, and known vendors.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-14",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-29",
+      "title": "Injury lawyer has AI build medical record chronologies in minutes, then checks them himself",
+      "kind": "use case",
+      "team": "client-work",
+      "task": "The AI goes through a client's medical records and builds a chronology of treatment, dates and diagnoses, work that a lawyer or paralegal used to do by hand. The same tools help draft demand letters.",
+      "checker": "The lawyer checks everything (\"I still check everything, but it cuts down so much time\").",
+      "data": "The client's medical records in the firm's case management system.",
+      "tool_kind": "AI tools inside legal case management software (Filevine)",
+      "trust_level": "drafts",
+      "result": "Chronologies of large record sets in \"a matter of minutes\"; demand letters save hours.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Lionhart Injury Law, a personal injury firm in Boston and Georgia founded by Robert Hartigan.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Lionhart Injury Law",
+          "url": "https://www.abajournal.com/web/article/personal-injury-lawyers-find-massive-opportunity-with-ai",
+          "title": "Personal injury lawyers find 'massive opportunity' with AI, ABA Journal",
+          "quote": "One tool creates medical record chronologies from voluminous files “in a matter of minutes,” he says.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-12-04",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-30",
+      "title": "AI pre-answers the other side's written questions so injury clients only review them",
+      "kind": "use case",
+      "team": "client-work",
+      "task": "When the defence sends written questions (interrogatories), the firm runs them through a legal AI tool that drafts the answers. The client gets them 80 to 90 percent answered and only has to review them. The firm also uses it to summarise medical records and draft demand letters.",
+      "checker": "The lawyers turn the draft around and the client reviews it before it goes back.",
+      "data": "The defence's questions and the client's case records, including medical records (the page doesn't say exactly what the tool draws on).",
+      "tool_kind": "Legal AI tool for personal injury firms (Supio)",
+      "trust_level": "drafts",
+      "result": "Answers now take about a week instead of a month.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Levinson & Stefani, a Chicago motor vehicle injury law firm; managing partner Jay Stefani.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Levinson & Stefani",
+          "url": "https://www.abajournal.com/web/article/personal-injury-lawyers-find-massive-opportunity-with-ai",
+          "title": "Personal injury lawyers find 'massive opportunity' with AI, ABA Journal",
+          "quote": "We can get them from the defendant, run them through Supio, get them pre-answered, and get a really impressive draft that we can turn around and get to our client",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-12-04",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-31",
+      "title": "AI sums up each case's client messages so the lead lawyer spots friction early",
+      "kind": "use case",
+      "team": "client-communication",
+      "task": "For each case, the AI reads the messages between the firm's team and the client and writes a summary of how the communication is going, including the client's tone and any possible friction points, so the lead lawyer does not have to read every thread.",
+      "checker": "Not stated beyond the lead lawyer reading the summary instead of every thread.",
+      "data": "Message threads, checklist items, client feedback scores and appointments in the firm's client messaging app, which links to its case management system.",
+      "tool_kind": "AI summaries in a client messaging app for law firms (Case Status)",
+      "trust_level": "suggests",
+      "result": "\"An absolute game-changer and a lifesaver,\" says the firm's Chief Legal Officer (vendor-published).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Stewart J. Guss Injury Lawyers, a US personal injury law firm.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Stewart J. Guss Injury Lawyers",
+          "url": "https://casestatus.com/blog/case-status-launches-ai-case-summary",
+          "title": "Case Status Launches AI Case Summary, Instantly Transforming Engagement Data into Actionable Insights, Case Status",
+          "quote": "The AI Summary gives me an instant, comprehensive view of how my team and our clients are communicating, highlighting any potential friction points",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-03-26",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-32",
+      "title": "Small accounting firm's COO builds a client feedback app with an AI coding tool",
+      "kind": "use case",
+      "team": "client-communication",
+      "task": "The firm's COO, with no developer, used an AI coding tool to plan and write a small app linked to the firm's practice management system. The app itself is ordinary automation. It keeps the active client list up to date, asks clients for feedback after big projects or once a month, and feeds the answers back to the team. The AI's part was planning and writing the app.",
+      "checker": "The COO directed the AI with detailed prompts and set up the hosting herself; the source does not say who reviews the code.",
+      "data": "The firm's active client list and projects in its practice management system (Karbon), and the clients' feedback answers.",
+      "tool_kind": "AI coding assistant (Claude Code)",
+      "trust_level": "drafts",
+      "result": "Built in four or five hours; costs less than the client satisfaction programs the firm had been paying for and shows client satisfaction sooner.",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "High Rock Accounting, Scottsdale, Arizona; eight people; client advisory, CFO and tax services with a focus on tech companies.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "High Rock Accounting",
+          "url": "https://www.journalofaccountancy.com/issues/2026/aug/real-life-ways-small-firms-use-ai.html",
+          "title": "Real-life ways small firms use AI, Journal of Accountancy",
+          "quote": "Rhoden decided to use Claude Code to create an app that integrates into the firm’s Karbon project management system.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-08-01",
+          "vendor_claim": false
+        },
+        {
+          "firm": "High Rock Accounting",
+          "url": "https://www.journalofaccountancy.com/issues/2026/aug/real-life-ways-small-firms-use-ai.html",
+          "title": "Real-life ways small firms use AI, Journal of Accountancy",
+          "quote": "The AI app automatically updates the firm’s active client list, asking clients for opinions after big projects or once a month, depending on the scores it finds.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-08-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-35",
+      "title": "AI turns lawyers' emails, documents and calls into draft time entries written to the firm's billing rules",
+      "kind": "use case",
+      "team": "billing-and-finance",
+      "task": "The AI records the lawyers' emails, meetings, document work and calls and turns them into draft time entries. The firm uploaded its own guidelines for writing billing descriptions, so the drafts follow them. Entries flow into the firm's practice management system once approved.",
+      "checker": "Each lawyer reviews and approves their draft entries, now weekly rather than at month end.",
+      "data": "Email, calendar, documents and calls; the firm's internal billing guidelines; its practice management system (Centerbase).",
+      "tool_kind": "AI time capture tool (Billables AI)",
+      "trust_level": "drafts",
+      "result": "Two partners who tested it had hours of tasks captured that would otherwise have been lost, \"thousands of dollars\" (vendor-published); less time spent correcting entries.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Tycko & Zavareei LLP, a US plaintiff-side law firm handling class action and whistleblower cases.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Tycko & Zavareei LLP",
+          "url": "https://billables.ai/customers/tycko-zavareei-llp",
+          "title": "The Work Between the Work: How Tycko & Zavareei LLP Closed the Gap in Time Capture, Billables AI",
+          "quote": "attorneys now see their emails, meetings, document activity, and calls automatically captured and organized into draft entries",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-36",
+      "title": "AI tracks lawyers' time in the background; each lawyer reviews and finalises dockets at day's end",
+      "kind": "use case",
+      "team": "billing-and-finance",
+      "task": "The AI tracks time spent on emails, documents, calls and meetings in the background and builds each lawyer's dockets (time entries), so lawyers no longer reconstruct their day from memory.",
+      "checker": "Each lawyer reviews and completes their own dockets at the end of the day.",
+      "data": "Email, Microsoft Teams, documents and calendar; entries go to the firm's billing system (Elite 3E).",
+      "tool_kind": "AI time capture tool (Laurel)",
+      "trust_level": "drafts",
+      "result": "The firm chair's daily time entries take about five minutes instead of 30 to 45; the story reports more docketed time and zero billing disputes (vendor-published).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Lerners LLP, Ontario law firm founded 1929; more than 140 lawyers in four offices.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Lerners LLP",
+          "url": "https://www.laurel.ai/customer-stories/lerners",
+          "title": "How Lerners repaired client service issues, netting out to zero billing disputes, Laurel",
+          "quote": "If someone were to challenge my time, I can say this is literally AI saying how long I worked",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-37",
+      "title": "Law firm's own lawyers, not IT, teach colleagues the new AI tool, with a champion in each practice group",
+      "kind": "governance",
+      "team": "people",
+      "task": "To roll out its AI legal assistant firm-wide, the firm put its own lawyers in charge of teaching. The pilot users became champions (11 at first, about 16 by the end), each the first port of call in their practice group, and a 12-week onboarding programme alternated a week of taught sessions with a week of questions from the lawyers. The training content came from the vendor's legal experts working with the firm's lawyers. The firm then used the usage figures to plan targeted training, and practice groups meet monthly to share what works.",
+      "checker": "Not stated. The champions answer colleagues' questions; the digital team handles the logistics.",
+      "data": "The firm's own legal work and documents, and usage figures from the AI tool.",
+      "tool_kind": "AI legal assistant (Legora), with a champion network and an onboarding programme",
+      "result": "Licensed users more than doubled, from 31 to 67; 78% of licensed users use the AI agent each week and 90% each month; 12 of 13 practice groups at 60% or more weekly (vendor figures).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Russell Kennedy, Australian law firm, more than 300 people, offices in Melbourne and Sydney.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Russell Kennedy",
+          "url": "https://legora.com/customers/russell-kennedy",
+          "title": "Democratizing learning: Inside Russell Kennedy's peer-led approach to AI, Legora",
+          "quote": "Instead of IT leading the training, the firm put its own lawyers at the center, so colleagues learned from people who knew their practice areas and understood their work.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-05",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-38",
+      "title": "Law firm puts its trainees in charge of finding and building its AI tools, with a trainee seat for innovation",
+      "kind": "governance",
+      "team": "people",
+      "task": "Trainees lead the firm's AI projects as part of their training. Each one asks their team which tasks take longest, surveys the department, builds a tool on the firm's own AI assistant (for example one that drafts advice notes, and one that turns Land Registry title documents into a report in the firm's format) and presents it to senior leaders. The firm added an innovation trainee seat, and its learning and development team now runs ongoing AI prompting training and workshops for lawyers.",
+      "checker": "Senior lawyers in a working group give early feedback and refine each tool; senior leaders hear the trainees' proposals.",
+      "data": "Staff surveys and the department's everyday tasks; for the title tool, PDFs from the Land Registry and the firm's own precedent.",
+      "tool_kind": "Firm's own internal AI assistant (Mosaic), with training run by the innovation and learning teams",
+      "result": "The title search report used to take about an hour of a lawyer's time; that hour is now saved.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "VWV, UK law firm with offices in Birmingham, Bristol, London and Watford. Headcount not stated on the page.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "VWV",
+          "url": "https://www.lawsociety.org.uk/topics/ai-and-lawtech/trainees-take-the-lead-on-their-firms-ai-strategy",
+          "title": "Trainees take the lead on their firm's AI strategy, The Law Society",
+          "quote": "Having our trainees involved in setting the AI strategy from day one has been vital",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-07-30",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-39",
+      "title": "Small CPA firm gives every employee a locked-down AI research tool rather than leave staff on public chatbots",
+      "kind": "governance",
+      "team": "people",
+      "task": "Worried about staff using public AI chat tools with no protections, the managing partner bought a seat for everyone in the firm on an AI research assistant that draws only on trusted tax sources and gives citations. All 12 employees use the same approved tool, so junior staff can do research earlier while answers stay traceable to a source.",
+      "checker": "The managing partner, who can open any conversation and see which code section an answer came from.",
+      "data": "Published tax law and guidance inside the vendor's research library; the firm's client questions.",
+      "tool_kind": "AI tax research assistant with citations (Thomson Reuters CoCounsel), one seat per employee",
+      "result": "All 12 staff have a seat; the firm rated the tool 12 out of 10 (vendor story).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "The Forde Firm, CPA firm in Jacksonville, Florida (tax, audit, bookkeeping and advisory for businesses and nonprofits), 12 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "The Forde Firm",
+          "url": "https://tax.thomsonreuters.com/en/insights/case-studies/how-a-small-cpa-firm-scaled-advisory-and-accelerated-research-with-cocounsel-and-ready-to-advise",
+          "title": "How a small CPA firm scaled advisory and research with CoCounsel, Ready to Advise, and Protection Plus, Thomson Reuters",
+          "quote": "I was terrified about my staff using Chat GPT without any protections or any security protocols in place.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-40",
+      "title": "Accounting firm gives everyone the same approved AI assistant at once, with training by role",
+      "kind": "governance",
+      "team": "people",
+      "task": "After pilots, the firm chose one approved AI assistant inside its office software instead of a mix of consumer AI tools, and licensed everyone in the firm at once rather than in phases. It paired the rollout with training and guidance for each role on using the assistant well and responsibly, stressing that AI speeds up work but does not replace professional judgment. The assistant only shows people what they already have access to.",
+      "checker": "Not stated. The firm's security chief set the access rules; staff stay accountable for their own work.",
+      "data": "The firm's own email, documents and files in its office software, within each person's existing access rights.",
+      "tool_kind": "AI assistant built into office software (Microsoft 365 Copilot), with role-based training",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "BPM LLP, US accounting, tax and advisory firm of roughly 1,300 people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "BPM",
+          "url": "https://www.microsoft.com/en/customers/story/26531-bpm-microsoft-365-copilot",
+          "title": "From pilots to firmwide impact: BPM builds a Copilot culture for high-stakes work, Microsoft",
+          "quote": "BPM invested in role-based training and guidance focused on effective, responsible Copilot use",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-05-13",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-41",
+      "title": "Accountancy firm trains a few super-users on its AI assistant, who then teach their coworkers to prompt",
+      "kind": "governance",
+      "team": "people",
+      "task": "The firm rolled out an AI assistant inside its office software; its IT partner ran training focused on changing how people work. A few employees became super-users who learned the assistant in depth and then taught colleagues how to prompt it well, helped by the IT partner's prompt libraries, tested for each department. Staff use it to summarise long documents, check legal documents and write technical emails, and interns use it to build reports and presentations faster.",
+      "checker": "Not stated.",
+      "data": "The firm's documents, emails and spreadsheets in its office software.",
+      "tool_kind": "AI assistant built into office software (Microsoft 365 Copilot), with super-users and prompt libraries",
+      "result": "Tasks that took five to six hours now take 60 to 90 minutes, as reported by the firm and its IT partner (vendor story, all uses together).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "G K Choksi & Co, chartered accountancy firm in Ahmedabad, India (tax, litigation support, audit, advisory), more than 200 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "G K Choksi & Co",
+          "url": "https://partner.microsoft.com/en-gb/case-studies/itcg",
+          "title": "Boosting an accounting firm's precision with Microsoft 365 Copilot, Microsoft Partner",
+          "quote": "GKC employees who focused heavily on learning Copilot and could then, in turn, teach their coworkers how to effectively prompt and get effective outputs",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-06-23",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-42",
+      "title": "Associates check their own work against AI before a partner sees it; the firm now hires far fewer summer associates",
+      "kind": "use case",
+      "team": "people",
+      "task": "Associates use the firm's AI legal assistant as a training tool. They run their own finished work through it and ask what they missed, before the partner reviews it. Because experienced lawyers with the AI now do work that once needed many juniors, the firm's summer associate intake has dropped from 11 to two or three, and it now looks for people with the experience to use these tools.",
+      "checker": "The partner still reviews the associate's work afterwards.",
+      "data": "The associate's own draft work and the matter documents.",
+      "tool_kind": "AI legal assistant (Harvey)",
+      "trust_level": "suggests",
+      "result": "Summer associate classes fell from 11 to two or three (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Munck Wilson Mandala, US technology-focused law firm, nearly 100 lawyers.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Munck Wilson Mandala",
+          "url": "https://www.harvey.ai/customers/munck-wilson-mandala",
+          "title": "How Munck Wilson Mandala Turns Technical Depth Into Legal Leverage, Harvey",
+          "quote": "Associates use Harvey as a training tool, validating their own work and asking what they missed before a partner ever sees it.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-04",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

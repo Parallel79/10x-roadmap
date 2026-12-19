@@ -1,0 +1,684 @@
+{
+  "industry": "fintech-financial-services",
+  "name": "Fintech and financial services (lenders, brokers, payments)",
+  "teams": {
+    "engineering": "Engineering",
+    "product": "Product",
+    "sales-and-partnerships": "Sales and partnerships",
+    "marketing": "Marketing",
+    "customer-support": "Customer support",
+    "onboarding-and-checks": "Customer onboarding and identity checks",
+    "risk-and-fraud": "Risk and fraud",
+    "credit-and-underwriting": "Credit and underwriting",
+    "compliance": "Compliance",
+    "operations-and-finance": "Operations and finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 44,
+  "part": 2,
+  "parts": 3,
+  "count_in_part": 22,
+  "entries": [
+    {
+      "id": "FS-27",
+      "title": "Online bank's AI agent reads customers' answers and evidence on risky payments in seconds, so fewer go to human fraud reviewers",
+      "kind": "use case",
+      "team": "risk-and-fraud",
+      "task": "When fraud models flag a payment as high risk, the customer answers a short questionnaire and can send evidence such as an invoice, a chat screenshot or a voice note. An AI agent reviews those answers against what the bank knows about the payment and turns them into structured signals (does the story hold together, is the evidence relevant, what is missing). A separate fraud model uses those signals to decide whether the payment can go ahead or needs a human investigator. The AI itself does not decide if a payment is fraud. The same setup now also reviews requests to raise daily spending limits and reports from customers who think they have been scammed.",
+      "checker": "Payments the combined score still rates as risky go to expert fraud investigators; the bank tests each agent design against thousands of recent past cases before going live.",
+      "data": "Customer questionnaire answers and uploaded evidence (text, images, voice notes), the bank's information about the customer and the person being paid, and scores from existing fraud models.",
+      "tool_kind": "In-house AI agent using large language models from several vendors, combined with the bank's own fraud models",
+      "trust_level": "acts alone",
+      "result": "Over 20% more authorised (scam) fraud prevented, by amount and by number of cases, and fewer genuine payments sent to human review; the review takes under 10 seconds.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Monzo, UK digital bank (thousands of staff).",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Monzo",
+          "url": "https://monzo.com/blog/combining-generative-ai-and-predictive-modelling-to-fight-financial-crime",
+          "title": "Combining generative AI and predictive modelling to fight financial crime, Monzo blog",
+          "quote": "It uses a multimodal reasoning LLM to perform a structured review of this customer information in the context of what we know about the payment.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-07-27",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Monzo",
+          "url": "https://monzo.com/blog/combining-generative-ai-and-predictive-modelling-to-fight-financial-crime",
+          "title": "Combining generative AI and predictive modelling to fight financial crime, Monzo blog",
+          "quote": "amount and number of authorised fraud cases we prevent by over 20%",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-07-27",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-29",
+      "title": "Community bank's AI gathers the evidence on money-laundering alerts, recommends a decision and drafts the write-up; analysts decide",
+      "kind": "use case",
+      "team": "compliance",
+      "task": "An AI agent collects the transaction and customer details behind each transaction-monitoring alert, recommends whether to close or escalate it, and can draft the supporting write-up. AI also drafts the narratives for alerts, cases and suspicious activity reports from the facts on file, the bank's procedures and example write-ups.",
+      "checker": "Analysts check the facts, investigate further when needed and make every final decision; the bank expects staff to shift toward quality checks of alert decisions.",
+      "data": "Transaction monitoring alerts across ACH, wire, instant payments, card and check activity, customer records (including know-your-customer details), and the bank's procedures and past write-ups.",
+      "tool_kind": "AI agent and narrative writer inside a risk decision and case tool (Oscilar)",
+      "trust_level": "drafts",
+      "result": "In a March 2026 trial the agent matched analysts' past decisions on 11 of 12 alerts; the bank forecasts 10 to 20 minutes saved per alert, not yet measured in production (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Core Bank, Omaha, Nebraska community business bank with about $1 billion in assets; also provides banking for fintech programs.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Core Bank",
+          "url": "https://www.oscilar.com/customers/core-bank",
+          "title": "Core Bank Gives Its AML Analysts an AI Teammate, Oscilar",
+          "quote": "The AML L1 Agent assembles relevant transaction and customer evidence, recommends an alert disposition, and can draft a supporting narrative.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Core Bank",
+          "url": "https://www.oscilar.com/customers/core-bank",
+          "title": "Core Bank Gives Its AML Analysts an AI Teammate, Oscilar",
+          "quote": "Analysts verify the information, investigate further when needed, and make the final decision.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-31",
+      "title": "AI checks mortgage files for missing papers and income errors before they reach underwriting",
+      "kind": "use case",
+      "team": "credit-and-underwriting",
+      "task": "While a loan is being taken in, the AI reads the loan file, flags missing documents, points out income calculation problems and lists the conditions underwriting is likely to raise. It checks the file against investor rules and the lender's own extra rules, so loan officers can fix problems early.",
+      "checker": "Underwriters still make the risk decisions; loan officers use the flags to clean up the file first.",
+      "data": "Loan files and borrower documents in the lender's loan system (Encompass), plus investor guidelines and the lender's own rules.",
+      "tool_kind": "AI pre-underwriting assistant built into the loan system (Friday Harbor)",
+      "trust_level": "suggests",
+      "result": "Waterstone reports stronger preapproval confidence, faster file resolution and fewer conditions at the underwriting desk; loan officers say the AI's income and asset figures closely match their own and underwriting's final decisions (company announcement, no numbers given).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "sales-team",
+      "about": "Waterstone Mortgage, a national retail mortgage lender with more than 200 loan officers in 48 states.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Waterstone Mortgage",
+          "url": "https://www.housingwire.com/articles/waterstone-mortgage-adopts-friday-harbor-ai-pre-underwriting/",
+          "title": "Waterstone Mortgage adopts Friday Harbor AI pre-underwriting, HousingWire",
+          "quote": "Friday Harbor’s software analyzes loan files during origination to flag missing documents, surface income calculation issues and identify potential underwriting conditions.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-03-25",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-32",
+      "title": "AI works out income from 12 to 24 months of bank statements; underwriters check its figures",
+      "kind": "use case",
+      "team": "credit-and-underwriting",
+      "task": "For self-employed borrowers, the AI reads 12 or 24 months of bank statements and works out the income used to qualify them, replacing line-by-line \"stare and compare\" review. The lender also runs it up front so loan officers and broker partners can prequalify borrowers.",
+      "checker": "The underwriters look over the AI's output to make sure everything is correct and consistent.",
+      "data": "Borrowers' bank statements sent in with home loan applications.",
+      "tool_kind": "AI bank statement income tool (Prudent AI)",
+      "trust_level": "drafts",
+      "result": "Reviewing 12 months of statements went from about an hour to 15 to 20 minutes; income is read the same way on every file instead of each underwriter's own interpretation (COO's account).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Sierra Pacific Mortgage, a US home loan lender working through its own loan officers and broker partners.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Sierra Pacific Mortgage",
+          "url": "https://www.housingwire.com/articles/prudent-ai-mortgage-lenders-underwriting-non-qm-self-employed-gig-economy/",
+          "title": "Prudent AI is helping mortgage lenders cater to gig economy workers, HousingWire",
+          "quote": "With Prudent AI, I have gone from about an hour to review 12 months of statements to 15 to 20 minutes.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-05-21",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Sierra Pacific Mortgage",
+          "url": "https://www.housingwire.com/articles/prudent-ai-mortgage-lenders-underwriting-non-qm-self-employed-gig-economy/",
+          "title": "Prudent AI is helping mortgage lenders cater to gig economy workers, HousingWire",
+          "quote": "our underwriters still look at the Prudent AI output to make sure that everything is correct and consistent.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-05-21",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-33",
+      "title": "AI reviews bank statement loans and flags statements that look altered; underwriters handle four times the files",
+      "kind": "use case",
+      "team": "credit-and-underwriting",
+      "task": "The AI adds up deposits and withdrawals across months of bank statements for bank statement home loans, and calls out red flags such as statements that don't add up month to month or line items that seem to have been altered.",
+      "checker": "Not stated in detail. Underwriters work the files with it; the credit lead calls it \"a partnership process\".",
+      "data": "12 or 24 months of borrowers' bank statements sent in with loan applications.",
+      "tool_kind": "AI bank statement income and fraud check tool (Prudent AI)",
+      "trust_level": "suggests",
+      "result": "Underwriting productivity improved by 4x, with higher quality, according to the lender's head of credit.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Angel Oak, a US lender specialising in non-QM home loans for borrowers such as the self-employed.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Angel Oak",
+          "url": "https://www.housingwire.com/articles/prudent-ai-mortgage-lenders-underwriting-non-qm-self-employed-gig-economy/",
+          "title": "Prudent AI is helping mortgage lenders cater to gig economy workers, HousingWire",
+          "quote": "Underwriting productivity improved by 4x. Full manual review underwriters may do one new underwrite on a daily basis because of the review",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-05-21",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-34",
+      "title": "AI analyses each small business credit package the same way and fills the loan system",
+      "kind": "use case",
+      "team": "credit-and-underwriting",
+      "task": "The AI takes each 35 to 40 page credit package, picks out the figures underwriters need, analyses bank statements (money in and out, debt payment cover, a fraud check) and passes the results straight into the lender's loan system, so every deal is read the same way.",
+      "checker": "Not stated.",
+      "data": "Credit packages from borrowers, including bank statements and state business filing records, plus the lender's loan system.",
+      "tool_kind": "AI underwriting platform for small business lenders (Kaaj)",
+      "trust_level": "drafts",
+      "result": "Underwriting a complete package went from about 45 minutes to 15; decision time cut in half (vendor figures, from the lender's head).",
+      "size_band": "unknown",
+      "sells_to": "small",
+      "sells_by": "unknown",
+      "about": "Capital Solutions Providers, a US small business lender run by a former regional bank CEO for over 12 years.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Capital Solutions Providers",
+          "url": "https://kaaj.ai/customers/capital-solutions-providers",
+          "title": "Capital Solutions Case Study: 45 Min to 15, Kaaj",
+          "quote": "Kaaj sits at the very front of CSP's production credit process. It takes the credit package, runs the analysis, then populates their loan-platform system through an open API",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-25",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-36",
+      "title": "AI checks proof of income and other loan papers for tampering in seconds; lending analysts act on it",
+      "kind": "use case",
+      "team": "credit-and-underwriting",
+      "task": "When a consumer loan application shows red flags, the credit union asks for proof of income, proof of address or tax records. The AI analyses them in seconds and returns a risk rating, a plain-language summary of findings and signs of any tampering.",
+      "checker": "Consumer lending analysts do their own first-line check on the results and escalate doubtful cases to the fraud investigations team.",
+      "data": "Documents members upload with loan applications (pay stubs, proof of residence, tax records).",
+      "tool_kind": "AI document fraud check tool (Inscribe)",
+      "trust_level": "suggests",
+      "result": "Document review time down 99%, from over an hour to seconds; $850,000 in potential fraud losses prevented (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Kinecta, one of the largest US credit unions, serving over 270,000 member-owners.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Kinecta",
+          "url": "https://www.inscribe.ai/customers/kinecta",
+          "title": "Kinecta customer story, Inscribe",
+          "quote": "These documents are uploaded to Inscribe and analyzed in seconds. Kinecta receives instant risk ratings, a natural language summary of findings, and clear indicators of any manipulation.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-08-07",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-37",
+      "title": "AI drafts due diligence summaries and checks suspicious activity reports at a crypto exchange; compliance staff approve",
+      "kind": "use case",
+      "team": "compliance",
+      "task": "In-house AI tools and GPT-based agents help the compliance team with routine work. For enhanced due diligence on higher-risk customers, the AI gathers the relevant information and writes a draft summary for a reviewer to approve. The tools also summarise and document screening alerts, structure and check suspicious activity reports, format customer due diligence files, draft product risk assessments from technical documents, and scan for new rules across countries.",
+      "checker": "Compliance reviewers make the final decisions and stay accountable; subject matter experts oversee each tool, with audit trails and performance monitoring.",
+      "data": "Customer due diligence files, screening alerts, case notes, technical product documents and regulatory updates from many countries.",
+      "tool_kind": "Custom-built compliance tools and AI agents (GPT-based)",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Kraken (Payward), a large regulated crypto exchange.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Kraken",
+          "url": "https://blog.kraken.com/compliance/ai-at-kraken-compliance",
+          "title": "AI at Kraken Compliance: automating the routine, elevating the critical, Kraken blog",
+          "quote": "In enhanced due diligence, AI helps compile relevant information and produce draft summaries for reviewer approval, without replacing human judgment.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-02-16",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-38",
+      "title": "AI checks marketing drafts against the lender's own rules before they reach the one compliance reviewer",
+      "kind": "use case",
+      "team": "compliance",
+      "task": "Instead of hiring a second reviewer for financial adverts, the group's financial promotions manager built the group's own standards into an AI review tool as custom rules. Marketers run their drafts through it first, so problems such as a missing representative example, an APR trigger or a misplaced risk warning are caught before the draft is submitted. All seven brands' promotions sit in one review queue with an audit trail of what was approved and why.",
+      "checker": "The financial promotions manager keeps final sign-off on every promotion across all seven brands.",
+      "data": "Draft adverts, social posts, push notifications and TV campaigns, checked against the group's written standards for UK financial promotions.",
+      "tool_kind": "AI marketing compliance review tool with custom rules (Adclear)",
+      "trust_level": "suggests",
+      "result": "Approval time down from about five days to about one (80%); over 70% of promotions approved first time (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Intelligent Lending, UK consumer finance group (Ocean Finance, CredAbility, TotallyMoney, thinkmoney, LUV Cars, binq, Ocean Car Loans).",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Intelligent Lending",
+          "url": "https://www.adclear.ai/case-studies/how-intelligent-lending-took-approvals-from-5-days-to-1-across-seven-brands",
+          "title": "How Intelligent Lending took approvals from 5 days to 1 across seven brands, Adclear",
+          "quote": "When Intelligent Lending was considering a second hire, the group asked its financial promotions manager to explore where AI could help.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-39",
+      "title": "Corporate card firm's AI agents help with disputes, from intake and evidence to a drafted resolution",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "AI agents help Brex's operations team with disputes, taking in the dispute, gathering the evidence, predicting the likely outcome and drafting the resolution. This is part of a wider plan in which AI makes the first attempt at most operations work (cases, approvals, transaction reviews) and people focus on the exceptions.",
+      "checker": "Not stated for disputes. Brex's general rule is that people handle the exceptions the AI can't and use them to retrain it, and senior specialists set the rules the AI works within.",
+      "data": "Dispute claims and the evidence behind them (the page gives no more detail).",
+      "tool_kind": "AI agents on a shared operations platform (Brex builds some AI and buys some; the tool for disputes is not named)",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Brex, US corporate card and spend management company.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Brex",
+          "url": "https://www.brex.com/journal/brex-ai-native-operations",
+          "title": "How we're building AI-native operations at Brex, Brex Journal",
+          "quote": "Intake, evidence gathering, outcome prediction, and resolution drafting all happen more efficiently with agent assistance.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-08-11",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-40",
+      "title": "AI reads loan files and pulls out the figures for loan operations; a person checks anything it is unsure of",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "In loan operations, an AI \"digital worker\" reads each loan file in whatever format it arrives, finds the figures the process needs even when the document labels them differently, and hands them to a robot that keys them into the bank's system. Customer data is anonymised before it reaches the AI. The bank built the reading step once and reuses it for other back-office processes; it now runs 37 digital workers, 30 of them on Claude.",
+      "checker": "Each digital worker has a confidence threshold; anything below it goes to a person before it moves on, and a person reviews the entered output.",
+      "data": "Loan files and other bank documents, plus the bank's core systems.",
+      "tool_kind": "In-house document-reading AI (Claude) with robotic data entry",
+      "trust_level": "acts with approval",
+      "result": "A 6-hour loan operations task now takes 30 minutes at 99% accuracy; 87,000 hours a year saved across 37 digital workers (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "MVB Bank, US bank founded in 1999 that powers payments, card issuing and lending for fintech companies and runs traditional retail and commercial banking.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "MVB Bank",
+          "url": "https://claude.com/customers/mvb-bank",
+          "title": "MVB Bank gives its teams 87,000 hours back with Claude, Anthropic",
+          "quote": "Given a loan file in any digital format, the digital worker finds the information the process needs, even when the document labels it differently.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-41",
+      "title": "AI screens job applications against must-have skills set up front; recruiters decide",
+      "kind": "use case",
+      "team": "people",
+      "task": "For each role, the talent team writes the must-have criteria into its hiring system. The AI then reads every application against those criteria, flags the candidates who meet them and shows exactly why. Recruiters use this to put qualified applicants first, turn down those who meet few or none of the requirements, and review similar profiles in batches.",
+      "checker": "Recruiters review the AI's flags and make the decisions; hiring managers get feedback grounded in the agreed criteria.",
+      "data": "Job applications and CVs, and the role criteria held in the hiring system.",
+      "tool_kind": "AI application review in the hiring system (Ashby)",
+      "trust_level": "suggests",
+      "result": "No result given for the AI review itself; the page's figures (recruiter productivity up 80%, 40% fewer recruiter screens over 18 months) cover the whole hiring overhaul (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Dave, US consumer banking app; its talent team went from 12 to 4 people in 2023.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Dave",
+          "url": "https://www.ashbyhq.com/customers/dave",
+          "title": "How Dave Overcame Market Shifts While Increasing Recruiter Productivity 80% with Ashby, Ashby",
+          "quote": "By defining role-specific criteria directly in Ashby, the integrated AI model analyzes each applicant’s resume against must-have skills, flags qualified candidates, and cites exactly how determinations are made.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-08-25",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-42",
+      "title": "Fintech gives every employee a shared AI workspace with saved prompts and a cost meter on each project",
+      "kind": "governance",
+      "team": "people",
+      "task": "After giving every employee AI with the best models and plenty of usage, and burning $1.5 million in AI costs in one week, the firm built one shared AI workspace for all staff. Everyone starts from the setup the most AI-forward employees had built, prompts and know-how are saved so others can reuse them, colleagues can join each other's sessions, every project shows what it costs as it runs, and limits can be set before they are crossed.",
+      "checker": "Not stated.",
+      "data": "Company knowledge and saved prompts, connected to tools such as Linear, Notion, Google, Slack and Gong.",
+      "tool_kind": "Internal AI workspace with shared prompts, cost meters and spending limits (Glass, built in-house)",
+      "result": "323 employees have made more than 6,500 edits to what it knows; the AI bill fell 30% after moving work onto its model router (firm's figures).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Ramp, US corporate card and finance automation company, about 1,200 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Ramp",
+          "url": "https://ramp.com/blog/introducing-glass",
+          "title": "Introducing Glass: The AI Workspace for Your Whole Company, Ramp",
+          "quote": "A place where everyone got the setup our most AI-forward employees had built for themselves.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-10-13",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-43",
+      "title": "Credit union's small content team writes blogs, emails and ads with an AI tool set to its brand voice",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The content team uses an AI writing tool set up with the credit union's brand voice to draft blog posts (savings guides, business banking, seasonal campaigns, product promotions), plus email, landing page, social and ad copy, and to try many subject lines, headlines and calls to action for testing. It also drafts quotes in the CEO's voice that go to him for approval.",
+      "checker": "Not stated for blogs and ads. CEO quotes drafted by the AI go to the CEO for review before use.",
+      "data": "The credit union's brand voice, set up in the tool, and topics for its members.",
+      "tool_kind": "AI marketing writing tool with brand voice settings (Jasper)",
+      "trust_level": "drafts",
+      "result": "Organic web traffic up 9x, time to write a blog down 93% and four times as many blogs a month (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Webster First Federal Credit Union, a community credit union in western Massachusetts with $1.4 billion in assets and 90,000 members.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Webster First Federal Credit Union",
+          "url": "https://www.jasper.ai/case-studies/webster-first-federal-credit-union",
+          "title": "How Webster First Federal Credit Union Achieved 9x Traffic Growth with Jasper, Jasper",
+          "quote": "Now I can have an entire blog written in a day.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-45",
+      "title": "Personal finance app's marketers build a campaign in a day with AI agents, then send it to legal review",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "AI agents look through customer and campaign data to suggest audiences and campaign ideas, then draft creative concepts and channel-ready content in the brand's style. Marketers refine the content and prepare it for legal and compliance review. Once a campaign is live, the AI decides which approved message each customer gets, through which channel and when, and it generates hundreds of new ad creatives a week for paid channels.",
+      "checker": "Marketers refine the content and keep strategy and approvals; legal and compliance review campaigns before they go out.",
+      "data": "Customer and campaign data in the firm's data warehouse (Snowflake), brand and product information, and past campaign results.",
+      "tool_kind": "AI marketing agents and message decisioning (Hightouch)",
+      "trust_level": "drafts",
+      "result": "Campaign build time down from eight weeks to one day; 8.2% more customers taking their first cash advance and 5.6% more credit builder signups against holdout groups; over 100 new ad creatives a week (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "MoneyLion, a US personal finance app (cash advances, credit building, a marketplace for financial products), part of Gen.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "MoneyLion",
+          "url": "https://hightouch.com/customers/moneylion",
+          "title": "MoneyLion's shift from manual workflows to agentic marketing with Hightouch, Hightouch",
+          "quote": "Marketers refine that content directly and prepare it for legal and compliance review without repeatedly passing work between copywriting, design, and marketing operations.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-46",
+      "title": "Investment platform lets AI pick the message, timing and channel for each investor to win back dormant users",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "Instead of sending the same campaign to a whole segment, the lifecycle marketing team lets an AI system choose the content, timing, creative and channel of each message for every investor, learning from the results. It started with winning back investors who had stopped using the platform. With Hightouch, the team first audited every message and set rules on who can get which message, how often, with which creative and on which days.",
+      "checker": "The lifecycle marketing team sets the goals and the rules the AI must follow and supplies the approved messages.",
+      "data": "Customer data with hundreds of attributes, the approved message and creative library, and campaign results.",
+      "tool_kind": "AI message decisioning for marketing (Hightouch AI Decisioning)",
+      "trust_level": "acts alone",
+      "result": "In the win-back pilot, 4x the amount invested compared with standard campaigns using the same content, on roughly the same number of orders (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Fundrise, a US real estate and private-market investment platform with over 400,000 investors.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Fundrise",
+          "url": "https://hightouch.com/customers/fundrise",
+          "title": "Fundrise scales 1:1 personalization with AI agents to drive investment growth, Hightouch",
+          "quote": "Compared to standard marketing campaigns using the same content, AI Decisioning delivered a 4x higher amount invested on roughly the same number of orders placed.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-47",
+      "title": "AI agent follows up auto-loan leads after hours and books them onto loan officers' calendars",
+      "kind": "use case",
+      "team": "sales-and-partnerships",
+      "task": "An AI agent contacts early-stage auto-loan prospects after hours, answers their questions and warms them up. It reads each borrower's website activity, lead status and past conversations to tailor its messages and spot strong interest. When a member replies, it updates the lead record and books time on a loan officer's calendar, with notes the officer can act on.",
+      "checker": "Loan officers take over at the booked conversation. The page does not say who reviews the agent's messages.",
+      "data": "Lead records, the borrower's website activity and past conversations, held in the credit union's customer system.",
+      "tool_kind": "AI sales follow-up agent in the customer system (Salesforce Agentforce Financial Services)",
+      "trust_level": "acts alone",
+      "result": "No figure for the lending agent; a program lead says loan staff spend less time on cold outreach (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "BCU (Baxter Credit Union), US member-owned credit union with over $6 billion in assets and more than 360,000 members.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "BCU",
+          "url": "https://www.salesforce.com/customer-stories/bcu/",
+          "title": "BCU delivers human-centered service on demand with Agentforce, Salesforce",
+          "quote": "BCU built a lead-nurture agent designed to engage auto-loan prospects after hours, answer their questions, and warm them up for a meaningful human conversation.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-48",
+      "title": "Corporate sales team uses a custom AI assistant to research client firms before meetings",
+      "kind": "use case",
+      "team": "sales-and-partnerships",
+      "task": "Corporate sales staff use a custom AI assistant built for company research to analyse a client firm, find its business problems and judge where the firm's services could help, before a sales meeting. The output feeds their proposals.",
+      "checker": "The sales staff use the research to write their own proposals; no separate review is described.",
+      "data": "Information about the client company (the page does not say where it comes from).",
+      "tool_kind": "Custom AI assistant for company research (a custom GPT in ChatGPT Enterprise)",
+      "trust_level": "suggests",
+      "result": "No figure for this use; the firm says it surfaced problems its own staff had missed and improved proposal quality (vendor story).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Credit Saison, Japanese credit card and financing company with about 3,700 employees in Japan.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Credit Saison",
+          "url": "https://openai.com/index/credit-saison/",
+          "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot, OpenAI",
+          "quote": "Corporate sales teams use a custom GPT for company research to analyze customers. It helps them identify business challenges and assess where Credit Saison’s services could help.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-49",
+      "title": "AI assistant answers staff questions from the credit union's own procedures; new hires check it before asking",
+      "kind": "use case",
+      "team": "people",
+      "task": "An AI assistant answers employees' how-to and policy questions from the credit union's own procedures and documents, which had been scattered across shared drives and emails. Staff are asked to check it before asking in the team chat, and new hires use it to find answers themselves. The tool also flags duplicate or contradicting documents, and the team used a year of staff questions to find gaps in its documentation.",
+      "checker": "Subject matter experts in each department cleaned up and own the documents it answers from; access is limited by role.",
+      "data": "Internal procedures, policies and how-to documents, gathered from shared drives into one knowledge base.",
+      "tool_kind": "AI staff knowledge assistant (Posh Knowledge Assistant)",
+      "trust_level": "suggests",
+      "result": "By January 2026, five months after the August 2025 rollout: more than 10,000 questions asked and 150 to 170 employees using it regularly; one manager says new hires ask fewer simple procedural questions (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "PFCU Credit Union, US credit union; rolled the assistant out to every department in August 2025.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "PFCU Credit Union",
+          "url": "https://www.posh.ai/client-stories/client-story-pfcu-credit-union",
+          "title": "Client Story: PFCU Credit Union, Posh AI",
+          "quote": "It has cut down on a lot of the procedural and simple questions they ask, and I think it really helped them feel confident, they like finding answers themselves.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-02",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-50",
+      "title": "AI tool rolled out company-wide only after a cross-department pilot beat set targets",
+      "kind": "governance",
+      "team": "people",
+      "task": "Before giving every employee an AI assistant, the company ran a pilot of 315 people for a little over a month (late June to early August 2025), drawn from every department and including every executive, against set targets for time saved and return. An internal AI team shared wins and failures in a dedicated chat channel, OpenAI ran hands-on workshops for beginners, and leaders were asked to use the tool themselves. The pilot beat its targets and the company-wide rollout was approved a month later.",
+      "checker": "The company's AI centre of excellence leads adoption; executives approved the rollout on the pilot results.",
+      "data": "Pilot results and a survey of pilot participants.",
+      "tool_kind": "General AI assistant for all staff (ChatGPT Enterprise)",
+      "result": "Pilot reported 954% return and 14 hours saved per person per month, against targets of 500% and 7.5 hours; rolled out to all employees in September 2025 (firm-reported, vendor story).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Credit Saison, Japanese credit card and financing company with about 3,700 employees in Japan.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Credit Saison",
+          "url": "https://openai.com/index/credit-saison/",
+          "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot, OpenAI",
+          "quote": "A pilot had exceeded its targets for time savings, giving the company the confidence to approve a companywide rollout just one month after the pilot ended.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-51",
+      "title": "Payments firm's AI runs the month-end variance analysis, actuals against budget by vendor and division",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "In Airwallex's own accounting team, AI compares actual spending with budget by vendor and by division as part of closing the books each month. This works because every cost in the books is tagged to a vendor and linked to a budget line.",
+      "checker": "Not stated for the variance analysis. The Group Financial Controller says a central steering committee sets documentation standards for every AI tool the finance team launches.",
+      "data": "The firm's own books (Oracle accounting system), with each expense, accrual and cost tagged to a vendor and a budget line.",
+      "tool_kind": "AI on the firm's own finance data (tool not named)",
+      "trust_level": "acts alone",
+      "result": "The team used to take 10 days to close the books and is moving towards closing on day zero (the firm's own figure, for the whole close, not this step alone).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Airwallex, global payments and business accounts company; the post gives annual recurring revenue of US$1.3 billion.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Airwallex",
+          "url": "https://www.airwallex.com/global/blog/controllership-scaling-ai",
+          "title": "Towards a zero-day close: How Controllership scaled AI without losing control, Airwallex blog",
+          "quote": "Now, AI can autonomously execute sophisticated variance analysis, comparing actuals to budget by vendor and by division, driving efficiency and deeper analysis in our close processes.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-10-02",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-52",
+      "title": "Payments firm's finance team uses AI to reconcile millions of monthly transactions and close faster",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "Finix's finance team uses AI to reconcile its large monthly transaction data, check invoice accuracy and speed up the month-end close. The team also uses AI tools to help write formulas and database queries for its financial models.",
+      "checker": "Not stated.",
+      "data": "The firm's own transaction records (millions a month), invoices and finance data.",
+      "tool_kind": "AI tools alongside Python and SQL (products not named)",
+      "trust_level": "drafts",
+      "result": "No measured figure for Finix; the Head of Finance says in general that small, focused AI uses can raise productivity by 5 to 20%.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Finix, US payments infrastructure company for businesses and software platforms.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Finix",
+          "url": "https://finix.com/resources/blogs/from-cost-center-to-value-driver-emanuel-pleitez-finix-ai-finance-shift",
+          "title": "From Cost Center to Value Driver: How Emanuel Pleitez and Finix Are Harnessing AI to Transform Finance, Finix blog",
+          "quote": "AI reconciles large datasets quickly, ensuring invoice accuracy and enabling faster financial close.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-10-30",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Finix",
+          "url": "https://finix.com/resources/blogs/from-cost-center-to-value-driver-emanuel-pleitez-finix-ai-finance-shift",
+          "title": "From Cost Center to Value Driver: How Emanuel Pleitez and Finix Are Harnessing AI to Transform Finance, Finix blog",
+          "quote": "AI speeds up the process, reduces errors, and shortens month-end close cycles.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-10-30",
+          "vendor_claim": false
+        }
+      ]
+    }
+  ]
+}

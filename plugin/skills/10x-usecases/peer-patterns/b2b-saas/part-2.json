@@ -12,7 +12,7 @@
     "people": "People",
     "it-and-security": "IT and security"
   },
-  "library_version": "118",
+  "library_version": "298",
   "count": 68,
   "part": 2,
   "parts": 3,
@@ -452,7 +452,7 @@
       "trust_level": "suggests",
       "result": "Application screening time cut by 50% (as reported by the vendor).",
       "size_band": "300+",
-      "sells_to": "unknown",
+      "sells_to": "small",
       "sells_by": "sales-team",
       "about": "Workleap, people management software for growing small and mid-size firms, 400 employees.",
       "last_checked": "2026-12-18",

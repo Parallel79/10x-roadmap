@@ -1,0 +1,650 @@
+{
+  "industry": "ecommerce-distribution",
+  "name": "E-commerce distributors and online sellers",
+  "teams": {
+    "buying-and-inventory": "Buying and inventory",
+    "warehouse-and-fulfilment": "Warehouse and fulfilment",
+    "customer-support": "Customer support",
+    "marketing-and-content": "Marketing and content",
+    "marketplaces-and-listings": "Marketplaces and listings",
+    "operations-and-finance": "Operations and finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 78,
+  "part": 3,
+  "parts": 3,
+  "count_in_part": 21,
+  "entries": [
+    {
+      "id": "EC-97",
+      "title": "AI works out shorter pick routes in an electrical distributor's warehouse, so new pickers learn in weeks",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "The warehouse software vendor used AI on the routes veteran pickers walked and the set pick paths to build a digital copy of the warehouse, which recalculates the order of picks for the shortest walk. Pickers follow the system's sequence, so new staff no longer need months of shadowing.",
+      "checker": "Not stated. The firm's distribution centre improvement team worked on the project with the vendor.",
+      "data": "Pick routes walked by experienced staff, set pick paths, and performance measures from the warehouse system, across 30,000 items.",
+      "tool_kind": "Warehouse management system with an AI pick-route feature (Tecsys)",
+      "trust_level": "acts alone",
+      "result": "Picks per hour up 30%, walking through the warehouse down 39%, training cut from three to six months of shadowing to as little as two weeks (as reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Werner Electric, US distributor of electrical, automation and industrial network products, with a 200,000 sq ft warehouse holding 30,000 items and next-morning delivery on orders placed before 7 p.m.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Werner Electric",
+          "url": "https://www.automationworld.com/analytics/article/33036360/werner-electric-optimizes-warehouse-with-ai-and-digital-twins",
+          "title": "Werner Electric Optimizes Warehouse with AI and Digital Twins, Automation World",
+          "quote": "Tecsys used artificial intelligence (AI) to understand the warehouse’s processes and challenges for future improvement.",
+          "source_type": "interview or press",
+          "year": 2024,
+          "date": "2024-02-07",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-99",
+      "title": "Beauty brand trains every employee on AI, sets a tool policy, and a council of power users vets new AI tools",
+      "kind": "governance",
+      "team": "people",
+      "task": "The brand runs company-wide AI training on its own learning platform, covering the basics of prompting for each kind of job (for example, \"I'm an accounting person, how can I use this?\"). It has a written AI policy listing which tools staff may or may not use, and a council of power users that looks at new tools before they are rolled out to everyone.",
+      "checker": "The council of power users reviews new tools before they are added to the company's approved set.",
+      "data": "The firm's own learning platform (E.l.f. U), with training built with an outside AI training company (Section AI); the firm's AI policy.",
+      "tool_kind": "Company learning platform with AI training courses (Section AI), an AI tool policy and an internal AI council",
+      "result": "The chief digital officer says everybody at the company is expected to use AI. No figures given.",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "E.l.f. Beauty, US cosmetics and skincare brand sold through its own site and big retailers such as Walmart, Target and Ulta.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "E.l.f. Beauty",
+          "url": "https://www.modernretail.co/technology/e-l-f-beautys-chief-digital-officer-shares-her-strategy-for-the-ai-era/",
+          "title": "E.l.f. Beauty's chief digital officer shares her strategy for the AI era, Modern Retail",
+          "quote": "We have also launched an AI policy — tools that you can or cannot use. Then, we have these power people; we have a council that comes up with new tools.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-03-30",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-101",
+      "title": "Women's health brand gives support agents AI answers from its training notes and how-to guides inside Slack",
+      "kind": "use case",
+      "team": "people",
+      "task": "AI answers support agents' questions in their team Slack channels, drawing on the brand's checked training material, how-to guides, product launch notes and product FAQs, so agents get answers without asking a colleague. The training and quality manager also uses it to summarise and tidy written content. The brand later added its marketing team and fulfilment centre's how-to guides.",
+      "checker": "Not stated. Content in the knowledge base is verified by the team before the AI draws on it.",
+      "data": "The brand's knowledge base (training resources, how-to guides, company updates, product FAQs) and selected Slack channels.",
+      "tool_kind": "Company knowledge base with AI answers in Slack (Guru)",
+      "trust_level": "suggests",
+      "result": "86% of staff use it, with a 91% trust score; fewer repeat questions in Slack and fewer escalations (vendor figures).",
+      "size_band": "100-300",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Bonafide Health, US maker of hormone-free women's health products, about 150 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Bonafide Health",
+          "url": "https://www.getguru.com/customers/bonafide-faster-cx-answers",
+          "title": "How Bonafide Health delivers faster CX answers in Slack with Guru, Guru",
+          "quote": "The transition to AI-generated Answers has been a huge help in keeping up with our rapidly growing organization.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-10-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-102",
+      "title": "Soap brand's AI support agent ends the summer hiring and winter layoff cycle; the team stays at five",
+      "kind": "use case",
+      "team": "people",
+      "task": "An AI agent answers routine customer questions (order status, product, policy) and hands sensitive or complex cases to a person. Because it takes about half of all conversations, the brand no longer hires extra support staff each summer and lets them go each winter; the same five-person team covers every channel.",
+      "checker": "Support agents take over the cases the AI hands off; the source does not describe a review of the AI's replies.",
+      "data": "The brand's help centre articles, product and ingredient information, and order data in the online store and help desk.",
+      "tool_kind": "AI support agent in the help desk (Gorgias AI Agent)",
+      "trust_level": "acts alone",
+      "result": "Headcount stayed at five while ticket volume grew about a third; nearly half of conversations automated two years on; about $100,000 a year saved on software (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Dr. Bronner's, US family-owned maker of organic soap and other personal care products; customer support team of five.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Dr. Bronner's",
+          "url": "https://www.gorgias.com/customers/dr-bronners",
+          "title": "Dr. Bronner's customer story, Gorgias",
+          "quote": "We don't have to do that crazy swing of hiring in July and letting them go in February",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-104",
+      "title": "AI-powered sales tax tool tracks where the brand owes tax and handles registrations and filings",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "A sales tax tool connected to the brand's online stores watches where sales cross each state's threshold, and handles state registrations and sales tax filings in every state where the brand sells. Before this, the accounting manager filed each state by hand.",
+      "checker": "Not stated. The accounting manager uses the tool day to day.",
+      "data": "Orders from the brand's online stores (Shopify and WooCommerce).",
+      "tool_kind": "AI-powered sales tax tool (Kintsugi)",
+      "trust_level": "acts alone",
+      "result": "Tax filing twice as fast; 5 to 10 hours saved a month across the finance team (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Nowadays, US ecommerce brand selling THC-infused drinks across many states.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Nowadays",
+          "url": "https://trykintsugi.com/customers/nowadays",
+          "title": "Nowadays Doubles Sales Tax Filing Speed with Kintsugi, Kintsugi",
+          "quote": "The platform's AI-powered features make sales tax compliance a breeze.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-105",
+      "title": "AI builds and sends the replies to card chargebacks; one payments specialist oversees it",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "When a customer disputes a card payment, an AI tool writes the dispute reply, gathers and sends the evidence, and tracks each case and the win rate. The firm added its own shipping and order data so the tool can build stronger cases. It replaced a manual process run in spreadsheets.",
+      "checker": "A payments specialist is the only person who now spends time on chargebacks; the source does not say he checks each reply.",
+      "data": "Payment provider dispute records, plus the firm's own order and shipping data.",
+      "tool_kind": "AI chargeback dispute service (Justt)",
+      "trust_level": "acts alone",
+      "result": "Chargeback win rate rose from an estimated 8 to 10% to 37%; work that took three full-time people in the US at peak is now handled by one specialist (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Marley Spoon, global meal kit subscription company delivering ingredients and recipes to homes in the US, Australia and other regions.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Marley Spoon",
+          "url": "https://justt.ai/case-studies/marley-spoon-win-rate-improvement/",
+          "title": "How Marley Spoon Boosted Its Chargeback Win Rate and Cut Resolution Time to Minutes with Justt, Justt",
+          "quote": "Marley Spoon chose Justt—an AI-powered platform that automates chargeback disputes and continually learns from results.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-04-24",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-106",
+      "title": "Distributor uses an AI cash forecasting tool to build a 52-week rolling cash forecast from its bank data",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "A cash forecasting tool pulls in data from all 42 of the firm's bank accounts on its own and builds a rolling 52-week forecast of cash coming in and going out, replacing spreadsheet forecasts and manual bank reconciliations that analysts did by hand.",
+      "checker": "Not stated. The treasury team uses the forecast to plan borrowing and investments.",
+      "data": "Bank data from 42 accounts, plus data from accounts receivable, accounts payable and payroll.",
+      "tool_kind": "AI cash forecasting tool (HighRadius)",
+      "trust_level": "drafts",
+      "result": "97% productivity gain in forecasting; 95% forecast accuracy; bank data from 42 accounts brought in with no manual work. Analysts had spent 60 hours a week on manual forecasting and reconciliation (vendor-reported).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Bishop Lifting, Texas-based fabricator and distributor of lifting and rigging supplies with over 40 branches; revenue over $135.8 million and over 1,050 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Bishop Lifting",
+          "url": "https://www.highradius.com/resources/case-studies/bishop-lifting/",
+          "title": "Bishop Lifting, 95% accurate cash forecasting, HighRadius case study",
+          "quote": "By implementing a comprehensive suite of AI and machine learning tools across our finance operations from AR to AP we have put our entire accounting tech stack on the cutting edge.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-10-09",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-107",
+      "title": "Tire distributor's accountants use an AI assistant in Excel to reconcile bank and card statements at month-end",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "The accounting team uses an AI assistant inside Excel to reconcile credit card transactions and bank statements each month. Next, the firm plans to use it for supplier statements and cash reconciliation.",
+      "checker": "The accounting staff who run the reconciliations (an assistant finance operations manager runs the bank reconciliations).",
+      "data": "Credit card transactions and bank statements, worked on in Excel alongside the firm's accounting system (Dynamics 365 Finance).",
+      "tool_kind": "AI assistant for finance in Excel (Microsoft 365 Copilot for Finance)",
+      "trust_level": "drafts",
+      "result": "More than 30 hours a month saved for the accounting team; bank reconciliations take 80% less time; set up in four weeks (vendor-reported, with a staff quote).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "U.S. AutoForce, tire and parts distribution division of U.S. Venture, a Wisconsin-based distributor with more than 5,500 employees in 70 hubs, warehouses and offices.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "U.S. AutoForce (U.S. Venture)",
+          "url": "https://www.microsoft.com/en/customers/story/20600-us-venture-microsoft-365-copilot-for-finance",
+          "title": "U.S. Venture gains efficiencies and insights with Dynamics 365 and Microsoft 365 Copilot for Finance, Microsoft customer story",
+          "quote": "I've been running Copilot for our US Bank reconciliations for three months and it's cutting 80% off the time I used to spend on them.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-01-28",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-109",
+      "title": "AI suggests email subject lines and builds customer groups from a plain-language request for an online seafood shop",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The email tool's AI suggests subject lines based on what has worked in past emails, and turns a written description into a first draft of a customer group (for example, people who bought a certain fish) that the team then finishes. This lets the shop send targeted emails the same day a catch comes in.",
+      "checker": "The product manager picks the subject lines and finishes each customer group the AI starts.",
+      "data": "Past email results and customer purchase and engagement history in the email tool.",
+      "tool_kind": "Email marketing tool with built-in AI (Klaviyo Subject Line AI and Segments AI)",
+      "trust_level": "drafts",
+      "result": "82% of the year's email-attributed revenue came from emails that used at least one AI feature (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Svenfish, fresh seafood shop in New England, mainly online with one physical store; describes itself as a small business.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Svenfish",
+          "url": "https://www.klaviyo.com/customers/case-studies/svenfish",
+          "title": "Svenfish drives 70% of ecommerce revenue with Klaviyo email + AI, Klaviyo",
+          "quote": "I love how Subject Line AI helps us analyze what subject lines have worked in the past, and gives us concise inspiration",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-110",
+      "title": "AI cleans up product photo backgrounds for a resale shop whose staff shoot in three cities",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "Staff photograph each second-hand item as before; the AI then removes the background, puts the item on a plain white background, and crops and positions it, so photos from every city look the same before they go on the website.",
+      "checker": "Not stated. Staff still inspect each item and photograph its flaws; the edited photos are uploaded to the site.",
+      "data": "Item photos taken by staff in Denver, Philadelphia and New York.",
+      "tool_kind": "Automatic photo editing connected to the shop's systems (Photoroom background removal)",
+      "trust_level": "acts alone",
+      "result": "23% higher conversion rate and faster listing (vendor-reported; the page says A/B tests showed more clicks and sales for the edited photos).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "GoodBuy Gear, US online resale shop for second-hand children's gear, 42,000+ products across 2,600 brands; up to 25 staff photograph items on a given day.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "GoodBuy Gear",
+          "url": "https://www.photoroom.com/customer-stories/goodbuygear",
+          "title": "How GoodBuy Gear increased conversions by 23% with consistent product photos, Photoroom",
+          "quote": "It automated the background editing, making every photo consistent.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-17",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-111",
+      "title": "AI writes and tests many versions of a soap brand's text messages; one copywriter covers everything else",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The text-message tool's AI writes many versions of each automated message in the brand's voice and keeps testing them against each other, keeping the ones that sell best. It also comes up with ideas to test, such as mentioning the brand character's dog.",
+      "checker": "Not stated for each message. The brand and the vendor built a model of the brand's voice, and the tool lets a team review sample messages before any are sent.",
+      "data": "The brand's voice description and character persona, and past text message results.",
+      "tool_kind": "Text message marketing tool with AI that writes and tests messages (Postscript Infinity Testing)",
+      "trust_level": "acts alone",
+      "result": "11% more revenue from the abandoned cart text messages than a control group, during the tool's beta (vendor-reported, as of July 2024).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Dr. Squatch, US men's natural soap and personal care brand selling online; described on the page as a 9-figure brand with a single copywriter.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Dr. Squatch",
+          "url": "https://postscript.io/case-study-drsquatch",
+          "title": "How Dr. Squatch Uses Postscript AI to Drive a Double-Digits Revenue Lift, Postscript",
+          "quote": "combines predictive analytics and generative AI technology to generate and test thousands of on-brand message variants that evolve over time",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-112",
+      "title": "Bedding brand uses AI for campaign images and copy, with a playbook for when not to",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The brand gradually uses AI tools to make images and write copy for its marketing campaigns, following its own playbook on when AI-made creative makes sense and when it does not.",
+      "checker": "Not stated. The chief creative officer leads the brand's use of AI in marketing.",
+      "data": "The brand's products and campaign briefs.",
+      "tool_kind": "AI image and writing tools (not named)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Boll & Branch, premium bedding, bath and home brand selling mainly through its own website and stores.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Boll & Branch",
+          "url": "https://www.modernretail.co/operations/where-boll-branch-draws-the-line-on-ai-generated-advertising/",
+          "title": "Where Boll & Branch draws the line on AI-generated advertising, Modern Retail",
+          "quote": "The brand has been gradually using AI tools to create imagery and campaign copy for its marketing channels.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-09-12",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-113",
+      "title": "Founder of a home decor brand turns product photos into short Instagram video ads with AI instead of yearly shoots",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The founder uploads existing product photos, has AI place the products in seasonal room scenes from a short prompt, and turns them into 5 to 10 second video ads for Instagram. She makes two or three videos in 15 to 20 minutes.",
+      "checker": "Not stated. The founder writes and adjusts the prompts herself.",
+      "data": "The brand's existing product photos.",
+      "tool_kind": "AI product photo and video ad maker (Photoroom Product Staging and Video Ad Maker)",
+      "trust_level": "drafts",
+      "result": "Video ads reach 60% non-followers, up from 20%; one video led to a $700 order against a usual $300 to $400 (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "sales-team",
+      "about": "Hej Home Decor, London-based home decor brand (candles, trays, tabletop items) selling mainly to the Indian market; the founder runs it mostly on her own.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Hej Home Decor",
+          "url": "https://www.photoroom.com/customer-stories/hej-home-decor",
+          "title": "How Hej Home Decor landed a $700 order with an AI video ad maker, Photoroom",
+          "quote": "Hej Home Decor, a London-based home decor brand, uses Photoroom’s AI video ad maker to turn product photos into Instagram video ads.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-24",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-114",
+      "title": "AI reads customers' PDF purchase orders from email, checks prices and enters clean orders; unclear ones go to a person",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "AI reads the purchase orders customers send as PDF attachments by email, pulls out the order lines, checks them against customer pricing, product list and terms, and enters the order in the firm's order system on its own. Orders it is less sure about are flagged with a note explaining why and sent for a person to review.",
+      "checker": "Customer service staff review the orders the AI flags as low confidence. High-confidence orders go straight in without anyone reviewing them first.",
+      "data": "Customer purchase orders arriving by email (PDFs in many layouts), customer-specific pricing and terms, the product list, and the firm's order system (IBM AS/400).",
+      "tool_kind": "AI order intake built on a large language model, linked to the order system (no vendor named)",
+      "trust_level": "acts alone",
+      "result": "Processing time per order fell from about 8 minutes to under 60 seconds; about 99% of structured orders go straight through; about 267 hours a month freed, worth $95,000 to $110,000 a year (firm's figures). About 2,000 PDF and email orders a month.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "ACR (AmerCareRoyal), Pennsylvania-based distributor of packaging and food preparation products to foodservice, healthcare, hospitality and industrial customers across North America; founded 2016, grown by acquisitions.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "ACR (AmerCareRoyal)",
+          "url": "https://machalliance.org/case-studies/acr-amercareroyal-from-8-minutes-to-60-seconds-with-autonomous-b2b-order-processing",
+          "title": "ACR (AmerCareRoyal): From 8 Minutes to 60 Seconds with Autonomous B2B Order Processing, MACH Alliance",
+          "quote": "An intelligent document extraction layer, powered by an LLM, parses PDF purchase orders, normalises fields, and detects anomalies.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-05-15",
+          "vendor_claim": false
+        },
+        {
+          "firm": "ACR (AmerCareRoyal)",
+          "url": "https://machalliance.org/case-studies/acr-amercareroyal-from-8-minutes-to-60-seconds-with-autonomous-b2b-order-processing",
+          "title": "ACR (AmerCareRoyal): From 8 Minutes to 60 Seconds with Autonomous B2B Order Processing, MACH Alliance",
+          "quote": "High-confidence orders proceed straight through, while low-confidence orders are flagged with contextual annotations explaining why",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-05-15",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-115",
+      "title": "Family meat distributor's AI turns restaurant orders from email and voicemail into sales orders",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "AI reads the orders restaurants and caterers send by email, voicemail and an ordering app, works out which of the firm's 1,300+ products they mean from each customer's past orders (for example \"15 pounds of sirloin\"), and turns them into sales orders ready for the warehouse.",
+      "checker": "Not stated.",
+      "data": "Customer orders by email, voicemail and the ordering app; each customer's order history; the firm's product list.",
+      "tool_kind": "AI order entry tool for food distributors (Choco OrderAgent)",
+      "trust_level": "drafts",
+      "result": "Order entry time cut from 3 hours to under 1 hour a day; estimated $22,000 a year in labour saved (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "North West Meat Company, family-run Chicago meat distributor founded in 1956, serving restaurants and caterers from its West Loop warehouse.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "North West Meat Company",
+          "url": "https://choco.com/us/stories/case-studies/north-west-meat-company-saving-hours-daily-with-ai",
+          "title": "North West Meat Company: Saving Hours Daily with Choco's AI, Choco",
+          "quote": "OrderAgent uses AI and machine learning to read and interpret orders from any channel, including email, voicemail, and the Choco app",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-10-26",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-117",
+      "title": "Food distributor's AI takes over order entry so sales reps stop keying orders and spend the time with customers",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "AI enters customers' bulk orders that sales reps used to key in by hand before the daily cut-off, for about 300 customers, and holds orders when the firm's own systems are down.",
+      "checker": "Not stated.",
+      "data": "Customer orders that reached the reps, the product list and customer prices.",
+      "tool_kind": "AI order entry tool for food distributors (Choco OrderAgent)",
+      "trust_level": "drafts",
+      "result": "70% less order entry time, 95% AI accuracy, orders for 300 customers handled by AI; reps save at least two hours a day (vendor story, owner's words).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "sales-team",
+      "about": "Colony Foods, family-run Massachusetts food distributor founded in 1988; \"over 100 employees and 25 trucks on the road\".",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Colony Foods",
+          "url": "https://choco.com/us/stories/case-studies/colony-foods",
+          "title": "Colony Foods: Reps Can Now Focus On Relationships, Choco",
+          "quote": "At its core, Choco’s OrderAgent has eliminated hours of manual order input each day",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-05-19",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Colony Foods",
+          "url": "https://choco.com/us/stories/case-studies/colony-foods",
+          "title": "Colony Foods: Reps Can Now Focus On Relationships, Choco",
+          "quote": "We now have the most accurate, diligent, lightning-speed agent at our disposal, allowing the team to focus on what they're great at.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-05-19",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-119",
+      "title": "AI runs a pizza oven brand's Amazon ads with an eye on total sales, not just ad sales",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "An AI advertising tool sets the brand's Amazon ad bids by looking at total sales, paid and organic together, across all its Amazon accounts and countries, instead of tuning one lever at a time.",
+      "checker": "Not stated.",
+      "data": "Amazon ad results, organic sales and keyword data from the brand's seller accounts.",
+      "tool_kind": "AI ad management tool for marketplaces (Teikametrics ARI Platform)",
+      "trust_level": "acts alone",
+      "result": "Roughly twice the sales for every ad dollar; ad spend as a share of total sales fell from 11.4% to 5.7%; Prime Day sales up 20.8% on 30% less ad spend (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Gozney, maker of outdoor pizza ovens, selling on Amazon across several accounts and marketplaces.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Gozney",
+          "url": "https://www.teikametrics.com/stories/how-gozney-increased-prime-day-sales-while-cutting-ad-spend-30-percent/",
+          "title": "How Gozney Increased Prime Day Sales 20.8% While Cutting Ad Spend 30%, Teikametrics",
+          "quote": "the ARI Platform optimizes our Amazon business holistically rather than one lever at a time. It looks at total sales, organic and paid together, across all of our accounts and marketplaces.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-02",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-120",
+      "title": "Japanese trading company lets AI set Amazon ad bids, budgets and keywords",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "An AI feature in the firm's marketplace ad tool changes bids and daily budgets and adds or pauses keywords on its Amazon search ads, by product group, replacing manual bid and budget changes through the day.",
+      "checker": "Not stated.",
+      "data": "Amazon search ad results, campaign budgets and keyword performance.",
+      "tool_kind": "Marketplace ad management tool with AI bidding (Pacvue Campaign AI)",
+      "trust_level": "acts alone",
+      "result": "2.4 times the ad-driven sales with 5% less ad spend, May to July 2026 against the same months in 2025; the AI feature alone saved an estimated 30 hours (vendor-reported).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Yamazen Corporation, Japanese trading company for industrial equipment and consumer products; 3,309 staff (group, March 2026).",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Yamazen",
+          "url": "https://pacvue.com/customerstories/yamazen-drives-2-4x-sales-growth-and-cuts-cpc-with-pacvue-advertising/",
+          "title": "Yamazen Drives 2.4x Sales Growth and Cuts CPC with Pacvue Advertising, Pacvue",
+          "quote": "Campaign AI: Tag-level automation of bidding, daily budget adjustments, and keyword addition/pausing, unlocking fine-tuned optimization impossible to do by hand",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-121",
+      "title": "AI reprices a home storage brand's best-selling Amazon product around the clock",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "An AI repricing tool watches competitors and demand and changes the price of the brand's main Amazon product in real time, keeping margin in view, replacing manual price updates.",
+      "checker": "Not stated.",
+      "data": "Competitor prices, demand signals and the product's sales and margin on Amazon.",
+      "tool_kind": "AI repricing tool for Amazon (Flashpricer)",
+      "trust_level": "acts alone",
+      "result": "Over 90 days: revenue up from $21,689 to $92,958, profit up 260%, units sold up 343%, average price down about 3% (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "PerfectCurve, consumer brand of home organisation products (such as a cap rack) sold on Amazon.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "PerfectCurve",
+          "url": "https://www.flashpricer.com/case-study-private-label-brand",
+          "title": "PerfectCurve Grows Profit With Private Label Repricing, Flashpricer",
+          "quote": "PerfectCurve reversed declining Amazon sales with Flashpricer’s AI repricer, boosting profit 260%, revenue 329%, and units sold 343% in just 90 days.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-12-01",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-122",
+      "title": "Marketplace seller scores every listing with AI and uses it to improve titles, images and keywords",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "The firm built its own listing quality score that uses AI to rate each marketplace listing on how relevant it is, its advertising potential and its likely conversion. It also uses AI to improve listings, including which images to use, title length and keywords.",
+      "checker": "Not stated.",
+      "data": "The firm's marketplace listings (titles, images, keywords).",
+      "tool_kind": "In-house AI listing scoring tool",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Spreetail, e-commerce accelerator based in Lincoln, Nebraska, that sells brands' heavy and bulky products on Amazon, Walmart, Target and other marketplaces; 12 fulfilment centres.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Spreetail",
+          "url": "https://www.modernretail.co/marketing/how-amazon-sellers-are-rewriting-their-marketing-plans-amid-tariffs-rising-platform-fees/",
+          "title": "How Amazon sellers are rewriting their marketing plans amid tariffs, rising platform fees, Modern Retail",
+          "quote": "Spreetail has also been using AI to optimize listings, including image selection, title length and keyword integration.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-04-08",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Spreetail",
+          "url": "https://www.channelengine.com/en/blog/success-story-spreetail",
+          "title": "How Spreetail launched nearly 10,000 SKUs in record time, ChannelEngine",
+          "quote": "AI is already deeply embedded in how we run our business.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-123",
+      "title": "Homeware supplier has AI draft product copy, translations and image text for nine Amazon marketplaces; staff review it",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "AI writes first-draft product copy, translations and image alt text for the firm's catalogue, and each piece goes through a set workflow to a person for review before it is published to Amazon and other channels.",
+      "checker": "Staff review every AI draft in the workflow before publishing.",
+      "data": "The firm's central product catalogue (over 6,500 products and 20,000 variants in seven languages).",
+      "tool_kind": "Product information system with AI writing features (Salsify Intelligence Suite)",
+      "trust_level": "drafts",
+      "result": "An estimated 9,000 working hours a year saved (about £200,000), an 11% rise in Amazon conversion and about £2.2 million in extra Amazon sales (vendor-reported, from AI plus wider workflow automation).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Ultimate Products, UK consumer goods (homeware) supplier selling to retailers in nine countries and on Amazon marketplaces across Europe.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Ultimate Products",
+          "url": "https://www.salsify.com/resources/case-study/ultimate-products-boosts-productivity-amazon-sales-with-salsify-intelligence-suite",
+          "title": "Ultimate Products Saves 9,000 Hours and Drives £2.2M in Amazon Sales With Salsify Intelligence Suite, Salsify",
+          "quote": "We went from manually translating and tweaking copy to having alt text, first-draft product copy, and translations generated automatically and routed directly through Salsify workflows for human review.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-03",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

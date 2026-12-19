@@ -8,7 +8,7 @@
     "marketing": "Marketing",
     "meetings": "Meetings"
   },
-  "library_version": "118",
+  "library_version": "298",
   "count": 67,
   "part": 3,
   "parts": 3,
@@ -131,7 +131,7 @@
       "trust_level": "suggests",
       "result": "No manual resume review for the bottom 80% of applicants (vendor-reported).",
       "size_band": "20-100",
-      "sells_to": "unknown",
+      "sells_to": "enterprise",
       "sells_by": "mix",
       "about": "CacheFly, content delivery network, roughly 30 team members, fully remote.",
       "last_checked": "2026-12-18",

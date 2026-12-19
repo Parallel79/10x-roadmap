@@ -10,11 +10,11 @@
     "operations-and-finance": "Operations and finance",
     "people": "People"
   },
-  "library_version": "118",
-  "count": 51,
+  "library_version": "298",
+  "count": 78,
   "part": 2,
-  "parts": 2,
-  "count_in_part": 18,
+  "parts": 3,
+  "count_in_part": 24,
   "entries": [
     {
       "id": "EC-54",
@@ -101,6 +101,8 @@
           "title": "Alltricks customer story, Akeneo",
           "quote": "Akeneo Supplier Data Manager saves us time by automatically categorizing and enriching product details.",
           "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-02-14",
           "vendor_claim": true
         },
         {
@@ -566,6 +568,198 @@
           "year": 2025,
           "date": "2025-10-28",
           "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-89",
+      "title": "AI agent spots delivery problems and suggests the fix; staff approve anything that touches money or customers",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "The shipping tool's AI agent spots shipments that run into problems, pulls together the order details and recommends what to do. It can carry out the steps that staff would otherwise do across several systems.",
+      "checker": "Staff. Any decision about money or anything the customer sees still needs a person's approval.",
+      "data": "The brand's orders and live carrier tracking, plus the vendor's delivery history across many carriers.",
+      "tool_kind": "Delivery tracking tool with an AI agent (AfterShip Intelligence)",
+      "trust_level": "acts with approval",
+      "result": "Problem shipments sorted out more than 58% faster; most common \"where is my order\" tickets down 25% (brand-reported in the vendor's launch).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Dr. Squatch, US men's natural soap and personal care brand selling online.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Dr. Squatch",
+          "url": "https://itbrief.com.au/story/aftership-launches-ai-tool-for-post-purchase-retail",
+          "title": "AfterShip launches AI tool for post-purchase retail, IT Brief Australia",
+          "quote": "Dr. Squatch said it reduced exception resolution time by more than 58% after using AfterShip Agent.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-09-04",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-90",
+      "title": "AI shows the risk and customer history on each return and clears the simple ones; staff handle the rest",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "When a customer asks to return something, the returns tool's AI shows a risk check and the customer's history next to the request, and picks out the returns that are safe to approve without a person looking.",
+      "checker": "The customer service team reviews every return the AI does not clear on its own.",
+      "data": "Return requests, the customer's order and return history, and the vendor's risk signals.",
+      "tool_kind": "Returns tool with an AI agent (AfterShip Intelligence)",
+      "trust_level": "acts alone",
+      "result": "Return reviews about 40% faster (they used to take 5 to 10 minutes); 15% to 20% of returns cleared with no manual review (brand-reported in the vendor's launch).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Naked Wardrobe, US women's fashion brand selling online.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Naked Wardrobe",
+          "url": "https://itbrief.com.au/story/aftership-launches-ai-tool-for-post-purchase-retail",
+          "title": "AfterShip launches AI tool for post-purchase retail, IT Brief Australia",
+          "quote": "AfterShip Intelligence features help us automate the straightforward decisions while giving our team the context they need when a return requires a closer look.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-09-04",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-91",
+      "title": "Weekly AI report lists every shipment that cost too much; the logistics director looks into each one",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "Every Monday a scheduled AI chat reads the past week's shipments from the brand's fulfilment partner and lists every one that cost more than $100. The logistics director checks each one (postcode, order value, how often the customer orders) and takes patterns to the customer care team.",
+      "checker": "The Director of Logistics and Distribution investigates every flagged shipment and decides what to change.",
+      "data": "Live shipment and order data from the brand's fulfilment partner (3PL), plus its rate tables and product weights.",
+      "tool_kind": "General AI assistant connected to the fulfilment partner's data (Claude with ShipBob's connector)",
+      "trust_level": "suggests",
+      "result": "Found remote postcodes and monthly subscribers costing $100 to ship a $30 product; a few weeks later no shipments were over $100. An earlier one-off check caught a $275 oversize charge on a shipment that should cost $20.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Tuft & Paw, premium cat care brand; about 30,000 online orders a month, and since recently also sells through PetSmart, Petco and Chewy.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Tuft & Paw",
+          "url": "https://www.shipbob.com/blog/ai-fulfillment-strategies-from-tuft-paw/",
+          "title": "3 AI Fulfillment Strategies From Tuft & Paw, Built on ShipBob MCP, ShipBob",
+          "quote": "At roughly 30,000 DTC orders a month, one expensive shipment is easy to miss. With ShipBob’s MCP, Tuft & Paw can catch anomalies quickly.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-02",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-93",
+      "title": "Logistics director builds an AI shipping cost calculator so the product team sees cost per unit from box size and weight",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "The logistics director had an AI assistant build a calculator from three months of orders, the fulfilment partner's rate cards and carrier zones. The product team enters a package's size and weight and sees the cost per unit to bring it in by container and ship it to customers. It refreshes every morning.",
+      "checker": "Not stated. The logistics director built it and the product team uses its numbers.",
+      "data": "Recent orders from the fulfilment partner (3PL), its rate cards as PDFs, carrier zone information, and budgeted purchase order and container costs from the firm's business system.",
+      "tool_kind": "General AI assistant connected to the fulfilment partner's data (Claude with ShipBob's connector)",
+      "trust_level": "suggests",
+      "result": "Cost per unit in seconds instead of a scramble across spreadsheets; the team has caught product designs close to the 50-pound surcharge line.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Tuft & Paw, premium cat care brand; about 30,000 online orders a month, and since recently also sells through PetSmart, Petco and Chewy.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Tuft & Paw",
+          "url": "https://www.shipbob.com/blog/ai-fulfillment-strategies-from-tuft-paw/",
+          "title": "3 AI Fulfillment Strategies From Tuft & Paw, Built on ShipBob MCP, ShipBob",
+          "quote": "Ask Claude to build a calculator where your product team enters a package’s dimensions and weight and gets inbound and outbound cost per unit.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-02",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-95",
+      "title": "AI drones count reserve stock every two weeks at a beverage distributor's warehouses; staff fix only the mismatches",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "Self-flying drones with AI and cameras fly the warehouse aisles, scan pallet labels in reserve storage and compare them with the warehouse system, while picking goes on. The warehouse system then creates count tasks for locations with many mismatches, weighted by how many cases are off and their value. This replaced quarterly hand counts.",
+      "checker": "The inventory team reviews each flagged mismatch using the drone's photos, label scans and video before correcting it.",
+      "data": "Pallet positions and labels in reserve storage, and stock records in the warehouse management system (Manhattan Associates).",
+      "tool_kind": "Self-flying inventory drones with AI and cameras, linked to the warehouse system (Corvus One)",
+      "trust_level": "suggests",
+      "result": "Counts went from quarterly to about every two weeks; 60 to 70 hours a week per site moved off manual counting; cases picked per hour up 100 basis points; over 35,000 mismatches found across nine sites (as reported on the vendor's page).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Southern Glazer's Wine & Spirits, the largest US distributor of wine and spirits; more than 40 drones across nine distribution centres.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Southern Glazer's Wine & Spirits",
+          "url": "https://www.corvus-robotics.com/case-study-sgws",
+          "title": "Southern Glazer's Scales Corvus One Across 9 Distribution Centers, Corvus Robotics",
+          "quote": "Corvus One brings Physical AI to beverage distribution, running in GPS-denied warehouse environments with onboard AI and computer vision.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Southern Glazer's Wine & Spirits",
+          "url": "https://www.corvus-robotics.com/pr-sgws",
+          "title": "Press release, Corvus Robotics",
+          "quote": "Over the past 18 months, Southern Glazer's has deployed more than 40 Corvus One autonomous drones across nine distribution centers nationwide",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-24",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-96",
+      "title": "AI drones check every rack location daily at a flooring and tile distributor; the team fixes errors from a desk",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "Self-flying drones with AI and cameras scan pallet positions and rack labels every day and compare them with the warehouse system. They sort most mismatches by type, so the inventory team corrects them from a dashboard instead of walking the racks, and the data shows why stock goes missing. This replaced multi-week hand counts by two to four staff per site.",
+      "checker": "The inventory team reviews and corrects the flagged mismatches; staff say about 30 to 40 percent of errors are flagged with certainty and need no checking.",
+      "data": "Pallet positions and rack labels in the warehouse, and stock records in the warehouse management system.",
+      "tool_kind": "Self-flying inventory drones with AI and cameras, linked to the warehouse system (Corvus One)",
+      "trust_level": "suggests",
+      "result": "At its Orange, California site: stock accuracy from about 80% to 99%, counting 20 times faster, about $1.25M of stock recovered, about $110,000 a year of labour moved to picking and restocking (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "MSI Surfaces, US national distributor of flooring, wall tile, countertops and other surfaces, with distribution centres across eight states.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "MSI Surfaces",
+          "url": "https://www.corvus-robotics.com/case-study-msi",
+          "title": "MSI Surfaces Scales Corvus One Across an 8-State Distribution Network, Corvus Robotics",
+          "quote": "Corvus One brings Physical AI to building-materials distribution, running in GPS-denied warehouse environments with onboard AI and computer vision.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-03-20",
+          "vendor_claim": true
+        },
+        {
+          "firm": "MSI Surfaces",
+          "url": "https://www.corvus-robotics.com/case-study-msi",
+          "title": "MSI Surfaces case study video transcript, Corvus Robotics",
+          "quote": "Probably 30 to 40 percent of the errors that we see, Corvus is able to tell us without any human intervention on our side",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-10-16",
+          "vendor_claim": true
         }
       ]
     }

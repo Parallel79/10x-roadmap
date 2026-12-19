@@ -1,0 +1,797 @@
+{
+  "industry": "legal-accounting",
+  "name": "Law firms and accounting practices",
+  "teams": {
+    "winning-work": "Winning work and client intake",
+    "research": "Legal and tax research",
+    "drafting": "Drafting documents",
+    "review-and-due-diligence": "Document review and due diligence",
+    "client-work": "Client work (bookkeeping, tax returns, filings, case work)",
+    "client-communication": "Client communication",
+    "billing-and-finance": "Billing and finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 39,
+  "how_to_use": [
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. For sells_by, \"sales-team\" and \"mix\" match each other. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
+    "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
+    "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
+    "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
+    "Prefer entries whose newest source is within 24 months."
+  ],
+  "part": 1,
+  "parts": 2,
+  "count_in_part": 23,
+  "entries": [
+    {
+      "id": "LA-01",
+      "title": "AI phone agent takes the first call and gathers case details; intake staff decide which leads to take",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "Callers are offered an AI receptionist for faster service or a wait for a live one. The AI asks for the case details the firm needs to judge a lead (how the injury happened, timeline, treatment, who is at fault) instead of only taking a name and number.",
+      "checker": "Intake staff read the details the AI gathered, judge whether the case is viable, and take it forward or politely decline it.",
+      "data": "What the caller says on the phone, against the firm's own list of case details to collect.",
+      "tool_kind": "AI phone intake agent inside a legal case platform (Eve)",
+      "trust_level": "drafts",
+      "result": "About half of callers choose the AI receptionist; the firm handles about 1,000 leads a month and says intake capacity roughly doubled without adding staff (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Archuleta Law Firm, US medical malpractice and personal injury firm for veterans, service members and their families, working in all 50 states.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Archuleta Law Firm",
+          "url": "https://www.eve.legal/case-studies/archuleta-law-firm",
+          "title": "Scaling smarter: Archuleta Law Firm's path to AI-powered intake, Eve",
+          "quote": "We're seeing roughly 50% of inbound callers - both during business hours and after hours - voluntarily select the AI receptionist when given the option for expedited service.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-16",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Archuleta Law Firm",
+          "url": "https://www.eve.legal/case-studies/archuleta-law-firm",
+          "title": "Scaling smarter: Archuleta Law Firm's path to AI-powered intake, Eve",
+          "quote": "review the details, assess viability, and either move forward with qualified leads or politely decline unfit cases",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-02",
+      "title": "AI answers calls and website chats around the clock, checks if the lead fits and books paid consultations",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "An AI system answers phone calls and website chats at any hour, asks qualifying questions using the firm's own criteria and, where the firm allows it, books the paid consultation itself with no staff involved.",
+      "checker": "Not stated. The firm sets the criteria the AI uses; at one firm it booked consultations over a weekend with no staff involved.",
+      "data": "The caller's or chatter's answers, the firm's own lead criteria and its consultation calendar and client list.",
+      "tool_kind": "AI phone and chat intake service for law firms (Lexidesk)",
+      "trust_level": "acts alone",
+      "result": "King Law Offices: 33.9% more qualified leads with no extra ad spend, every call answered, nine paid consultations booked in one weekend outside office hours. Modern Law: abandoned calls fell from 23% to about 1%; lead-to-booking rose from 31% to 49% (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "King Law Offices, US firm led by founder and managing attorney Brian King; Modern Law, US firm led by Billie Tarascio. Both serve individual consumers.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "King Law Offices",
+          "url": "https://www.lawnext.com/2026/08/lexidesk-reports-measurable-intake-gains-for-consumer-law-firms-using-ai-powered-phone-and-chat-intake.html",
+          "title": "Lexidesk Reports Measurable Intake Gains for Consumer Law Firms Using AI-Powered Phone and Chat Intake, LawSites",
+          "quote": "Lexidesk booked nine paid consultations over a single weekend, entirely outside business hours and without human staff involvement",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-21",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Modern Law",
+          "url": "https://www.lawnext.com/2026/08/lexidesk-reports-measurable-intake-gains-for-consumer-law-firms-using-ai-powered-phone-and-chat-intake.html",
+          "title": "Lexidesk Reports Measurable Intake Gains for Consumer Law Firms Using AI-Powered Phone and Chat Intake, LawSites",
+          "quote": "Our lead to schedule rate was 31% and in December it was 49%.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-03",
+      "title": "AI turns the discovery call into a scope list that fills the proposal; the owner adds a personal note",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "An AI note-taker records the discovery call with a prospect, and a short prompt turns the notes into a bulleted list of the work agreed. That list goes into a ready-made proposal template, so the proposal is built in minutes instead of from memory.",
+      "checker": "The founder reads each proposal and adds a custom note before it goes out.",
+      "data": "The discovery call notes, plus the proposal template the founder built in her proposal and billing tool.",
+      "tool_kind": "AI meeting note-taker and a chat prompt, feeding a proposal and billing tool (Anchor)",
+      "trust_level": "drafts",
+      "result": "A new proposal now takes 3 to 5 minutes instead of more than 30; the saving comes from the AI scope list and the proposal template together (vendor story).",
+      "size_band": "under-20",
+      "sells_to": "small",
+      "sells_by": "unknown",
+      "about": "Upkeeping, US bookkeeping and accounting firm run by its founder, Erin Pohan, for small business owners.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Upkeeping",
+          "url": "https://www.sayanchor.com/library/case-study/upkeeping",
+          "title": "From 30-Minute Proposals to 3: How One Bookkeeping Firm Reclaimed Up to 108 Hours a Year, Anchor",
+          "quote": "after the call Erin uses an AI note-taker and a short prompt to turn the conversation into a bulleted scope list",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-11",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Upkeeping",
+          "url": "https://www.sayanchor.com/library/case-study/upkeeping",
+          "title": "From 30-Minute Proposals to 3: How One Bookkeeping Firm Reclaimed Up to 108 Hours a Year, Anchor",
+          "quote": "She adds a custom note to each one, which is where most of her remaining proposal time actually goes.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-11",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-04",
+      "title": "Owner asks an AI assistant to prepare a season's worth of engagement proposals in one go",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "The owner connected an AI assistant to the firm's proposal tool and, in plain language, had it prepare 40 tax return engagements at once, raising prices by 30%, making the terms the same and creating the draft proposals.",
+      "checker": "Not stated. The AI creates drafts in the proposal tool; the owner keeps control of the client relationship and pricing.",
+      "data": "Client and engagement records held in the firm's proposal and billing tool.",
+      "tool_kind": "General AI assistant connected to the firm's proposal tool (Claude, connected to Ignition)",
+      "trust_level": "drafts",
+      "result": "40 engagement proposals prepared in about 10 minutes (owner's figure, vendor story).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Talking Tax & Accounting, accounting firm in Australia, 4 employees, run by Paul.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Talking Tax & Accounting",
+          "url": "https://www.ignitionapp.com/customers/talking-tax-accounting",
+          "title": "Talking Tax & Accounting, Customers, Ignition",
+          "quote": "I recently used Ignition’s MCP to prepare 40 individual tax return engagements – including increasing prices by 30%, standardising the terms and creating the draft proposals in Ignition.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-26",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Talking Tax & Accounting",
+          "url": "https://www.ignitionapp.com/customers/talking-tax-accounting",
+          "title": "Talking Tax & Accounting, Customers, Ignition",
+          "quote": "By connecting Claude to Ignition through the Ignition MCP, he can work with his Ignition data using natural language.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-26",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-06",
+      "title": "AI receptionist answers every call, calms upset callers and sends a summary so the office passes it to the right team",
+      "kind": "use case",
+      "team": "client-communication",
+      "task": "An AI receptionist answers all the firm's calls around the clock, from clients and new enquiries alike, following call scripts set up for the firm. It calms upset callers and sends an instant summary of each call (who called, contact details, reason, action taken).",
+      "checker": "The operations manager reads the summaries and sends each request to the right team (legal, finance or sales); staff call prospects back and screen them.",
+      "data": "What callers say on the phone, against the firm's own call scripts.",
+      "tool_kind": "AI phone receptionist service (Smith.ai)",
+      "trust_level": "drafts",
+      "result": "Every call answered, without hiring more full-time staff; faster call-backs to potential clients (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Maria Jones Law Firm, multi-practice law firm in Phoenix, Arizona.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Maria Jones Law Firm",
+          "url": "https://smith.ai/case-studies/maria-jones-law-eliminates-missed-calls-and-accelerates-client-intake",
+          "title": "Maria Jones Law eliminates missed calls and accelerates client intake, Smith.ai",
+          "quote": "with precise intake information gathered by the AI receptionist, Paulina could immediately route requests to the appropriate department",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Maria Jones Law Firm",
+          "url": "https://smith.ai/case-studies/maria-jones-law-eliminates-missed-calls-and-accelerates-client-intake",
+          "title": "Maria Jones Law eliminates missed calls and accelerates client intake, Smith.ai",
+          "quote": "I have noticed a faster response in getting back to potential clients, screening them, and having them come into the office to get started.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-07",
+      "title": "Litigators ask AI a legal question and get on-point cases to start their research; they still read and check every case",
+      "kind": "use case",
+      "team": "research",
+      "task": "At the start of a new case, lawyers type a specific legal question into the AI research feature of their legal research service and get back several relevant cases as a starting point, instead of digging through reference books and case law by hand.",
+      "checker": "The lawyers. They verify every case the AI cites and decide how the law applies to the facts.",
+      "data": "The firm's legal research service (case law and reference material) and the facts of the matter.",
+      "tool_kind": "AI legal research assistant (Westlaw Precision AI-Assisted Research, CoCounsel)",
+      "trust_level": "suggests",
+      "result": "Saves at least 30 to 45 minutes at the start of each new case for one lawyer (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Bochetto & Lentz, a Philadelphia and New Jersey trial firm with 13 lawyers.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Bochetto & Lentz",
+          "url": "https://legal.thomsonreuters.com/en/insights/case-studies/better-work-less-stress-at-bochetto-and-lentz",
+          "title": "Better work, less stress at Bochetto & Lentz, Thomson Reuters",
+          "quote": "Using AI-Assisted Research in Westlaw Precision, she can ask a specific legal question and quickly receive several on-point cases, giving her an invaluable head start.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-01",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-08",
+      "title": "Solicitors use AI to check points of law and find the cases and statutes behind them, then check its answer like a trainee's",
+      "kind": "use case",
+      "team": "research",
+      "task": "Lawyers ask a legal AI tool to sense-check points of law and find the relevant authority, with links to the case law, legislation and guidance it relied on, instead of searching several sources by hand.",
+      "checker": "The lawyer. A partner says it is like giving research to a trainee solicitor; you have to check what comes back. Responsibility for advice stays with the lawyer.",
+      "data": "The legal research service's case law, legislation and practical guidance, inside a closed system.",
+      "tool_kind": "AI legal research assistant (Lexis+ AI)",
+      "trust_level": "suggests",
+      "result": "Partner reports large time savings on searching; no figure given (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Rothera Bray, an English law firm with 200+ employees and 50+ fee earners.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Rothera Bray",
+          "url": "https://www.lexisnexis.co.uk/our-clients/rothera-bray.html",
+          "title": "How Rothera Bray is using AI to give lawyers time back for what really matters, LexisNexis UK",
+          "quote": "Lexis+ AI has delivered immediate time savings at Rothera Bray by allowing lawyers to sense-check points of law and identify relevant authority without searching across multiple sources.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-09",
+      "title": "Law firm uses a legal AI tool, not a general chatbot, for research, because juniors can click through to the textbook and read the law",
+      "kind": "use case",
+      "team": "research",
+      "task": "Lawyers use a legal AI assistant built on a legal research service for legal research. Its answers point to the source, so juniors can go straight to the passage in the practitioner textbook and read it. The firm does not use its general office AI assistant (Copilot) for client work, because it gets things wrong, or for legal research, because it can't show where its answers come from.",
+      "checker": "The lawyers, who are expected to follow the links and read the source text themselves.",
+      "data": "The legal research service's case law and practitioner texts.",
+      "tool_kind": "AI legal research assistant (CoCounsel, drawing on Westlaw)",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "SA Law, a UK mid-size law firm (Law Gazette roundtable).",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "SA Law",
+          "url": "https://www.lawgazette.co.uk/roundtables/ai-for-mid-size-firms-its-about-not-wanting-to-be-left-behind/5126724.article",
+          "title": "AI for mid-size firms: 'It's about not wanting to be left behind', Law Gazette",
+          "quote": "We use CoCounsel for legal work. The challenge is to encourage people to move beyond just using it for research, where it is brilliant.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-05-08",
+          "vendor_claim": false
+        },
+        {
+          "firm": "SA Law",
+          "url": "https://www.lawgazette.co.uk/roundtables/ai-for-mid-size-firms-its-about-not-wanting-to-be-left-behind/5126724.article",
+          "title": "AI for mid-size firms: 'It's about not wanting to be left behind', Law Gazette",
+          "quote": "you can actually get people to go to the reference in Chitty and read the black letter law",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-05-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-10",
+      "title": "Small CPA firm puts a client's deal facts into an AI tax research tool, then the founder writes the research memo",
+      "kind": "use case",
+      "team": "research",
+      "task": "For complex client questions, such as the state tax treatment of a sale when the client is moving state, the founder enters the scenario and facts into an AI tax research tool. It returns a cited analysis and a draft summary of findings, which he uses to write a detailed research memo for the client's tax plan.",
+      "checker": "The founder reviews the output and applies his own judgment (\"I make the ultimate decisions\").",
+      "data": "The client's facts and deal details, and the tool's library of tax law and guidance.",
+      "tool_kind": "AI tax research tool (Blue J)",
+      "trust_level": "drafts",
+      "result": "An answer on a sale and state move developed within two hours, much less time than before.",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "One Stop CPA, a fully digital Fort Lauderdale firm with four accountants and three other staff.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "One Stop CPA",
+          "url": "https://www.journalofaccountancy.com/news/2026/aug/real-life-ways-small-firms-use-ai.html",
+          "title": "Real-life ways small firms use AI, Journal of Accountancy",
+          "quote": "Davis inputs the scenario and relevant facts into BlueJ, which he said provides an up-to-date, cited, source-backed analysis.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-08-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-11",
+      "title": "Junior tax staff use AI research to build a first research memo, then talk it through with a principal",
+      "kind": "use case",
+      "team": "research",
+      "task": "When entry-level staff meet an unfamiliar tax issue, such as international tax or a merger, they use the AI assistant in a tax research service to build a first research memo and bring a drafted summary to their check-in with a principal. Principals also use it on complex trust questions and to work through new tax law.",
+      "checker": "The principal discusses the draft summary with the staff member at the check-in meeting.",
+      "data": "The tax research service's tax code, rulings and analysis, inside a closed system; the client's facts.",
+      "tool_kind": "AI tax research assistant (Bloomberg Tax Research)",
+      "trust_level": "drafts",
+      "result": "A principal worked out two complex trust tax issues in about 15 minutes; complex research cut from hours to minutes (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Glenn Burdette, a California central coast CPA firm founded in 1965, with more than 50 tax professionals; part of Ascend since June 2025.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Glenn Burdette",
+          "url": "https://pro.bloombergtax.com/insights/artificial-intelligence/how-glenn-burdette-transformed-tax-research-with-bloomberg-tax/",
+          "title": "How Glenn Burdette Built a Fast, Reliable AI-Powered Tax Research Process with Bloomberg Tax, Bloomberg Tax",
+          "quote": "Bovee directs them to Bloomberg Tax to build an initial research memo. The staff runs targeted prompts, reviews the AI-generated guidance, and brings a drafted summary to their check-in meetings.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-04",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-12",
+      "title": "Tax team asks AI tax research questions in plain language and gets cited answers; juniors take research further before a manager steps in",
+      "kind": "use case",
+      "team": "research",
+      "task": "Tax staff ask an AI tax research tool questions in plain language, using the client's facts, and get a structured answer with citations and a source list. It also raises related points to consider. Junior staff take research further before bringing in managers or partners.",
+      "checker": "Managers and partners, brought in after junior staff have done the research.",
+      "data": "The client's facts and the tool's library of tax law and guidance.",
+      "tool_kind": "AI tax research tool (Blue J)",
+      "trust_level": "suggests",
+      "result": "Work that took hours now takes minutes; up to 5 hours saved per user per week; the firm now prices research by value and charges less per project (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "McKonly & Asbury, a Pennsylvania accounting and advisory firm with more than 150 team members in 4 offices; 34 tool users.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "McKonly & Asbury",
+          "url": "https://www.bluej.com/case-study/mckonly-asbury",
+          "title": "McKonly & Asbury case study, Blue J",
+          "quote": "the team could ask a question in plain language, tailored to the client’s facts, and get a structured response back—complete with inline citations and source lists.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-13",
+      "title": "Paralegals draft employment complaints with AI playbooks; a partner does the final review",
+      "kind": "use case",
+      "team": "drafting",
+      "task": "Paralegals feed client intake details into AI drafting playbooks, one per type of employment case, to produce a first draft of the court complaint. The firm also uses it for first drafts of meet and confer letters.",
+      "checker": "The paralegals refine the draft, then a partner does the final review.",
+      "data": "Client intake details, plus sample complaints and expected output the firm built into 15 playbooks.",
+      "tool_kind": "Legal AI drafting tool for plaintiff firms (Eve)",
+      "trust_level": "drafts",
+      "result": "Complaint drafting cut from 25 to 30 hours to under four; meet and confer letters from 2 to 3 hours to 10 minutes; paralegals went from four to six complaints a month (vendor figures).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Freeburg & Granieri, a Pasadena employment law firm with a team of 14.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Freeburg & Granieri",
+          "url": "https://www.eve.legal/case-studies/freeburg-granieri",
+          "title": "30 Hours to Four: How Freeburg & Granieri Went AI-Native with Eve, Eve",
+          "quote": "The paralegals run intake data through Eve’s drafting playbooks, refine the output, and get it to a partner for final review.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-14",
+      "title": "AI drafts disability hearing briefs and appeal memos; the lawyer edits them",
+      "kind": "use case",
+      "team": "drafting",
+      "task": "AI drafts the written briefs for Social Security disability hearings, citing the exact exhibit and page in the medical records, and drafts appeal memos and opening statements.",
+      "checker": "The lawyer edits each draft and checks it against her records before it goes out.",
+      "data": "The client's medical records and case file.",
+      "tool_kind": "Legal AI drafting tool for plaintiff firms (Eve)",
+      "trust_level": "drafts",
+      "result": "2 to 3 hours saved per brief; appeal memos that took days go out within an hour (vendor figures).",
+      "size_band": "under-20",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Haydon Blackmon Law, a solo practice in Bardstown, Kentucky, with three paralegals and a part-time nurse.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Haydon Blackmon Law",
+          "url": "https://www.eve.legal/case-studies/haydon-blackmon-law",
+          "title": "How a Kentucky solo writes the Social Security briefs federal judges praise, Eve",
+          "quote": "Briefs that used to go out late, or not at all, now go out on time. Appeals Council memos that once took days go out within an hour.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-15",
+      "title": "Accounting firm turns tax research answers into plain client emails and internal memos with AI",
+      "kind": "use case",
+      "team": "drafting",
+      "task": "Tax staff use an AI tax research tool to turn detailed tax answers into short, plain-language client emails, with worked calculations, and to prepare internal memos citing the sources.",
+      "checker": "Not stated. The tax partner says he is confident sending the drafts to clients.",
+      "data": "Tax questions from clients, answered from the tool's library of tax sources.",
+      "tool_kind": "AI tax research and drafting tool (Blue J)",
+      "trust_level": "drafts",
+      "result": "About 2 hours saved per user per week; 96% of users active monthly (vendor figures).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Bartlett, Pringle & Wolf, a US regional accounting firm with 85 professionals.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Bartlett, Pringle & Wolf",
+          "url": "https://www.bluej.com/case-study/bartlett-pringle-wolf",
+          "title": "Bartlett, Pringle, and Wolf, LLP case study, Blue J",
+          "quote": "Now, their team uses Blue J’s automated drafting to translate in-depth tax answers to client-ready emails in minutes.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-16",
+      "title": "Bankruptcy partner drafts a court objection with AI overnight and files it before the hearing",
+      "kind": "use case",
+      "team": "drafting",
+      "task": "With under 24 hours and most of the team away, the partner had AI find the requests in a bankruptcy filing that affected her client and draft an objection, then prepare a cross-examination outline.",
+      "checker": "The bankruptcy partner, who filed the objection herself.",
+      "data": "The bankruptcy court filings and the client's documents.",
+      "tool_kind": "Legal AI assistant (Harvey)",
+      "trust_level": "drafts",
+      "result": "Objection filed an hour before the hearing; the partner says she did in about six hours what would have taken days (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Gray Reed, a full-service Texas law firm with more than 150 lawyers.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Gray Reed",
+          "url": "https://www.harvey.ai/customers/gray-reed",
+          "title": "Gray Reed customer story, Harvey",
+          "quote": "uploaded the filings, had Harvey identify the requested relief that affected her client, and drafted an objection that was filed an hour before the hearing.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-15",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-17",
+      "title": "Small law firm keeps shared AI folders per type of work so every email and routine document starts as an AI draft",
+      "kind": "use case",
+      "team": "drafting",
+      "task": "The firm built shared project folders, reusable instructions and workflows for recurring work, so general AI chat tools have the right documents and context to produce a first draft. Every email is drafted first with AI.",
+      "checker": "The solicitor sending it reviews and fine-tunes each draft and stays responsible for the work.",
+      "data": "Matter documents, firm templates and instructions kept in shared project folders.",
+      "tool_kind": "Business versions of general AI chat tools (ChatGPT Enterprise, Claude, Gemini, Perplexity)",
+      "trust_level": "drafts",
+      "result": "The founder says work that took a solicitor hours to recreate can be produced in seconds.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "JLN (Jonathan Lea Network), a UK law firm with a retained team and self-employed consultant solicitors.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "JLN (Jonathan Lea Network)",
+          "url": "https://www.lawgazette.co.uk/features/ai-in-firms-small-change/5128697.article",
+          "title": "AI in firms: Small change, Law Society Gazette",
+          "quote": "These give the AI the relevant context, documents and instructions for a particular type of work so it can produce a useful first draft.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-27",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "LA-18",
+      "title": "AI drafts pre-suit notices and complaints in a medical malpractice team of four",
+      "kind": "use case",
+      "team": "drafting",
+      "task": "AI drafts the Notice of Intent required before a Florida medical malpractice suit, and full complaints, from the case records and expert work. Trained on the attorney's past letters, it also drafts demand letters in his own style.",
+      "checker": "The attorney finishes each draft; he says they come back 80 or 90 percent ready.",
+      "data": "Medical records, expert reports and the case file.",
+      "tool_kind": "Legal AI drafting tool for plaintiff firms (Eve)",
+      "trust_level": "drafts",
+      "result": "Notice of Intent drafting cut from a day or more to 5 to 10 minutes; a 40-page complaint drafted in an hour instead of 3 to 4 days; the department runs with 4 people where the previous head had 14 to 19, though he left with part of the caseload (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Gordon & Partners, a law firm in Stuart, Florida; its medical malpractice department runs with four people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Gordon & Partners",
+          "url": "https://www.eve.legal/case-studies/gordon-partners",
+          "title": "How Gordon & Partners Replaced 14 People with Eve, Eve",
+          "quote": "What used to be a day-long or multi-day-long process is now a 5 to 10 minute process",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-19",
+      "title": "Disputes firm lets AI rank 350,000 documents for disclosure; reviewers check the likely-relevant ones",
+      "kind": "use case",
+      "team": "review-and-due-diligence",
+      "task": "In a large court case, the AI read the whole document set and ranked each document by how likely it was to be relevant. The firm used those rankings to send documents to reviewers for a quality check, to priority review queues, or out of the review altogether, instead of reading every document one by one after keyword searches.",
+      "checker": "The firm's reviewers do a second-level quality check on what the AI sorts, and the workflow uses statistical checks; senior lawyers work on the key themes it brings up early.",
+      "data": "The client's disclosure documents for the case (about 700,000 at first, 350,000 needing review), held in the firm's document review system.",
+      "tool_kind": "AI document review in an eDiscovery system (Relativity aiR for Review), set up with an eDiscovery partner (Control Risks)",
+      "trust_level": "suggests",
+      "result": "About 1,300 reviewer hours and an estimated £46,000 saved; tens of thousands of documents taken out of review; 100,000 documents produced to meet a shortened disclosure deadline (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "KaurMaxwell, independent disputes-focused law firm in London, UK.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "KaurMaxwell",
+          "url": "https://www.relativity.com/resources/customers/control-risks-kaur-maxwell-relativity-air",
+          "title": "KaurMaxwell & Control Risks Use aiR Review to Shift Lawyers' Focus from Document Volume to Case Insights, Relativity",
+          "quote": "Replaced linear, keyword-based review with contextual AI-driven prioritisation",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "KaurMaxwell",
+          "url": "https://www.relativity.com/resources/customers/control-risks-kaur-maxwell-relativity-air",
+          "title": "KaurMaxwell & Control Risks Use aiR Review to Shift Lawyers' Focus from Document Volume to Case Insights, Relativity",
+          "quote": "materially reducing the volume of documents requiring manual review and allowing the team to focus effort where it added the most value",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-20",
+      "title": "Mid-size law firm uses AI to go through leases and deal documents first; lawyers dig into what it flags",
+      "kind": "use case",
+      "team": "review-and-due-diligence",
+      "task": "Real estate lawyers have the AI analyse leases and their amendments and point out inconsistencies; litigators use it to review records made of many documents and pull the facts together; deal lawyers use it to speed up due diligence and draft a first client memo.",
+      "checker": "Lawyers keep full responsibility for every decision; inconsistencies the AI finds get a closer lawyer review, and partners use it as an extra quality check on deal work.",
+      "data": "Leases and amendments, case records, and due diligence documents for each matter.",
+      "tool_kind": "Legal AI assistant (Harvey)",
+      "trust_level": "drafts",
+      "result": "Lease analysis in minutes instead of days, saving about 40 hours of associate time; 75% of lawyers and staff use it (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Moses Singer, full-service law firm in New York, US, which calls itself a mid-market firm.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Moses Singer",
+          "url": "https://www.harvey.ai/customers/moses-singer",
+          "title": "How Moses Singer Competes and Wins in a Hypercompetitive Market, Harvey",
+          "quote": "Analyzes leases and amendments in minutes instead of days",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-20",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Moses Singer",
+          "url": "https://www.harvey.ai/customers/moses-singer",
+          "title": "How Moses Singer Competes and Wins in a Hypercompetitive Market, Harvey",
+          "quote": "lawyers retaining full responsibility for every decision and outcome",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-20",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-21",
+      "title": "AI flags each client's standard contract positions during review; the lawyer still reads the whole contract",
+      "kind": "use case",
+      "team": "review-and-due-diligence",
+      "task": "When a lawyer reviews a contract in Word, the AI flags where the client's five or six standard positions are or aren't met. The partner also uses it to check junior lawyers' drafts for consistency, undefined terms, numbering and cross-references, and once ran a heavily amended 100-page contract through it at a client's request.",
+      "checker": "The lawyer still reads the whole contract and makes the decisions.",
+      "data": "The contract being reviewed and the client's list of standard positions.",
+      "tool_kind": "Legal AI assistant inside Word (Legora)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Russell Kennedy, Australian law firm with more than 300 people in Melbourne and Sydney.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Russell Kennedy",
+          "url": "https://legora.com/customers/russell-kennedy",
+          "title": "Democratizing learning: Inside Russell Kennedy's peer-led approach to AI, Legora",
+          "quote": "If a client has five or six standard positions they want in every contract, Legora flags them during review.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-05",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Russell Kennedy",
+          "url": "https://legora.com/customers/russell-kennedy",
+          "title": "Democratizing learning: Inside Russell Kennedy's peer-led approach to AI, Legora",
+          "quote": "Of course you still have to read the whole contract",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-05",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-22",
+      "title": "Estate planning firm uses AI to go through years of trust records; the partner confirms what it surfaces",
+      "kind": "use case",
+      "team": "review-and-due-diligence",
+      "task": "The managing partner uses AI to work through dense client files, such as twenty years of trust administration records or an old estate plan next to a family's current business interests, and to surface issues where the plan may no longer fit the family's present situation.",
+      "checker": "The partner confirms whether each thing the AI surfaces is worth pursuing; the review is guided by his judgment. Associates do not use AI in their first three years.",
+      "data": "Client files, including trust administration records, estate plans and business interest documents.",
+      "tool_kind": "Legal AI assistant (Legora)",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Harrison LLP, US private wealth law firm with more than 100 attorneys across 12 markets.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Harrison LLP",
+          "url": "https://legora.com/customers/harrison",
+          "title": "Creating more value in less time: How the Managing Partner of Harrison LLP became one of Legora's top power users, Legora",
+          "quote": "When you're reviewing twenty years of trust administration records",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-04",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Harrison LLP",
+          "url": "https://legora.com/customers/harrison",
+          "title": "Creating more value in less time: How the Managing Partner of Harrison LLP became one of Legora's top power users, Legora",
+          "quote": "Legora has surfaced things that I then confirmed were worth pursuing.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-04",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-23",
+      "title": "Accounting firm's forensic team uses AI to translate, summarise and compare documents in investigations; reviewers check every output",
+      "kind": "use case",
+      "team": "review-and-due-diligence",
+      "task": "In fraud and investigation work, the AI makes first translations of foreign-language documents, turns large email sets into a table of sender, recipient, date and summary, shows the differences between contract versions, and flags inconsistencies in long reports, such as a date that does not fit the timeline.",
+      "checker": "Translations get a quality check for accuracy and context; the team's multi-reviewer quality process stays in place, with the AI as an extra set of eyes, never a replacement.",
+      "data": "Emails, contracts and other records collected for each investigation, often in several languages, plus the team's draft reports.",
+      "tool_kind": "Legal AI assistant (Legora), used next to the team's existing eDiscovery tools",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Grant Thornton UK, Forensic and Investigation Services team; large accounting and advisory firm.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Grant Thornton UK",
+          "url": "https://legora.com/customers/grant-thornton",
+          "title": "How Grant Thornton UK is delivering sharp client insights in high-stakes forensic work, Legora",
+          "quote": "Enhanced document review with AI-assisted analysis across email, contract, and multi-language data sets",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-04",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Grant Thornton UK",
+          "url": "https://legora.com/customers/grant-thornton",
+          "title": "How Grant Thornton UK is delivering sharp client insights in high-stakes forensic work, Legora",
+          "quote": "generate an initial translation quickly, before carrying out a quality check to validate accuracy and context",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-04",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "LA-24",
+      "title": "Financial due diligence team loads the whole data room into AI and checks far more customer contracts than a sample",
+      "kind": "use case",
+      "team": "review-and-due-diligence",
+      "task": "On deals, the financial due diligence team loads the target's entire data room, management materials and call transcripts into the AI, asks it about specific risks across the contracts (for example, whether customer contracts let the target pass on price rises), and has it draft first versions of report sections.",
+      "checker": "Not stated. Answers point back to the source documents; the team uses them to question management and advise the client, and the partner says workflow drafts shift the team \"from rewriting to refinement\".",
+      "data": "The target's virtual data room, management materials and meeting transcripts for each deal.",
+      "tool_kind": "Legal AI assistant with a document store (Harvey Vault)",
+      "trust_level": "drafts",
+      "result": "The team moved from sampling a few contracts to checking many more ('we checked twenty, and here's the evidence'); analysing price pass-through clauses across customer contracts became possible within deal timelines (vendor interview).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "PwC Germany Deals team (financial due diligence); Big Four accounting and advisory firm.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "PwC Germany",
+          "url": "https://www.harvey.ai/en-US/blog/how-pwc-deals-team-is-redefining-due-diligence-with-ai",
+          "title": "How PwC's Deals Team is Redefining Due Diligence With AI, Harvey",
+          "quote": "We used Vault to analyse customer contracts for price pass through clauses, which was previously impractical at scale within compressed timelines.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-23",
+          "vendor_claim": true
+        },
+        {
+          "firm": "PwC Germany",
+          "url": "https://www.harvey.ai/en-US/blog/how-pwc-deals-team-is-redefining-due-diligence-with-ai",
+          "title": "How PwC's Deals Team is Redefining Due Diligence With AI, Harvey",
+          "quote": "ingesting entire VDRs into Harvey Vault",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-23",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

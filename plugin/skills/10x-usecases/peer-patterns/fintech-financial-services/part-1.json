@@ -1,0 +1,732 @@
+{
+  "industry": "fintech-financial-services",
+  "name": "Fintech and financial services (lenders, brokers, payments)",
+  "teams": {
+    "engineering": "Engineering",
+    "product": "Product",
+    "sales-and-partnerships": "Sales and partnerships",
+    "marketing": "Marketing",
+    "customer-support": "Customer support",
+    "onboarding-and-checks": "Customer onboarding and identity checks",
+    "risk-and-fraud": "Risk and fraud",
+    "credit-and-underwriting": "Credit and underwriting",
+    "compliance": "Compliance",
+    "operations-and-finance": "Operations and finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 44,
+  "how_to_use": [
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. For sells_by, \"sales-team\" and \"mix\" match each other. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
+    "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
+    "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
+    "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
+    "Prefer entries whose newest source is within 24 months."
+  ],
+  "part": 1,
+  "parts": 3,
+  "count_in_part": 20,
+  "entries": [
+    {
+      "id": "FS-01",
+      "title": "Every engineer at a payments firm codes with an AI agent, which also checks each change before a person reviews it",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "Engineers use an AI coding agent to write new code, change existing services and find their way around parts of the code they don't know. The agent also gives each change a first review before a person reviews it. The team used it to move the core payment service to a new version of its programming language and framework.",
+      "checker": "A person reviews each change after the AI's review pass; the firm's rule is that engineers own everything that goes into the code.",
+      "data": "The firm's code (Java services that process every payment) and the work tickets engineers pick up.",
+      "tool_kind": "AI coding agent (Claude Code)",
+      "trust_level": "drafts",
+      "result": "Over 75% of the code committed each month is written with the AI, and over 90% of engineers use it (vendor figures). The core payment service upgrade took under four days against a four-week estimate.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Satispay, an Italian payment network used by 6 million consumers and more than 450,000 merchants.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Satispay",
+          "url": "https://claude.com/customers/satispay",
+          "title": "How Satispay's engineers write 75% of their code with Claude, Anthropic",
+          "quote": "Engineers use it to write new code, modify existing services, navigate unfamiliar parts of the codebase, and run a Claude review pass before human review.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Satispay",
+          "url": "https://claude.com/customers/satispay",
+          "title": "How Satispay's engineers write 75% of their code with Claude, Anthropic",
+          "quote": "The team took it from Java 8 to Java 21 and through a major Spring upgrade in under four days, when the original estimate was four weeks.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-02",
+      "title": "A second AI checks every code change written with AI; a person still approves each one",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "Engineers write code with one AI tool. A separate AI code review tool then reviews every code change before a person looks at it, weighs it against the services that depend on it, and checks it for security holes. A person approves every change before it goes live.",
+      "checker": "An engineer approves every change; the firm does not allow changes to be approved automatically because it handles customers' money.",
+      "data": "The firm's code (over 160 code repositories) and the code changes engineers open.",
+      "tool_kind": "AI code review tool (CodeRabbit), next to an AI coding agent (Claude Code)",
+      "trust_level": "suggests",
+      "result": "More than 3,400 code changes reviewed a month; engineers acted on about half of the findings; about 460 review hours saved a month (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Spendesk, a Paris spend management and payments firm used by more than 5,000 companies; its engineering team is about 90 people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Spendesk",
+          "url": "https://www.coderabbit.ai/case-studies/how-spendesk-governs-ai-written-code-in-a-regulated-fintech",
+          "title": "How Spendesk governs AI-written code in a regulated fintech, CodeRabbit",
+          "quote": "It reviews every pull request automatically before a human picks it up and weighs the change against the services that depend on it.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Spendesk",
+          "url": "https://www.coderabbit.ai/case-studies/how-spendesk-governs-ai-written-code-in-a-regulated-fintech",
+          "title": "How Spendesk governs AI-written code in a regulated fintech, CodeRabbit",
+          "quote": "We cannot afford having automatically approved pull requests",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-03",
+      "title": "AI on-call assistant looks into each outage, posts its findings in Slack and has a code fix drafted for review",
+      "kind": "use case",
+      "team": "engineering",
+      "task": "When an incident opens, an AI assistant joins the incident's Slack channel, starts its own investigation and posts a first update after about 5 minutes and a full report after about 13, with evidence and suggested next steps. When there is an obvious code fix, it asks the firm's AI coding agent to prepare the change for a person to review. Responders can ask it follow-up questions.",
+      "checker": "Engineers review every code fix before it goes in; the assistant's maintainers spot-check investigations that responders flag as poor.",
+      "data": "The firm's systems, logs and alerts, past incidents and its code.",
+      "tool_kind": "AI on-call assistant built in-house, working with the firm's own AI coding agent",
+      "trust_level": "drafts",
+      "result": "In four weeks it helped with 575 of the 1,220 fixes merged for incidents; incidents with its help needed 37% fewer engineers and about half the engineer time. Responders rate it helpful 90% of the time.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Ramp, a US corporate card and spend management firm.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Ramp",
+          "url": "https://builders.ramp.com/post/how-we-built-oca-our-ai-on-call-assistant",
+          "title": "How we built OCA, our AI on-call assistant, Ramp Builders Blog",
+          "quote": "When there is an obvious code fix, OCA asks Inspect to prepare a PR for human review.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-09-09",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Ramp",
+          "url": "https://builders.ramp.com/post/how-we-built-oca-our-ai-on-call-assistant",
+          "title": "How we built OCA, our AI on-call assistant, Ramp Builders Blog",
+          "quote": "In the past four weeks, OCA assisted with 575 of the 1,220 PRs merged to address incidents.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-09-09",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-04",
+      "title": "Product managers have an AI read the live code before they write the product spec",
+      "kind": "use case",
+      "team": "product",
+      "task": "Product managers use an AI coding tool to read the firm's code, pull out how the parts of the system connect, draw diagrams of it and draft product specs based on how the product really works. Where no written spec exists, the AI works out the current behaviour from the code. This helps them spot edge cases and limits before engineers start.",
+      "checker": "Not stated.",
+      "data": "The firm's code and, for product and design work, its product analytics.",
+      "tool_kind": "AI coding tool (Cursor)",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Money Forward, a Japanese financial services firm; over 1,000 of its staff use the tool daily.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Money Forward",
+          "url": "https://cursor.com/blog/money-forward",
+          "title": "Money Forward brings Cursor's coding agents to product, design, and QA, Cursor",
+          "quote": "Cursor helps PMs extract system relationships from repositories, generate architecture diagrams, and draft PRDs that are grounded in real implementation details.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-18",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Money Forward",
+          "url": "https://cursor.com/blog/money-forward",
+          "title": "Money Forward brings Cursor's coding agents to product, design, and QA, Cursor",
+          "quote": "This approach has helped product teams identify edge cases and overlooked constraints before engineering work begins",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-18",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-05",
+      "title": "At a bank, teams bring a working prototype built with AI instead of a written requirements document",
+      "kind": "use case",
+      "team": "product",
+      "task": "Staff outside engineering, such as marketing and HR, build a working prototype of their idea with an AI assistant, in an afternoon, and bring it to the technology team instead of describing it in a meeting or a long requirements document, so the engineers can see exactly what they mean.",
+      "checker": "Not stated. The group CIO and the engineers see the prototype before building anything.",
+      "data": "The team's own idea (for example, HR's idea for performance insights, brought as a working heat map).",
+      "tool_kind": "AI assistant (Claude)",
+      "trust_level": "drafts",
+      "result": "A marketing prototype built in five hours (as reported).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Capitec, one of South Africa's largest banks, with over 26 million clients and a technology team of about 1,000.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Capitec",
+          "url": "https://claude.com/customers/capitec",
+          "title": "How Capitec uses Claude to safely serve 26 million bank clients, Anthropic",
+          "quote": "We now lead with AI-driven prototypes instead of complex business requirements documents",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Capitec",
+          "url": "https://claude.com/customers/capitec",
+          "title": "How Capitec uses Claude to safely serve 26 million bank clients, Anthropic",
+          "quote": "Now marketing arrives with a prototype, built in five hours with Claude, and Baker can see exactly what they mean.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-06",
+      "title": "A product manager at a personal finance app writes code herself with an AI coding agent",
+      "kind": "use case",
+      "team": "product",
+      "task": "The product manager on a new product writes code herself with the team's AI coding agent and sends in her own code changes. Within three months of her first change she was among the most active contributors to the firm's code.",
+      "checker": "Not stated.",
+      "data": "The firm's code.",
+      "tool_kind": "AI coding agent (Claude Code)",
+      "trust_level": "drafts",
+      "result": "Within three months of her first change, the product manager ranked ninth of 76 people sending code changes; the team's monthly code changes grew from 11 to 128 in seven months (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Rocket Money, a US personal finance app used by millions of people; the product team in the story is about 23 people, 10 of them engineers.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Rocket Money",
+          "url": "https://claude.com/customers/rocket-money",
+          "title": "How Rocket Money built its personal finance agent with Claude, Anthropic",
+          "quote": "Rowan’s product manager made her first commit on March 24 and, within three months, ranked ninth out of 76 PR authors across the entire Rocket Money repository.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Rocket Money",
+          "url": "https://claude.com/customers/rocket-money",
+          "title": "How Rocket Money built its personal finance agent with Claude, Anthropic",
+          "quote": "The code itself is written with Claude Code, using primarily Opus, with Fable in the mix as well.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-07",
+      "title": "Neobank's new business sales team has AI flag objections and competitor mentions from every sales call",
+      "kind": "use case",
+      "team": "sales-and-partnerships",
+      "task": "When Chime started selling its accounts to employers as an employee benefit, its sales team recorded every seller and client conversation in one place. The AI picks out recurring objections and patterns by industry, sends alerts when a competitor or key topic comes up, and gives deal-health views for forecasting.",
+      "checker": "Not stated. Sellers and executives act on the insights.",
+      "data": "Recorded sales calls and other seller and client interactions, plus the sales pipeline.",
+      "tool_kind": "Sales call recording and analysis software (Gong)",
+      "trust_level": "suggests",
+      "result": "Administrative work for sellers \"cut almost in half\", so the team handled more pipeline without hiring more sellers (Chime's head of revenue strategy, in Gong's story).",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Chime, a US online bank (direct-to-consumer financial services), about 1,500 employees, now also selling to employers.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Chime",
+          "url": "https://www.gong.io/customers/case-studies/chime-b2b-growth-gong-efficiency-forecasting",
+          "title": "Chime accelerates B2B growth with Gong, Gong",
+          "quote": "have enabled Chime to identify recurring objections, uncover industry-specific patterns, and deliver actionable intelligence directly to teams",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-04-09",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-08",
+      "title": "Mortgage lender has AI voice agents call its leads again and again and pass ready borrowers to loan officers",
+      "kind": "use case",
+      "team": "sales-and-partnerships",
+      "task": "AI voice agents call mortgage leads (bought from lead providers or from the lender's own ads and customer list) up to about six times each, answer basic questions, check whether the borrower is ready, and either transfer the call live to a loan officer or book a callback.",
+      "checker": "Loan officers take over every borrower the AI passes on, and they control when the AI calls and transfers.",
+      "data": "Lead lists in the lender's customer contact system (Bonzo); new leads there start the calls.",
+      "tool_kind": "AI phone agents for outbound calls (Flair)",
+      "trust_level": "acts alone",
+      "result": "In May (one month, 70 loan officers) the vendor reports 318,000 calls, about 11,400 borrowers reached and 1,788 hand-offs (1,053 live transfers, 735 booked callbacks), of which about 200 became funded loans. Figures are Flair's.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "sales-team",
+      "about": "West Capital Lending, a US mortgage lender that buys leads and also generates its own; 70 loan officers took part.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "West Capital Lending",
+          "url": "https://www.housingwire.com/articles/west-capital-flair-ai-voice/",
+          "title": "Flair says AI improved lead conversion in West Capital Lending deployment, HousingWire",
+          "quote": "they identify the borrowers who are ready to engage and connect them directly with our loan officers",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-07-23",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-11",
+      "title": "Small credit union's marketing team writes campaign copy in house with an AI tool trained on its brand and rules",
+      "kind": "use case",
+      "team": "marketing",
+      "task": "The marketing team writes member messages and acquisition campaign copy with an AI writing tool that first learns the credit union's brand voice from its brand guide or website and keeps up with credit union regulator (NCUA) requirements, so drafts come out on brand and personalised.",
+      "checker": "Not stated in detail. The director of marketing runs the team's content; the tool is meant to help marketing and compliance teams check messages against the rules.",
+      "data": "The credit union's brand guide and website, and member segments.",
+      "tool_kind": "AI copywriting tool for credit unions (Vertice AI COMPOSE)",
+      "trust_level": "drafts",
+      "result": "More content written in house instead of outsourced; no figures yet.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Duke University Federal Credit Union (DUFCU), a small US credit union.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Duke University Federal Credit Union",
+          "url": "https://tearsheet.co/artificial-intelligence/how-credit-unions-are-empowering-their-lending-and-marketing-teams-with-gen-ai/",
+          "title": "How Credit Unions are empowering their lending and marketing teams with Gen AI, Tearsheet",
+          "quote": "now I can do more in house. The content is already aligned with our brand",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-04-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FS-13",
+      "title": "AI support agent checks timesheets in chat and unlocks early wage access, resolving 80% of conversations",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "An AI support agent answers customers who need quick access to their earned wages. It reviews the timesheets they send (right dates, right employer and employee, all details present) and handles the approval through live connections to the firm's systems, which people used to do by hand. It also suggests fixes to help articles where it finds gaps.",
+      "checker": "Not stated. The SVP of Customer and Risk Operations tracks the self-service rate against targets.",
+      "data": "Customer chats, the documents customers upload, the help center articles, and live account data reached through system connections.",
+      "tool_kind": "AI support agent (Intercom Fin)",
+      "trust_level": "acts alone",
+      "result": "80% self-service rate against a 65% goal for the year; 35,000 to 50,000 conversations a month; savings in the millions of dollars in staff costs (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "ZayZoon, earned wage access fintech based in Calgary, Canada.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "ZayZoon",
+          "url": "https://fin.ai/customers/zayzoon",
+          "title": "How ZayZoon saves millions with Fin, Fin (Intercom)",
+          "quote": "Now we can use Fin to review those documents for us and actually handle the approval, basically unlocking access to funds for individuals through data connectors and API requests.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "ZayZoon",
+          "url": "https://fin.ai/customers/zayzoon",
+          "title": "How ZayZoon saves millions with Fin, Fin (Intercom)",
+          "quote": "We had goals earlier this year to reach a 65% self-service rate. We’ve already hit 80%",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-14",
+      "title": "AI agent answers investors' deposit, withdrawal and order questions in Arabic; disputes go straight to a person",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "An AI support agent answers investors around the clock in Arabic. Connected to the firm's back-end systems, it handles the most common money questions (delayed deposits, funding problems, re-verification, withdrawals, orders) by checking the account, applying the firm's policies and guiding the customer to the next step. Disputes and security issues are passed straight to a person with the full conversation.",
+      "checker": "The support team reviews conversations through monitors and scorecards and keeps the disputed, emotional and investigation cases. The help center was rebuilt first so every answer traces back to it.",
+      "data": "The firm's help center articles, customer account data from its back-end systems, and its policies.",
+      "tool_kind": "AI support agent (Intercom Fin)",
+      "trust_level": "acts alone",
+      "result": "Fin involved in 86% of conversations and resolves about 60% end to end; customer satisfaction up from about 60% to about 87%; live in about five weeks (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Thndr, investing app and brokerage for individual investors in the Middle East and North Africa.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Thndr",
+          "url": "https://fin.ai/customers/thndr",
+          "title": "How Thndr launched Fin in five weeks and lifted CSAT from 60% to 87%, Fin (Intercom)",
+          "quote": "Fin checks the relevant account data, applies Thndr's policies, and guides customers through the next steps, resolving complex financial queries end to end.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Thndr",
+          "url": "https://fin.ai/customers/thndr",
+          "title": "How Thndr launched Fin in five weeks and lifted CSAT from 60% to 87%, Fin (Intercom)",
+          "quote": "for sensitive cases like disputes and security issues, Thndr set clear guardrails so Fin hands off straight to a human with full context.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-15",
+      "title": "AI agent sorts out failed transfers and account recovery for a mobile bank; fewer than 1 in 10 chats reach a person",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "An AI support agent is the first contact for every customer conversation in the app, on Facebook and on Instagram. For a failed transfer it checks the live transaction, applies the right policy, finds what went wrong and tells the customer what happens next and when. It also handles security checks, phone number changes and account recovery, and adjusts its tone to each country.",
+      "checker": "Handoff rules send a conversation to a person when it needs judgment or sign-off. Former ticket agents now refine the agent's guidance and the help articles.",
+      "data": "The help center, live transaction and account data, and the firm's policies.",
+      "tool_kind": "AI support agent (Intercom Fin, with step-by-step procedures)",
+      "trust_level": "acts alone",
+      "result": "More than 90% of conversations automated, fewer than 10% reach an agent, customer satisfaction around 90%; over 20,000 conversations a month (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Kash, mobile banking app across Central America, part of BAC International Bank.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Kash",
+          "url": "https://fin.ai/customers/kash",
+          "title": "How Kash automates 90% of support across complex fintech journeys with Fin, Fin (Intercom)",
+          "quote": "When a transfer fails, Fin checks live transaction data, applies the relevant policy, identifies what went wrong, and tells the customer exactly what will happen next and when.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Kash",
+          "url": "https://fin.ai/customers/kash",
+          "title": "How Kash automates 90% of support across complex fintech journeys with Fin, Fin (Intercom)",
+          "quote": "automating more than 90% of total volume, so fewer than 10% ever reach an agent",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-16",
+      "title": "AI voice agent answers homeowners' mortgage calls, handling over half of them through monthly peaks",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "An AI voice agent answers inbound calls from homeowners at a licensed mortgage servicer, along with chat and email. It reads out account numbers and dollar amounts correctly and handles the call end to end where it can, so the firm copes with the call peaks at the start and middle of each month and when new loans arrive.",
+      "checker": "Answers were tested by hand and with automated tests before going to homeowners, and repeat tests catch errors after each change.",
+      "data": "The firm's mortgage servicing records, reached through its own system and connections.",
+      "tool_kind": "AI voice and chat agent (Decagon)",
+      "trust_level": "acts alone",
+      "result": "Over 50% of inbound calls handled by the AI, even in a month when 80,000 loans were added; customer satisfaction about 90%; calls answered in under a minute (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Valon, licensed US mortgage servicer that also builds servicing software; processes over $110B in loans.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Valon",
+          "url": "https://decagon.ai/case-studies/valon",
+          "title": "From compliance to confidence: Valon's AI transformation, Decagon",
+          "quote": "Achieved 50%+ deflection on voice for inbound calls, even when onboarding 80,000 loans in a single month.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Valon",
+          "url": "https://decagon.ai/case-studies/valon",
+          "title": "From compliance to confidence: Valon's AI transformation, Decagon",
+          "quote": "leveraging Decagon’s manual and automated testing frameworks to guarantee responses were always accurate.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-17",
+      "title": "Credit union's AI voice and chat agents answer members from its own knowledge, resolving over 9 in 10 questions",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "AI voice and chat agents in the credit union's contact center answer members' questions, pulling answers from the credit union's own knowledge sources instead of scripted replies, and book appointments. They handle both signed-in and anonymous questions, and members can verify themselves with their debit card.",
+      "checker": "Not stated. Questions the AI can't settle go to live agents, who now have more time for conversations that need a person.",
+      "data": "The credit union's own knowledge sources and member account details once the member is verified.",
+      "tool_kind": "AI voice and chat agents with appointment booking (Eltropy)",
+      "trust_level": "acts alone",
+      "result": "94% of member questions resolved by AI (92% of chats, nearly 93% of calls); chat volume down 67%; voice service level up from 75% to 87% in the first month (vendor press release).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "KeyPoint Credit Union, member-owned credit union with more than 55,000 members and $1.6 billion in assets.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "KeyPoint Credit Union",
+          "url": "https://financialit.net/node/72261",
+          "title": "KeyPoint Credit Union Deploys Eltropy's Agentic AI Platform, Resolving 94% of Member Inquiries, Financial IT",
+          "quote": "KeyPoint deployed AI Voice, AI Chat and Appointment Management across its contact center",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-24",
+          "vendor_claim": true
+        },
+        {
+          "firm": "KeyPoint Credit Union",
+          "url": "https://financialit.net/node/72261",
+          "title": "KeyPoint Credit Union Deploys Eltropy's Agentic AI Platform, Resolving 94% of Member Inquiries, Financial IT",
+          "quote": "Eltropy AI resolved 92% of chat inquiries and nearly 93% of voice inquiries",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-24",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-18",
+      "title": "AI writes the summary of every member call, cutting after-call notes from 2 to 3 minutes to under 30 seconds",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "AI writes a summary of every member call in the credit union's contact center, so agents no longer type up notes by hand after each call. Other AI tools rate how agents handle each call against what drives member satisfaction, and point to possible fraud.",
+      "checker": "Not stated. The contact center VP says agents find the summaries very accurate.",
+      "data": "Recorded member calls in the contact center system.",
+      "tool_kind": "Call summary tool in the contact center software (NICE Enlighten AutoSummary)",
+      "trust_level": "drafts",
+      "result": "After-call work down from 2 to 3 minutes per call to 20 to 30 seconds; 21.6% more calls handled per agent per hour (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Maps Credit Union, an Oregon not-for-profit credit union serving its community for more than 75 years.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Maps Credit Union",
+          "url": "https://nice.com/blog/how-ai-helps-financial-services-modernize-operations-and-drive-member-satisfaction",
+          "title": "How AI helps financial services modernize operations and drive member satisfaction, NICE",
+          "quote": "AutoSummary was a game changer in that it has drastically reduced after call work time from 2 to 3 minutes per call down to 20 to 30 seconds",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-12-10",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Maps Credit Union",
+          "url": "https://nice.com/blog/how-ai-helps-financial-services-modernize-operations-and-drive-member-satisfaction",
+          "title": "How AI helps financial services modernize operations and drive member satisfaction, NICE",
+          "quote": "AutoSummary reduced the need for manual notetaking, reducing average handle time and after-call work.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-12-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-19",
+      "title": "Business bank's AI sorts news-search hits on new customers and drops the irrelevant ones; analysts review what's left",
+      "kind": "use case",
+      "team": "onboarding-and-checks",
+      "task": "When new and existing customers are screened against news coverage (adverse media), AI agents sort the news articles as they come in, discount ones that are irrelevant or out of date, tell apart people with the same or similar names, and explain why each article was flagged or discounted.",
+      "checker": "Compliance analysts review the alerts the AI leaves for them and give it feedback, which improves it and leaves a record of the reasoning for audit.",
+      "data": "News articles returned by adverse media screening on customers and the people behind them.",
+      "tool_kind": "AI agents for screening (Arva AI)",
+      "trust_level": "acts with approval",
+      "result": "84% fewer adverse media alerts needing manual review, and faster customer onboarding (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "OakNorth Bank, UK digital bank for SMEs and fast-growth businesses.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "OakNorth Bank",
+          "url": "https://arva.ai/case-studies/oaknorth-bank-reduces-adverse-media-alerts-by-84-with-arva-ai",
+          "title": "OakNorth Bank Reduces Screening Alerts by 84% With Arva AI, Arva AI",
+          "quote": "Compliance teams were spending countless hours sifting through irrelevant alerts, slowing down customer onboarding and ongoing monitoring.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-08-26",
+          "vendor_claim": true
+        },
+        {
+          "firm": "OakNorth Bank",
+          "url": "https://arva.ai/case-studies/oaknorth-bank-reduces-adverse-media-alerts-by-84-with-arva-ai",
+          "title": "OakNorth Bank Reduces Screening Alerts by 84% With Arva AI, Arva AI",
+          "quote": "distinguishing between individuals with the same or similar names",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-08-26",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-20",
+      "title": "Payments firm's AI agents run the business checks on new applicants; an analyst checks each decision in about 3 minutes",
+      "kind": "use case",
+      "team": "onboarding-and-checks",
+      "task": "For every business applying for an account, AI agents read and translate the company documents (incorporation, ownership, proof of address, ID), check them, research the business online (news, website, social media) and screen it against sanctions and high-risk lists, then propose approve or decline with a full log of the steps. Businesses that don't meet the firm's anti-money-laundering rules are declined automatically.",
+      "checker": "The firm's compliance analysts check each AI decision, using the audit log. Before go-live the analysts shadowed the AI for weeks and fed back on mistakes until it reached the agreed 95% accuracy.",
+      "data": "Documents uploaded by applicants, public web and news sources, company registers, and sanctions and politically exposed person lists.",
+      "tool_kind": "AI agents for business checks (Parcha)",
+      "trust_level": "acts with approval",
+      "result": "Business check reviews went from 30 minutes to 3 minutes per applicant, with 95% accuracy at go-live (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Bancoli, US-based cross-border payments and business accounts firm, founded 2021, serving businesses in over 200 countries.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Bancoli",
+          "url": "https://www.parcha.ai/customer-stories/bancoli",
+          "title": "Bancoli accelerates onboarding with Parcha, Parcha",
+          "quote": "Today, Bancoli’s analysts validate the AI agents’ KYB analysis — a 3-minute task.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Bancoli",
+          "url": "https://www.parcha.ai/customer-stories/bancoli",
+          "title": "Bancoli accelerates onboarding with Parcha, Parcha",
+          "quote": "The same reviews that took analysts thirty minutes to complete now take less than three minutes.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-21",
+      "title": "Payments platform's AI reviews hundreds of new merchants a month and helps clear sanctions alerts; the compliance team takes the hard cases",
+      "kind": "use case",
+      "team": "onboarding-and-checks",
+      "task": "For new merchants, the AI reviews what the business does, what it sells and how risky its industry is, fills in extra details (merchant category, website review), and writes up high-risk customer reviews. Compliance analysts also use it to work through sanctions, politically exposed person and news-screening alerts.",
+      "checker": "The compliance team, which now spends its time on the nuanced cases that need a person.",
+      "data": "Merchant applications, merchants' websites and product listings, and sanctions and news screening alerts.",
+      "tool_kind": "AI compliance agents (Bretton AI, formerly Greenlite AI)",
+      "trust_level": "drafts",
+      "result": "About 2,500 hours saved in the first year across merchant checks, sanctions screening reviews and periodic reviews; over 1,000 businesses enriched with onboarding details (vendor story; the page also says 2,600 hours).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "HitPay, Singapore payments platform serving over 20,000 merchants.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "HitPay",
+          "url": "https://www2.bretton.com/case-studies/hitpay-case-study",
+          "title": "HitPay saves over 2,500 hours a year with Bretton AI's compliance AI, Bretton AI",
+          "quote": "Bretton AI helped HitPay review the nature of business, product listings and industry risks of hundreds of new merchants a month",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "HitPay",
+          "url": "https://www2.bretton.com/case-studies/hitpay-case-study",
+          "title": "HitPay saves over 2,500 hours a year with Bretton AI's compliance AI, Bretton AI",
+          "quote": "HitPay compliance analysts used Bretton AI to resolve name screening alerts significantly more effectively than before.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-25",
+      "title": "Small-business bank's AI agent reviews money-movement alerts and closes the harmless ones; the risk team spot-checks a sample each month",
+      "kind": "use case",
+      "team": "risk-and-fraud",
+      "task": "An AI agent reviews transaction-monitoring alerts on the queues the fraud team picked. It checks whether the money moving fits the business the customer said it runs (by its industry code), looks up who the customer is paying or being paid by, writes a short explanation of its reasoning, and closes the alerts it judges to be false alarms. Everything else goes to an analyst, who starts from the AI's write-up.",
+      "checker": "The risk team ran the agent's recommendations alongside their own decisions for about two months before letting it close alerts. Every month they pull a random 10% of the alerts it closed and review them by hand, and they adjust the agent when a review finds something to fix.",
+      "data": "Transaction monitoring alerts, account transactions, the customer's declared industry, and online research on the people and firms on the other side of each payment.",
+      "tool_kind": "AI agent inside a fraud and anti-money-laundering monitoring tool (Unit21)",
+      "trust_level": "acts alone",
+      "result": "At its peak the agent closed 40% of alerts as false alarms; on these queues international activity alerts close 98% faster and fast in-and-out (velocity) alerts 66% faster than in the 90 days before (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "small",
+      "sells_by": "unknown",
+      "about": "Lili, New York online bank and accounting app for small businesses, founded 2018, has served 200,000 businesses.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Lili",
+          "url": "https://www.unit21.ai/customers/lili-bank",
+          "title": "How Lili cleared 40% of its alerts automatically with Unit21's AI Agent, Unit21",
+          "quote": "At its peak, the AI Agent automatically resolved 40% of Lili's alerts as false positives.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Lili",
+          "url": "https://www.unit21.ai/customers/lili-bank",
+          "title": "How Lili cleared 40% of its alerts automatically with Unit21's AI Agent, Unit21",
+          "quote": "every month, the team pulls a random 10% of auto-closed alerts and reviews them by hand.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-26",
+      "title": "Small-business banking app watches device and behaviour signals and asks for a quick text-code check instead of blocking risky card payments",
+      "kind": "use case",
+      "team": "risk-and-fraud",
+      "task": "Device and behaviour checks watch customers from account opening through funding to each card payment. When a card payment looks suspicious, the customer is asked to confirm it with a one-time code or text message instead of getting a hard decline. Novo's own data team feeds the vendor's machine-learned signals into its in-house fraud models, which it keeps improving.",
+      "checker": "The fraud team writes and tests its own rules against the last 30, 60 or 90 days of payments before putting them live. Who reviews individual decisions is not stated.",
+      "data": "Card payments, account opening and funding events, device and behaviour data from the app, and the vendor's machine-learned signals.",
+      "tool_kind": "Fraud scoring tool with machine learning and device and behaviour checks (Sardine), plus Novo's own fraud models",
+      "trust_level": "acts alone",
+      "result": "Unauthorised disputes down more than 90%; 84% of payments that would have been blocked are now recovered after the customer confirms them (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "small",
+      "sells_by": "unknown",
+      "about": "Novo, online banking and finance platform for small businesses; has served more than 250,000 small businesses.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Novo",
+          "url": "https://www.sardine.ai/customers/novo",
+          "title": "How Novo reduced unauthorized disputes by over 90%, Sardine",
+          "quote": "Novo's in-house data engineering expertise, combined with access to Sardine's machine learning feature store, means the team can continuously improve its own models",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Novo",
+          "url": "https://www.sardine.ai/customers/novo",
+          "title": "How Novo reduced unauthorized disputes by over 90%, Sardine",
+          "quote": "The response to that threat is machine learning, not just rules.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

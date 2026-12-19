@@ -8,7 +8,7 @@
     "marketing": "Marketing",
     "meetings": "Meetings"
   },
-  "library_version": "118",
+  "library_version": "298",
   "count": 67,
   "part": 2,
   "parts": 3,
@@ -93,6 +93,8 @@
           "title": "AI Development and Customer Data Policy, FlowFuse Handbook",
           "quote": "Do not share customer data with AI tools except as explicitly permitted by this policy.",
           "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-02-18",
           "vendor_claim": false
         },
         {
@@ -238,6 +240,16 @@
           "title": "How Old Dominion Freight Line Uses Jasper to Deliver on its Brand Promise, Jasper",
           "quote": "Jasper now supports OD's content creation across the board: blog posts, social media, SEO, email, internal communications, and executive quotes.",
           "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Old Dominion Freight Line",
+          "url": "https://www.jasper.ai/blog/old-dominion-freight-line",
+          "title": "How Jasper Helped Old Dominion Freight Line Scale Expert Content",
+          "quote": "We're putting that brief right into Jasper and Jasper's then helping us get to content so much faster so that we can then improve our search ranking",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-09-10",
           "vendor_claim": true
         }
       ]
@@ -776,6 +788,8 @@
           "title": "Cursor, Notion",
           "quote": "onboarding buddy for new hires, surfacing relevant documents and context they didn't even know existed",
           "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-23",
           "vendor_claim": true
         }
       ]

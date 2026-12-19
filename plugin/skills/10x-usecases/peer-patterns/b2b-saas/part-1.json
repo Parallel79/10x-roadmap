@@ -12,7 +12,7 @@
     "people": "People",
     "it-and-security": "IT and security"
   },
-  "library_version": "118",
+  "library_version": "298",
   "count": 68,
   "how_to_use": [
     "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. For sells_by, \"sales-team\" and \"mix\" match each other. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
@@ -263,6 +263,8 @@
           "title": "Owner customer story, Salesforce",
           "quote": "Reps just click a button in Slack, and their updates are done.",
           "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-30",
           "vendor_claim": true
         }
       ]
@@ -371,6 +373,16 @@
           "title": "ComplyCube case study, Vanta",
           "quote": "it creates a very good first draft. We then review and refine it.",
           "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "ComplyCube",
+          "url": "https://www.vanta.com/resources/a-better-way-to-complete-security-questionnaires",
+          "title": "3 ways real companies complete security questionnaires faster",
+          "quote": "With Questionnaire Automation, the team at ComplyCube relies on AI-generated answers to provide a first-draft response to all incoming questionnaires.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-10-18",
           "vendor_claim": true
         }
       ]

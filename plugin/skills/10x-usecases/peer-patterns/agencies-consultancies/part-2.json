@@ -1,0 +1,588 @@
+{
+  "industry": "agencies-consultancies",
+  "name": "Agencies and consultancies (marketing, design, consulting)",
+  "teams": {
+    "winning-work": "Winning work (pitches and proposals)",
+    "strategy-and-research": "Strategy and research",
+    "creative-and-production": "Creative and production",
+    "media-and-performance": "Media and performance",
+    "client-service-and-delivery": "Client service and delivery",
+    "client-reporting": "Reporting to clients",
+    "resourcing-and-scheduling": "Resourcing and scheduling",
+    "finance": "Finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 40,
+  "part": 2,
+  "parts": 2,
+  "count_in_part": 17,
+  "entries": [
+    {
+      "id": "AG-28",
+      "title": "Agency's AI agents draft each client's monthly report and commentary; analysts review and sign off",
+      "kind": "use case",
+      "team": "client-reporting",
+      "task": "One AI agent per client drafts the monthly performance report on a schedule, pulling the month's data from every connected source and writing the wins, watch-outs and recommendations in the style of past reports. A second agent sends a daily digest of the biggest changes across all clients, and agents do the first pass on client questions.",
+      "checker": "The two-person analytics team reviews each draft, asks the agent to dig deeper or recheck numbers, adds client context and signs it off before it reaches the client.",
+      "data": "Ad and analytics data connected to the reporting tool, each client's past reports and the agency's own campaign groupings.",
+      "tool_kind": "AI agents inside a marketing reporting tool (Whatagraph IQ Agents)",
+      "trust_level": "drafts",
+      "result": "A regular monthly report fell from 10 to 15 hours to about four, review included; 70+ hours a month back for 12 clients; reports out in 1 to 2 weeks instead of 3 to 4 (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GKV, full-service communications agency (advertising, branding, digital, PR) in Baltimore, US, over 30 years old.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "GKV",
+          "url": "https://whatagraph.com/case-studies/gkv",
+          "title": "How GKV Got Back 70+ Hours a Month to Deliver Deeper Analysis and Strategic Recommendations for Clients, Whatagraph",
+          "quote": "Built a specialist IQ Agent for each client that drafts monthly reports and narratives on a schedule",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "GKV",
+          "url": "https://whatagraph.com/case-studies/gkv",
+          "title": "How GKV Got Back 70+ Hours a Month to Deliver Deeper Analysis and Strategic Recommendations for Clients, Whatagraph",
+          "quote": "Anna's team reviews it, pushes it deeper, and signs it off before it reaches the client.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-29",
+      "title": "Digital agency's specialists describe a report chart in plain words and AI builds it; AI answers client data questions in meetings",
+      "kind": "use case",
+      "team": "client-reporting",
+      "task": "Specialists mark a space in a client report and describe the chart or table they want in plain words (type, figures, date range, filters), and AI builds it. In client meetings, the co-founder asks the report's AI chat for figures instead of promising to get back to the client.",
+      "checker": "Not stated. The specialist who asked for the chart, or the person in the meeting, sees the result.",
+      "data": "Clients' ad, search and analytics data connected to the reporting tool; report templates per client type.",
+      "tool_kind": "AI features inside a marketing reporting tool (Whatagraph IQ widget creator and chat)",
+      "trust_level": "drafts",
+      "result": "No figure for the AI features; the co-founder says they save the specialists time and energy (vendor story).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Maatwerk Online, full-service digital agency in Rotterdam (SEO, paid search, social ads, web), team of 28, over 100 clients.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Maatwerk Online",
+          "url": "https://whatagraph.com/case-studies/maatwerk-online",
+          "title": "How Maatwerk Online Saves 100 Hours a Month and Automates Reporting with AI, Whatagraph",
+          "quote": "describe the widget they want in plain language—type, metrics, time range, filters—and Whatagraph builds it automatically",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Maatwerk Online",
+          "url": "https://whatagraph.com/case-studies/maatwerk-online",
+          "title": "How Maatwerk Online Saves 100 Hours a Month and Automates Reporting with AI, Whatagraph",
+          "quote": "Instead of saying, ‘Let me get back to you,’ you can just ask the AI chatbot and get the numbers right away.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-31",
+      "title": "AI agent checks the studio's bookings every day, flags free hours in Slack and helps project managers fill them",
+      "kind": "use case",
+      "team": "resourcing-and-scheduling",
+      "task": "An AI agent, set up as a virtual studio manager, reviews changes to the agency's resource bookings every day and posts in Slack what has shifted, which hours are unused and where there are openings later in the week or next week. Project managers reply in the thread to ask it to pencil someone onto a project or weigh a change against budgets and availability. At the end of each week, agents also compare booked hours with the time people actually had free after meetings and time off.",
+      "checker": "Account and project managers act on its updates; the agency still holds resourcing meetings about twice a week to review bookings.",
+      "data": "Resource bookings, projects and budgets in the agency's project and resourcing tool, plus team calendars.",
+      "tool_kind": "AI agent in the agency's project and resourcing tool (Productive), working in Slack; AI assistant (Claude) connected to the same data for reports",
+      "trust_level": "suggests",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Interstate, brand and technology agency with studios in London and Manama, Bahrain; 43 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Interstate",
+          "url": "https://productive.io/customer-stories/how-interstate-uses-productive-ai-to-improve-resource-utilization-and-streamline-studio-operations/",
+          "title": "How Interstate Uses Productive AI to Improve Resource Utilization and Streamline Studio Operations, Productive",
+          "quote": "Every day, the agent reviews changes to our resource bookings and provides the team with a breakdown of what has shifted and its potential impact.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-12-01",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-32",
+      "title": "Operations director tells AI what bookings to change; resourcing takes about 5% of the time it did",
+      "kind": "use case",
+      "team": "resourcing-and-scheduling",
+      "task": "The operations director, the only person who books staff onto projects, asks an AI assistant in plain words to create, move, split or reassign resource bookings, for example copying bookings from an old project to a renewal, marking them tentative, or working around someone's absence. She also pastes plans from the firm's estimate spreadsheets so the AI sets up the project budget and bookings, and has it update contractor cost rates.",
+      "checker": "The operations director gives each instruction and sees the result; no separate review is stated.",
+      "data": "Resource bookings, projects, budgets and contractor cost rates in the firm's project and resourcing tool, plus its Excel estimate and planning templates.",
+      "tool_kind": "AI assistant in the firm's project and resourcing tool (Productive)",
+      "trust_level": "acts with approval",
+      "result": "Resourcing now takes about 5% of the time it used to (the operations director's estimate, vendor-published).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Anchora, Australian consultancy that helps clients with AI and automation; 37 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Anchora",
+          "url": "https://productive.io/customer-stories/how-anchora-cut-resourcing-admin-time-with-productive-ai/",
+          "title": "How Anchora Cut Resourcing Admin Time With Productive AI, Productive",
+          "quote": "Instead of manually creating, moving, or editing resource bookings, I give AI instructions on what I want to happen.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-11",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-33",
+      "title": "AI books the right people onto a project's tasks and checks their calendars for clashes",
+      "kind": "use case",
+      "team": "resourcing-and-scheduling",
+      "task": "Instead of booking staff task by task, the operations team asks AI to look at the tasks that need doing and book the right people, in bulk. It can check a person's calendar to see whether the bookings are realistic and suggest changes when someone lacks capacity.",
+      "checker": "The operations team asks for and reviews the bookings; the source does not describe a formal check.",
+      "data": "Project tasks, resource bookings and staff calendars in the agency's project and resourcing tool.",
+      "tool_kind": "AI assistant in the agency's project and resourcing tool (Productive)",
+      "trust_level": "acts with approval",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Weidert Group, US marketing agency (HubSpot partner) for industrial manufacturers and other B2B firms; 27 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Weidert Group",
+          "url": "https://productive.io/customer-stories/how-weidert-group-is-using-productive-ai-to-simplify-agency-operations-and-save-hours-on-project-setup/",
+          "title": "How Weidert Group Is Using Productive AI to Simplify Agency Operations and Save Hours on Project Setup, Productive",
+          "quote": "Instead of clicking through task after task to schedule work, we can ask Productive AI to look at the tasks that need to be completed and book the appropriate people.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-11",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-34",
+      "title": "AI agent turns weekly timesheets into client invoices; the operations team reconciles them",
+      "kind": "use case",
+      "team": "finance",
+      "task": "An AI agent takes the consultancy's weekly timesheet data, works out the amounts under each client's arrangement (prepaid, postpaid, or hours and days bought in advance), creates the invoices and their line items in the firm's format, and passes them to the accounting software.",
+      "checker": "The operations team reconciles the figures by hand; on the first run they balanced.",
+      "data": "Weekly timesheets and project billing terms in the firm's project and resourcing tool; invoices and payments go through its accounting software (Xero).",
+      "tool_kind": "AI agent in the firm's project and resourcing tool (Productive), linked to accounting software (Xero)",
+      "trust_level": "drafts",
+      "result": "The first run balanced against the team's manual reconciliation (vendor-published).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Lánluas Consulting, Sydney-based consultancy for TechnologyOne business systems in Australia, New Zealand, the UK and Ireland; 50 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Lánluas Consulting",
+          "url": "https://productive.io/customer-stories/how-lanluas-consulting-used-ai-to-simplify-migration-automate-invoicing-and-transform-operations/",
+          "title": "How Lánluas Consulting Used AI to Simplify Migration, Automate Invoicing, and Transform Operations, Productive",
+          "quote": "We operate on weekly timesheets, so the agent takes that information, processes it, generates the invoices, and creates the individual line items.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-29",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-35",
+      "title": "AI creates the month-end retainer invoices for small clients; staff spot-check 50 in half an hour",
+      "kind": "use case",
+      "team": "finance",
+      "task": "At month end, AI connected to the agency's project tool helps close retainer budgets, create invoices and check for discrepancies. For smaller clients it mass-creates and finalises the invoices alongside the tool's own automations, and staff spot-check them. The same set-up checks time entries against calendars and flags thin notes.",
+      "checker": "Staff spot-check the invoices; the operations director oversees the process.",
+      "data": "Client retainer budgets, time entries and invoices in the agency's project tool, plus Google Calendar.",
+      "tool_kind": "AI assistant (Claude) connected to the agency's project tool (Productive)",
+      "trust_level": "acts with approval",
+      "result": "More than 50 invoices created and spot-checked in about 30 minutes, against about half a day before (vendor-published).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Medico Digital, London healthcare marketing agency (web design, SEO, medical copywriting, digital ads); 27 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Medico Digital",
+          "url": "https://productive.io/customer-stories/how-medico-digital-is-putting-ai-to-work-across-the-agency/",
+          "title": "How Medico Digital Is Putting AI to Work Across the Agency, Productive",
+          "quote": "we can now create and spot-check more than 50 invoices in around 30 minutes",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-14",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-36",
+      "title": "AI posts each project's budget, margin and next week's bookings to its Slack channel every Friday",
+      "kind": "use case",
+      "team": "finance",
+      "task": "Every Friday a scheduled AI task pulls each project's figures from the agency's project tool and posts an update in that project's Slack channel, with time spent, budget used, margin against target and who is booked next week. Project managers can also ask the AI how a client's budget is doing, comparing tracked and booked time with the days sold. The CFO uses AI to help write the scripts that match incoming payments to open invoices, but keeps the matching itself to fixed scripts, not AI.",
+      "checker": "Not stated.",
+      "data": "Project budgets, time tracked and booked, and margins in the agency's project tool.",
+      "tool_kind": "AI assistant (Claude) connected to the agency's project tool (Productive), posting to Slack",
+      "trust_level": "acts alone",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "COBE, digital and UX/UI design agency; the story lists 80 employees and Germany.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "COBE",
+          "url": "https://productive.io/customer-stories/how-cobe-is-bringing-ai-into-project-management-and-financial-operations-with-productive/",
+          "title": "How COBE Is Bringing AI Into Project Management and Financial Operations With Productive, Productive",
+          "quote": "Every Friday, a scheduled Claude task retrieves project information from Productive and posts an update to the relevant project’s Slack channel.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-12-15",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-37",
+      "title": "AI agents sit over the firm's methods so consultants find the right framework; champions and drop-in sessions drive uptake",
+      "kind": "use case",
+      "team": "people",
+      "task": "Custom AI agents sit over the consultancy's own methods, so consultants can ask for the right frameworks, templates and guidance instead of searching through files. The firm rolled the tools out with adoption champions, regular training and drop-in sessions, and a strand of its plan looks at which junior skills must change, be built or be hired.",
+      "checker": "Not stated. The firm says staff feedback is used to refine how the agents behave, and that quality and oversight for clients stay with people.",
+      "data": "The firm's internal methods, frameworks, templates and guidance documents.",
+      "tool_kind": "Custom AI agents and AI assistants built into everyday office tools (Excel, PowerPoint)",
+      "trust_level": "suggests",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "LACE Partners, UK boutique HR, workforce and payroll consultancy; \"just over 100 people\".",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "LACE Partners",
+          "url": "https://www.consultancy.uk/news/41021/rethinking-consulting-in-the-age-of-ai-agents",
+          "title": "Rethinking consulting in the age of Gen AI and AI agents, Consultancy.uk",
+          "quote": "bespoke AI agents have been built to sit over internal methodologies, allowing consultants to surface the right frameworks, templates and guidance on demand",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-07-29",
+          "vendor_claim": false
+        },
+        {
+          "firm": "LACE Partners",
+          "url": "https://www.consultancy.uk/news/41021/rethinking-consulting-in-the-age-of-ai-agents",
+          "title": "Rethinking consulting in the age of Gen AI and AI agents, Consultancy.uk",
+          "quote": "We implemented an internal governance model with adoption champions, regular training and drop-in sessions.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-07-29",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-38",
+      "title": "AI answers HR questions and finds past project work, so new consultants get up to speed without asking around",
+      "kind": "use case",
+      "team": "people",
+      "task": "An AI assistant answers consultants' questions with one sourced answer drawn from about 100,000 files from 20 years of project work, respecting who may see what. Staff also built an HR agent that gives the latest HR information without contacting HR, which the firm says is especially useful for new joiners.",
+      "checker": "Not stated. Answers cite their source files.",
+      "data": "About 100,000 files of past project work and internal documents spread across SharePoint, Teams and personal drives; the firm's HR information.",
+      "tool_kind": "AI workplace search and assistant with staff-built agents (Glean)",
+      "trust_level": "suggests",
+      "result": "80% of staff using it in the week after rollout; 1.5+ hours of search time saved per employee per week; 65% faster onboarding (vendor-published).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Stern Stewart & Co., independent strategy consulting boutique with more than 20 years of projects.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Stern Stewart & Co.",
+          "url": "https://www.glean.com/resources/customer-stories/stern-stewart-co",
+          "title": "How Stern Stewart uses Glean to turn 20 years of enterprise context into faster client value, Glean",
+          "quote": "Employees use this bot to instantly get the latest HR information without contacting HR directly, an especially valuable resource for onboarding employees navigating the firm for the first time.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Stern Stewart & Co.",
+          "url": "https://www.glean.com/resources/customer-stories/stern-stewart-co",
+          "title": "How Stern Stewart uses Glean to turn 20 years of enterprise context into faster client value, Glean",
+          "quote": "This made getting new consultants up to speed the firm's real bottleneck.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-39",
+      "title": "Recruiters use AI to write job ads, candidate messages and interview questions, and to take interview notes",
+      "kind": "use case",
+      "team": "people",
+      "task": "The consulting group's recruiters use an AI assistant to write job descriptions for LinkedIn, sharpen targeted messages to candidates, draft interview questions tailored to each candidate, and record and write up first interviews so the notes can be shared with the managers doing second interviews.",
+      "checker": "The recruiters, who send the messages and run the interviews; managers read the notes before second-stage interviews.",
+      "data": "Job requirements, candidate profiles on LinkedIn, and recorded first-round interviews in Microsoft Teams.",
+      "tool_kind": "AI assistant in office and meeting software (Microsoft 365 Copilot)",
+      "trust_level": "drafts",
+      "result": "Recruiters see 10 to 20% more responses from the right candidates to their LinkedIn messages (vendor-published).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Talan, international technology and consulting group; 10,000+ employees per the story.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Talan",
+          "url": "https://www.microsoft.com/en/customers/story/24169-talan-microsoft-365-copilot",
+          "title": "Talan customer story, Microsoft",
+          "quote": "By using Copilot to optimize targeted messages on LinkedIn, our recruiters see 10 to 20 percent more responses from the right candidates",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-05-26",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Talan",
+          "url": "https://www.microsoft.com/en/customers/story/24169-talan-microsoft-365-copilot",
+          "title": "Talan customer story, Microsoft",
+          "quote": "Recruitment use cases include writing job descriptions to post on LinkedIn, research, ideation, and text generation as well as using Copilot to generate interview questions.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-05-26",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-40",
+      "title": "Staff in any role write and share AI skills; an agent sorts them and approvers check them before everyone gets them",
+      "kind": "use case",
+      "team": "people",
+      "task": "Employees in every role and region can write reusable instructions (\"skills\") for the firm's AI assistant without technical know-how. They submit a skill, an AI agent formats and files it, approvers review it, and approved skills are published so everyone's AI assistant can use them.",
+      "checker": "Named approvers review each submitted skill before it is published.",
+      "data": "Skills written by employees, kept in the firm's workspace with its knowledge bases and brand guidelines.",
+      "tool_kind": "Workspace AI agents (Notion) feeding an AI assistant (Claude)",
+      "trust_level": "acts with approval",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Brainlabs, full-service media agency with more than 1,000 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Brainlabs",
+          "url": "https://www.notion.com/customers/brainlabs",
+          "title": "Brainlabs customer story, Notion",
+          "quote": "Brainlabs wanted employees across every job function and region to be able to develop and share Claude skills, all without requiring anyone to touch a terminal.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-05-13",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Brainlabs",
+          "url": "https://www.notion.com/customers/brainlabs",
+          "title": "Brainlabs customer story, Notion",
+          "quote": "Employees submit skills, an agent formats and categorizes them, approvers review in Notion, then everything is pushed to GitHub and back into Claude automatically.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-05-13",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-41",
+      "title": "AI agent posts each job applicant to the leaders' chat; one emoji from a leader and it drafts an email inviting the candidate to book a call",
+      "kind": "use case",
+      "team": "people",
+      "task": "When someone applies, an AI agent posts the application and portfolio into the team chat. A leader reviews it and reacts with an emoji; the agent then drafts an email with that leader's calendar link so the candidate can book a call, and updates the talent database.",
+      "checker": "The agency's leadership team reviews every applicant and decides who gets a call.",
+      "data": "Application forms (role, portfolio, availability, time zone, interests), the team chat, leaders' calendar links and the agency's talent database.",
+      "tool_kind": "Workspace AI agent (Notion) connected to team chat (Slack)",
+      "trust_level": "drafts",
+      "result": "A job post that reached a quarter of a million people brought in thousands of applications; the team says it would have been \"completely unmanageable\" without the agents (vendor-published).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Little Plains, design and brand studio for early-stage companies, founded by Gin Lane founder Emmett Shine.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Little Plains",
+          "url": "https://www.notion.com/customers/little-plains",
+          "title": "Little Plains customer story, Notion",
+          "quote": "when someone applies, a Notion agent sends a Slack with the candidate's portfolio. The leadership team can add their special emoji to automatically email the candidate to book a call.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-03",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Little Plains",
+          "url": "https://www.notion.com/customers/little-plains",
+          "title": "Little Plains customer story, Notion",
+          "quote": "The post reached a quarter-million people and brought thousands of applications into Slack and Notion.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-03",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-42",
+      "title": "Anyone can build an AI agent, but first writes a brief saying what it may use and where a person stays in control",
+      "kind": "governance",
+      "team": "people",
+      "task": "The studio wants everyone, not only technical staff, to try building AI agents. Before anyone builds one, they write a short brief covering what the agent should help with, how it should work, what information it may use and where a person must stay in control. Briefs and agents sit in one shared hub, so the team can see what is being built and spot two people solving the same problem.",
+      "checker": "The shared hub makes every brief and agent visible to the whole team.",
+      "data": "Agent briefs and the agents themselves, kept in the studio's shared workspace.",
+      "tool_kind": "Shared workspace hub for AI agent briefs (Notion)",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Little Plains, design and brand studio for early-stage companies.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Little Plains",
+          "url": "https://www.notion.com/customers/little-plains",
+          "title": "Little Plains customer story, Notion",
+          "quote": "they write down what it should help with, how it should work, what information it can use, and where a person needs to stay in control.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-03",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-43",
+      "title": "AI agents draft each client's weekly report and suggested ad changes; specialists approve or delete each one",
+      "kind": "use case",
+      "team": "client-reporting",
+      "task": "Every Monday an agent copies each client's report template and fills in the week's numbers. A scoring script shortlists the best and worst ads, then an AI agent, working from the agency's own written rules, writes short notes on what stands out and puts suggested ad changes into the weekly client report, in Dutch.",
+      "checker": "A specialist opens each report and checks every suggested change. Approved ones are made in the ad account and stay in the report; rejected ones are deleted. The next week the agent compares what it suggested with what the specialist kept.",
+      "data": "Meta Ads, Google Ads and other ad channel data pulled into the reporting tool, plus the agency's own rules and scoring scripts kept on GitHub.",
+      "tool_kind": "AI agents inside a marketing reporting tool (Whatagraph IQ Agents), using the agency's own instructions",
+      "trust_level": "drafts",
+      "result": "Time saved not yet measured; specialists spend the freed client hours on deeper analysis and new tests (vendor story).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sababa team, a ten-person Dutch performance marketing team that works as an extension of its clients' businesses.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Sababa team",
+          "url": "https://whatagraph.com/case-studies/sababa-team",
+          "title": "How Sababa team Uses Whatagraph IQ Agents to Make More Room for Proactive Client Work, Whatagraph",
+          "quote": "Agents draft the first pass of weekly reports and optimizations using reliable data from Whatagraph",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Sababa team",
+          "url": "https://whatagraph.com/case-studies/sababa-team",
+          "title": "How Sababa team Uses Whatagraph IQ Agents to Make More Room for Proactive Client Work, Whatagraph",
+          "quote": "Specialists review every output and make decisions.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-44",
+      "title": "Five-person agency's own AI platform drafts weekly client reports in seconds; the team reviews before sending",
+      "kind": "use case",
+      "team": "client-reporting",
+      "task": "The founder built the agency's own client platform on top of its prepared marketing data. AI drafts the weekly client report for the team to check. The same platform lets clients ask questions about their own results, such as leads, spend and website visits month on month; that client side was still in early testing with a handful of clients.",
+      "checker": "The team reviews and refines each drafted report before it goes to the client.",
+      "data": "Each client's ad and marketing data, cleaned and mapped in a marketing data tool (Funnel) and read by the AI through a connector.",
+      "tool_kind": "The agency's own AI client platform (FoxFlow), reading data from a marketing data tool (Funnel) through its connector for AI tools",
+      "trust_level": "drafts",
+      "result": "A weekly client report that was put together by hand is now drafted in 20 to 30 seconds; the founder says it takes 95 percent of that work off the team. Early results from a new platform (vendor story).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Brands Media, a growth advertising agency on Australia's Gold Coast, about two and a half years old, team of five.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Brands Media",
+          "url": "https://funnel.io/case-studies/brands-media",
+          "title": "How Brands Media built an AI-powered client platform with Funnel, Funnel",
+          "quote": "Cut weekly report drafting to 20 to 30 seconds, with the team reviewing before delivery",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Brands Media",
+          "url": "https://funnel.io/case-studies/brands-media",
+          "title": "How Brands Media built an AI-powered client platform with Funnel, Funnel",
+          "quote": "can now be drafted in 20 to 30 seconds, with the team reviewing and refining the output before delivery",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-45",
+      "title": "Agency director asks the reporting tool's AI about each client's results before client meetings",
+      "kind": "use case",
+      "team": "client-reporting",
+      "task": "The director of client success asks the AI built into the reporting tool questions about a client's report, instead of logging into each ad and email platform, so she arrives at client meetings already knowing what the numbers mean and what to recommend.",
+      "checker": "Not stated. The director uses the answers herself to prepare her advice to the client.",
+      "data": "Scheduled client reports pulling Google Ads, Meta, Google Business Profile and email marketing data.",
+      "tool_kind": "AI assistant inside a client reporting tool (Swydo AI)",
+      "trust_level": "suggests",
+      "result": "The director says getting to the same point by logging into each platform took five times as long. The team's four hours a week back came from scheduled reports, not from the AI (vendor story).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Solutions for Growth, a 16-year-old marketing agency in Stamford, Connecticut, US, with 14 team members.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Solutions for Growth",
+          "url": "https://www.swydo.com/customer-testimonials/solutions-for-growth/",
+          "title": "Automated Client Reporting for Marketing Agencies: How Solutions for Growth Saves 4 Hours Weekly With Swydo AI, Swydo",
+          "quote": "With Swydo AI, a tool redefining automated client reporting for marketing agencies, she queries a report directly.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-04",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Solutions for Growth",
+          "url": "https://www.swydo.com/customer-testimonials/solutions-for-growth/",
+          "title": "Automated Client Reporting for Marketing Agencies: How Solutions for Growth Saves 4 Hours Weekly With Swydo AI, Swydo",
+          "quote": "Now I can just start with what the data means",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-04",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

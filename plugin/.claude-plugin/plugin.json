@@ -1,7 +1,7 @@
 {
   "name": "10x-usecases",
   "displayName": "10xUsecases",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Builds an AI blueprint for your company in one short conversation. It shows what similar firms already do with AI, by function, from Parallel79's curated 10xUsecases library, you pick what fits and name the problem slowing you down most, and it builds your blueprint from those, confirms it one quick question at a time, and ends with one recommended first pilot and a way to measure it.",
   "author": {
     "name": "Parallel79",

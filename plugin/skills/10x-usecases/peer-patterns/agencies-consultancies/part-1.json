@@ -1,0 +1,700 @@
+{
+  "industry": "agencies-consultancies",
+  "name": "Agencies and consultancies (marketing, design, consulting)",
+  "teams": {
+    "winning-work": "Winning work (pitches and proposals)",
+    "strategy-and-research": "Strategy and research",
+    "creative-and-production": "Creative and production",
+    "media-and-performance": "Media and performance",
+    "client-service-and-delivery": "Client service and delivery",
+    "client-reporting": "Reporting to clients",
+    "resourcing-and-scheduling": "Resourcing and scheduling",
+    "finance": "Finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 40,
+  "how_to_use": [
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. For sells_by, \"sales-team\" and \"mix\" match each other. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
+    "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
+    "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
+    "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
+    "Prefer entries whose newest source is within 24 months."
+  ],
+  "part": 1,
+  "parts": 2,
+  "count_in_part": 23,
+  "entries": [
+    {
+      "id": "AG-01",
+      "title": "Agency CEO writes a whole pitch alone with ChatGPT, loaded with the client's reports and past winning work",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "For a global client's request for information and the full pitch that followed (RFI and RFP), the CEO built ChatGPT projects filled with strategy books, his own past strategies, work that had won assignments, ad tech material and three years of quarterly reports for the client and its competitors. He used it as a research partner, for example to work out the client's revenue drivers and the matching measures for its CEO, and wrote the whole pitch himself; a designer only did the layout at the end.",
+      "checker": "The CEO himself; he says about 80% of the output confirmed things he needed clarity on. A designer finished the look.",
+      "data": "Strategy books, the agency's past strategies and winning pitches, the client's and competitors' quarterly reports, ad tech and marketing tech material.",
+      "tool_kind": "General AI chat assistant with project libraries (ChatGPT)",
+      "trust_level": "drafts",
+      "result": "The RFI response got the agency through to the RFP stage; it did not win the final RFP because it lacks offices in all the markets. The CEO says he scaled himself by at least a factor of 10.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Media By Mother, the media agency of the independent creative agency Mother; CEO Dave Gaines.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Media By Mother",
+          "url": "https://digiday.com/media-buying/how-media-by-mothers-ceo-wrote-a-quick-noteworthy-pitch-over-the-holidays-using-generative-ai/",
+          "title": "How Media By Mother's CEO wrote a quick, noteworthy pitch using generative AI, Digiday",
+          "quote": "I built another channel which was full of all the quarterly business reports for the client’s brief and all of its competitors.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-02-12",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-02",
+      "title": "Agency's own AI tool drafts answers to new-business questionnaires from ten years of past documents",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "The agency built an AI tool, part of its own platform, that drafts responses to requests for information (RFIs) from prospective clients. It was built from a decade of the agency's archived documents and writes in the voice of the agency's CEO.",
+      "checker": "Not stated.",
+      "data": "About ten years of the agency's archived documents.",
+      "tool_kind": "Firm-built AI platform with an RFI response tool (Alchemy.Ai)",
+      "trust_level": "drafts",
+      "result": "The agency says it cuts the time and internal coordination for new-business responses from days to 90 minutes.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GALE, a Stagwell-owned creative and media agency of almost 800 people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "GALE",
+          "url": "https://www.stagwellglobal.com/gale-rearchitects-agency-with-artificial-intelligence-at-core/",
+          "title": "GALE Rearchitects Agency with Artificial Intelligence at Core, Stagwell",
+          "quote": "New Business: Leveraging a decade of archival documents to create an RFI response tool, trained on the voice of GALE’s CEO.",
+          "source_type": "firm's own account",
+          "year": 2024,
+          "date": "2024-03-21",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-03",
+      "title": "Solo agency founder has AI research prospects and draft proposals from her call notes and templates",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "The founder uses Gemini to go through her discovery call notes and recordings, work emails and documents to research a prospective client and its industry, then asks it for a first draft of the proposal using templates she made. A meeting note-taker records how the prospect reacted in calls, and she reworks the parts they tuned out of before sending.",
+      "checker": "The founder reviews and reworks each draft before sending it.",
+      "data": "Discovery call notes and recordings, work email, Google Docs, her own proposal templates.",
+      "tool_kind": "General AI assistant (Google Gemini) and an AI meeting note-taker (Read AI)",
+      "trust_level": "drafts",
+      "result": "She says writing a proposal used to take more than a week and now takes a day or less.",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "B.D.Y. CONSULT, a full-service boutique marketing agency run by its founder, Adebukola Ajao, as a one-person business.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "B.D.Y. CONSULT",
+          "url": "https://www.businessinsider.com/pr-agency-solopreneurs-using-ai-for-client-service",
+          "title": "Founders of boutique marketing and communications agencies tap AI tools to write proposals and build a 'scrappy CRM', Business Insider",
+          "quote": "She uses Google's Gemini to comb through her discovery call notes and recordings, work emails, and Google Docs.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-03-17",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-04",
+      "title": "AI deep research gets pitch teams up to speed on a prospect's brand and market within a pitch deadline",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "The agency uses AI deep research tools, linked to its own data in its in-house platform, to learn a prospective client's brand, category and key people quickly during a pitch. Its data chief says new business is where these tools fit best.",
+      "checker": "Not stated.",
+      "data": "The open web plus the agency's own data sources in its in-house platform (Converge).",
+      "tool_kind": "AI research tools that search and summarise many sources (\"deep research\"), connected to the agency's own data platform (Converge)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Havas, a global advertising and media agency group; Dan Hagen is its global chief data and technology officer.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Havas",
+          "url": "https://digiday.com/media/the-rise-of-deep-research-how-agencies-are-using-ai-for-strategy-content-and-client-pitches/",
+          "title": "The rise of deep research: How agencies are using AI for strategy, content and client pitches, Digiday",
+          "quote": "We’re finding that the marketing and new business space is very much the sweet spot",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-04-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-05",
+      "title": "After a sales call, an AI assistant turns the call transcript into a priced proposal",
+      "kind": "use case",
+      "team": "winning-work",
+      "task": "The agency's growth lead uploads a sales call transcript to an AI assistant, which works out the prospect's needs and drafts a formatted email or PDF proposal using the agency's price lists, service descriptions and packages. He batches proposals at the end of the day so clients get them within hours.",
+      "checker": "Not stated. The growth lead runs the proposals at the end of the day; the vendor calls them \"zero-touch\" proposals.",
+      "data": "Sales call transcripts, the agency's full price sheets, service descriptions and service packages.",
+      "tool_kind": "Custom AI assistant (Vendasta Custom AI Employee, named Banks)",
+      "trust_level": "drafts",
+      "result": "The vendor reports proposal turnaround cut from days to under 2 minutes, six or more proposals a day, and the same prices quoted across the agency's 9 departments.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Blue River Digital, a marketing agency in Warsaw, Indiana (web, digital marketing, auction marketing, print and signage).",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Blue River Digital",
+          "url": "https://www.vendasta.com/ai-employee-success-stories/custom-ai-employee-agency-sales-proposal-velocity/",
+          "title": "How an agency accelerated proposal turnaround from days to minutes using an AI sales assistant, Vendasta",
+          "quote": "I can finish six proposals at the end of my day and know they’re accurate and consistent every time.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-07",
+      "title": "AI plays the client's audience personas in a synthetic focus group to test campaign ideas; strategists analyse the report",
+      "kind": "use case",
+      "team": "strategy-and-research",
+      "task": "The agency's strategists write audience personas from past research, then AI answers as each persona to react to draft taglines, storyboards and visuals, even arguing between personas like a focus group. It looks up the agency's own research (survey findings, past focus group transcripts, social listening data) before answering, and collects the reactions into a report.",
+      "checker": "The agency's strategists, who write the personas, analyse the report and make the recommendation. The agency calls it a valuable early read, \"not the same as real world\", for weeding out obvious issues.",
+      "data": "The client's audience segments, the agency's research reports, YouGov survey findings, past focus group transcripts and social listening data, kept in a searchable store the AI can look up.",
+      "tool_kind": "AI chat model linked to a searchable store of the agency's research (ChatGPT named for filling out persona details)",
+      "trust_level": "drafts",
+      "result": "For a national food marketing board in May 2025, four AI personas gave feedback on two campaign directions within a day, with no recruitment or participant fees. The agency says later social media results matched the personas' predictions.",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Four Agency (Four Communications), UK communications agency, about 250 people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Four Agency",
+          "url": "https://www.four.agency/news-insights/ai-assisted-creative-testing-synthetic-focus-groups",
+          "title": "AI-Assisted Creative Testing: Synthetic Focus Groups, Four Agency",
+          "quote": "We have begun using AI to mimic focus group feedback, especially for testing creative ideas, messages or visual content before formal launch.",
+          "source_type": "firm's own account",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-08",
+      "title": "Agency builds AI audience personas from its own research and survey data to test concepts, names and pricing for clients",
+      "kind": "use case",
+      "team": "strategy-and-research",
+      "task": "The agency's research team builds AI audience personas by mixing a small amount of real consumer feedback with social listening and a large syndicated consumer survey database. Teams then question the personas for concept tests, naming, message tests and pricing, and can return to them later.",
+      "checker": "The agency's research team. Its data analytics lead says a fully AI-made data set only gets a project 80% of the way and the rest is checked with real people; the agency's compliance department vetted the tool vendors.",
+      "data": "Small samples of real consumer feedback, social listening data, the MRI-Simmons syndicated consumer database, and the client's existing personas and past segmentation research.",
+      "tool_kind": "Synthetic audience research tool (not named)",
+      "trust_level": "suggests",
+      "result": "When checked against personas built from real research and weeks of statistical analysis, the results were 'almost identical'. For a travel client it surfaced an extra persona whose behaviour had changed since COVID.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Crowley Webb, Buffalo, New York advertising, PR and digital marketing agency in business for 40 years; clients include Evergreen Health, Niagara University and M&T Bank.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Crowley Webb",
+          "url": "https://digiday.com/marketing/why-agencies-are-taking-a-hybrid-approach-to-synthetic-audience-research/",
+          "title": "Why agencies are taking a hybrid approach to synthetic audience research, Digiday",
+          "quote": "The agency has used synthetic audiences on behalf of some of its clients over the last 18 months layering synthetic data on top of human insights and social listening data.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-07-22",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-09",
+      "title": "AI summarises research interviews and sorts the insights by report section; the team checks, edits and owns every word",
+      "kind": "use case",
+      "team": "strategy-and-research",
+      "task": "For an annual industry research report, the team uploads interview transcripts to shared AI projects. Through a series of prompts the AI summarises each interview, sorts the insights into the report's sections, pulls out strong quotes and finds themes across interviews.",
+      "checker": "The research team, under a rule they call \"Check, Edit, and Own\" every piece of AI-written content. The founder says any mistake in the report is theirs, not the AI's.",
+      "data": "Interview transcripts (recorded with Otter.ai), strategy documents and earlier research, kept in Google Docs and linked to the AI projects.",
+      "tool_kind": "AI assistant with shared project folders (Claude Enterprise)",
+      "trust_level": "drafts",
+      "result": "Interview preparation and analysis cut from 2 hours to 25 minutes per interview; report creation from 3 months to 4 weeks; 30% more topics covered (vendor story).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Audience Strategies, audience research consultancy; five-person team across the UK and Australia.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Audience Strategies",
+          "url": "https://claude.com/customers/audience-strategies",
+          "title": "Audience Strategies expands the electronic music industry's policy influence with Claude, Anthropic",
+          "quote": "The team maintains their “CEO method”—Check, Edit, and Own every piece of AI-generated content.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-10",
+      "title": "In client discovery sprints, AI finds themes across interview transcripts and suggests hypotheses; designers check them against other data",
+      "kind": "use case",
+      "team": "strategy-and-research",
+      "task": "During discovery sprints for clients, the team loads stakeholder and customer interview transcripts, notes and market data into AI tools. The AI organises sources, finds themes across all interviews and suggests hypotheses about root causes and target customers.",
+      "checker": "The design and product strategy team. They test the AI's hypotheses against other data, hold a daily debrief to weigh what they heard, and edit all output before it goes into client documents.",
+      "data": "Stakeholder, expert and customer interview transcripts, raw notes, workflow analyses, customer segment scoring and market and competitor data.",
+      "tool_kind": "AI assistants (Claude, ChatGPT, NotebookLM, Gemini)",
+      "trust_level": "suggests",
+      "result": "In a two-week sprint, the team delivered a full synthesis that would 'traditionally require weeks of manual analysis'. No other figure given.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "thoughtbot, design and software development consultancy that builds products for clients.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "thoughtbot",
+          "url": "https://thoughtbot.com/blog/lessons-from-using-ai-in-discovery",
+          "title": "Lessons from using AI in Discovery, thoughtbot",
+          "quote": "Claude’s ability to hold multiple interview transcripts in working memory and identify patterns across them was game-changing.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-09-15",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-11",
+      "title": "AI deep research drafts brand audits, competitor analyses and audience profiles for strategy and creative briefs",
+      "kind": "use case",
+      "team": "strategy-and-research",
+      "task": "Strategy and creative teams use AI deep research tools for brand audits, company profiles, competitor analyses, audience profiles and creative brief writing, starting with broad prompts and refining them round by round. They use one AI for the first synthesis and a second for deeper research with sources.",
+      "checker": "Not stated.",
+      "data": "The open web, social platforms, ad libraries and marketing databases searched by the research tools.",
+      "tool_kind": "AI deep research tools (Claude, Waldo)",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Golin, global PR agency (IPG-owned when the article ran), and its creative agency The Brooklyn Brothers.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Golin",
+          "url": "https://digiday.com/media/the-rise-of-deep-research-how-agencies-are-using-ai-for-strategy-content-and-client-pitches/",
+          "title": "The rise of deep research: How agencies are using AI for strategy, content and client pitches, Digiday",
+          "quote": "has now integrated it into strategic development, creative brief writing, brand audits, and audience profiling.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-04-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-12",
+      "title": "Consultants use AI to tag messy data for analyses and to search the team's meeting transcripts and notes",
+      "kind": "use case",
+      "team": "strategy-and-research",
+      "task": "A senior consultant describes how, on strategy projects, consultants use AI to do the manual tagging that some analyses need when data is inconsistent, so they can test hypotheses more thoroughly. Project teams also ask AI questions across their meeting transcripts, notes and key files, so knowledge isn't held only by whoever attended a meeting.",
+      "checker": "The consultants. One asks the AI to state how confident it is in each piece of information, to decide how much checking and cross-referencing to do.",
+      "data": "Project data, client meeting transcripts, notes and project files.",
+      "tool_kind": "Chat assistant (ChatGPT), an internal AI knowledge assistant and custom GPTs",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Simon-Kucher, global strategy and pricing consultancy.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Simon-Kucher",
+          "url": "https://www.simon-kucher.com/en/careers/people-stories/efficiency-insight-fergus-shares-how-ai-reshaping-consulting-work",
+          "title": "From efficiency to insight: Fergus shares how AI is reshaping consulting work, Simon-Kucher",
+          "quote": "Some analyses require time-consuming manual tagging, especially when data is inconsistent. With AI, it becomes possible for us to tackle things more thoroughly and with more considerations",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-06-09",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-13",
+      "title": "Agency makes ad videos with AI video tools instead of filming",
+      "kind": "use case",
+      "team": "creative-and-production",
+      "task": "The agency's creatives write the script with a chat AI, make the look of each scene with an image generator, then turn the images into video with an AI video tool, all without a traditional film shoot. It has used this to make spec ads and show trailers for clients.",
+      "checker": "Not stated. The agency's creative team makes the final cut.",
+      "data": "The agency's concepts and scripts, plus prompts and reference images made by its creatives.",
+      "tool_kind": "AI image and video generator (Runway)",
+      "trust_level": "drafts",
+      "result": "The founder says a spec ad once took about three weeks and they now work from start to finish in Runway; a Nike spec ad led Fox Entertainment to hire them to make show trailers (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Fred & Farid, independent advertising and creative agency (Paris, Shanghai, New York, Los Angeles), and its AI-first studio [Ai]magination.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Fred & Farid",
+          "url": "https://runwayml.com/customers/from-traditional-agency-to-ai-studio",
+          "title": "From Traditional Agency to AI Studio: How Fred & Farid Pioneered a New Era of Advertising with Runway, Runway",
+          "quote": "Using Runway was the moment when we really got it – that we could absolutely do our job while avoiding traditional shootings.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-11",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-14",
+      "title": "AI dubs the best-performing ads into other languages and fixes audio; editors check captions",
+      "kind": "use case",
+      "team": "creative-and-production",
+      "task": "When an ad does well, the team uses AI to dub it into Spanish, Japanese, Korean and other languages instead of remaking it. Editors also use AI to remove street noise from interviews, recreate a missed line in the creator's own cloned voice, make still images for ads and transcribe captions to proofread.",
+      "checker": "The agency's editors, who check the AI transcript against the timeline before final export.",
+      "data": "The agency's finished ads and raw footage, creators' voice samples, and ad performance from its own testing platform.",
+      "tool_kind": "AI voice, dubbing and audio cleanup tool (ElevenLabs ElevenCreative)",
+      "trust_level": "drafts",
+      "result": "Dubbed versions of proven ads often become top performers in the new markets too (vendor story). No figure given.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "NewForm, a performance advertising creative studio in New York that produces thousands of original ads a month for brands.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "NewForm",
+          "url": "https://elevenlabs.io/blog/newform-scales-top-performing-ads-with-elevencreative",
+          "title": "How NewForm Scales Top-performing Ads With ElevenCreative, ElevenLabs",
+          "quote": "We take a top-performing ad that we've tested in English or Spanish, redub it across other languages with ElevenLabs, and those ads become winners as well pretty quickly.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-07-01",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-15",
+      "title": "Agency makes campaign photos and video of models with AI instead of live shoots",
+      "kind": "use case",
+      "team": "creative-and-production",
+      "task": "For a client campaign that needed video and still images of 26 different models in several locations, the agency made them with AI tools instead of live shoots. It also uses AI in place of some voiceover work and outside production companies and freelancers.",
+      "checker": "Not stated.",
+      "data": "The campaign brief and creative concepts.",
+      "tool_kind": "AI image and video generators (not named)",
+      "trust_level": "drafts",
+      "result": "The campaign cost 26% of what live shoots would have; the agency bills to actuals, so clients get more assets for the same hours.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Copacino Fujikado, independent advertising agency in Seattle.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Copacino Fujikado",
+          "url": "https://digiday.com/marketing/as-ai-alters-cost-of-creative-indie-agencies-review-how-they-charge-clients/",
+          "title": "As AI alters cost of creative, indie agencies review how they charge clients, Digiday",
+          "quote": "AI tools were used instead, enabling it to produce the campaign for 26% of the cost that live shoots would have incurred.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-08-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-16",
+      "title": "AI suggests ad hooks and makes customer-style video ads to test; the team refines them",
+      "kind": "use case",
+      "team": "creative-and-production",
+      "task": "A chat AI suggests several ad hook ideas based on campaign results as a starting point for brainstorming. The agency also uses an AI tool to make and test customer-style (UGC) video ads at scale, and image and video generators for campaign visuals and concepts.",
+      "checker": "The agency's marketers, who refine the hooks, fit them to the brand's voice and choose the angles.",
+      "data": "The client's campaign results and brand guidelines.",
+      "tool_kind": "Chat AI (ChatGPT), AI video ad maker (Creatify), image and video generators (Midjourney, Sora)",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Wallaroo Media, digital marketing agency in Provo, Utah, founded 2007; now an ecommerce growth agency for Shopify brands.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Wallaroo Media",
+          "url": "https://wallaroomedia.com/how-we-use-ai/",
+          "title": "How Our Agency Uses AI and What You Can Expect, Wallaroo Media",
+          "quote": "GPT can generate multiple ad hook ideas based on campaign insights, providing a valuable starting point for brainstorming.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-01-31",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-17",
+      "title": "AI drafts client blog posts and glossary pages in each client's voice; the team edits",
+      "kind": "use case",
+      "team": "creative-and-production",
+      "task": "The agency's content team uses an AI writing tool, set up with each client's brand voice, style and preferences, to draft blog posts and glossary pages on technical topics for its B2B tech clients.",
+      "checker": "The agency's content team. Early on they spent hours fact-checking AI drafts; loading each client's voice and context reduced that.",
+      "data": "Each client's brand voice, style guide, preferences and topic material, loaded into the tool.",
+      "tool_kind": "AI writing tool (Jasper)",
+      "trust_level": "drafts",
+      "result": "One blog post or glossary page now takes one to three hours instead of five to eight; input per piece down by as much as 50% over 20 months (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "VertoDigital, B2B marketing agency for tech companies, founded in Sofia in 2018, with an office in Boston.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "VertoDigital",
+          "url": "https://www.jasper.ai/case-studies/vertodigital",
+          "title": "How VertoDigital accelerated client deliverables by 50%, Jasper",
+          "quote": "It used to take us five to eight hours to create one blog or glossary. Now the production time for one piece is one to three hours",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-19",
+      "title": "Agency founder analyses clients' ad accounts across Google, Microsoft, Facebook and LinkedIn by chatting with AI",
+      "kind": "use case",
+      "team": "media-and-performance",
+      "task": "The founder asks an AI assistant questions about a client's paid ads, and the assistant reads the live account data from the agency's ad management tool. Because it sees Google, Microsoft, Facebook and LinkedIn ads together, he uses it to discuss whether to move budget from one platform to another. The agency also uses the tool's AI grouping of search terms to spot wasted spend.",
+      "checker": "Not stated beyond the founder reading the analysis in the conversation himself. The team still opens the tool's dashboard and alerts in its daily stand-up.",
+      "data": "The clients' ad accounts on Google Ads, Microsoft Ads, Facebook and LinkedIn, connected through the agency's ad management tool.",
+      "tool_kind": "AI chat assistant connected to an ad management tool (Claude with the Optmyzr connector)",
+      "trust_level": "suggests",
+      "result": "No figure given. The founder calls the cross-platform view \"groundbreaking\" (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Clark St. James, UK paid search agency in Norwich run by founder Sean Clark with a lean team; e-commerce and lead generation clients.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Clark St. James",
+          "url": "https://www.optmyzr.com/case-studies/clark-st-james/",
+          "title": "How Clark St. James Manages PPC Through Claude with Optmyzr's MCP, Optmyzr",
+          "quote": "I can now have in-depth conversations around data, and I feel very confident in the output.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-07-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-21",
+      "title": "AI suggests search ad headlines and descriptions in the agency's title-case style; the paid media specialist picks about 7 in 10",
+      "kind": "use case",
+      "team": "media-and-performance",
+      "task": "When the agency refreshes a client's search ads, the ad tool's AI suggests new headlines and descriptions that already follow the agency's writing style (such as title case). The paid media specialist chooses which suggestions to use.",
+      "checker": "The agency's paid media specialist, who picks or rejects each suggestion. She says AI ad text still doesn't always follow brand guides, so a person stays in the loop for real estate clients.",
+      "data": "The clients' existing search ads in Google Ads, for student housing and apartment properties.",
+      "tool_kind": "AI ad copy suggestions inside an ad management tool (Optmyzr)",
+      "trust_level": "suggests",
+      "result": "She picks an AI-suggested headline or description about seven times out of ten (her estimate, vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Catalyst Marketing, full-service marketing agency in Austin, Texas, focused on real estate (mostly off-campus student housing and apartments).",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Catalyst Marketing",
+          "url": "https://www.optmyzr.com/case-studies/catalyst-marketing/",
+          "title": "How Catalyst Marketing Cuts Optimization Time by 30-40% Across a Multi-Property Real Estate Portfolio, Optmyzr",
+          "quote": "Robin estimates picking an Optmyzr-suggested headline or description about seven times out of ten when refreshing an ad.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-07-06",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-22",
+      "title": "AI explains why a client's website traffic dropped; staff feedback on its mistakes becomes reviewed fixes for everyone",
+      "kind": "use case",
+      "team": "media-and-performance",
+      "task": "The agency has written instructions (a \"skill\") that tell its AI assistant how to explain a drop in a client's website traffic. The AI splits the decline into phases, checks other channels for gains that offset the loss, and checks whether the lost traffic ever led to sales or leads. When staff spot mistakes, they record spoken feedback; an AI agent turns it into proposed changes to the skill.",
+      "checker": "People at the agency review the AI's analysis, and every change to the skill is reviewed and merged by a person before it goes live for the whole company.",
+      "data": "The client's website traffic history (from a spreadsheet export), shared skills kept in the agency's GitHub library.",
+      "tool_kind": "AI assistant with shared written instructions (Claude), plus an AI coding agent for fixes",
+      "trust_level": "drafts",
+      "result": "One 9-minute review found four problems (wrong traffic source, a real drop called \"stable\", numbers it couldn't trace, no long-term trend); the fixes shipped to everyone at the agency the same day.",
+      "size_band": "unknown",
+      "sells_to": "enterprise",
+      "sells_by": "unknown",
+      "about": "Seer Interactive, US search, paid media and analytics agency; says it serves 130+ enterprise clients.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Seer Interactive",
+          "url": "https://www.seerinteractive.com/insights/how-we-improve-the-ai-behind-the-workk",
+          "title": "How we built an agentic loop to improve every skill in our company, instantly, Seer Interactive",
+          "quote": "Our traffic decline analysis skill looks at why a client’s numbers are down and runs through all the possible reasons why.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-08-20",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AG-23",
+      "title": "PR agency uses AI to suggest which journalists to add to or drop from a media list for each pitch",
+      "kind": "use case",
+      "team": "media-and-performance",
+      "task": "For each pitch, the agency's media database AI recommends relevant journalists and creators, and suggests which ones to add to or remove from the media list. The team then personalises the pitches and sends them in bulk, tracking opens and clicks.",
+      "checker": "Not stated. The page does not say whether anyone reviews the AI's add/remove suggestions; the PR team tailors each pitch and sends them.",
+      "data": "The pitch itself and the media database's journalist profiles and coverage history.",
+      "tool_kind": "AI media list builder in a PR database (Muck Rack Media List Agent)",
+      "trust_level": "suggests",
+      "result": "Targeted media lists built in minutes (vendor story).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Three Rings Inc., Boston integrated PR and marketing agency founded in 2017, working for B2B tech companies.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Three Rings Inc.",
+          "url": "https://muckrack.com/resources/case-studies/three-rings-inc-case-study",
+          "title": "Three Rings Inc. case study, Muck Rack",
+          "quote": "It recommends which journalists to add or remove based on their pitch, ensuring outreach is relevant.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-25",
+      "title": "Marketing agency's AI copies a master task list into each new client project; ops lead saves two hours per project",
+      "kind": "use case",
+      "team": "client-service-and-delivery",
+      "task": "When the agency starts a client project, AI copies a master workflow from another project, creating the same tasks, in the same order and with the same dependencies, instead of someone building 20 to 40 deliverables' worth of tasks by hand. The ops lead has also tried an AI notetaker on a client meeting and found the summary good enough to send to the client as it was; about five staff are testing the notetaker.",
+      "checker": "The Director of Operations sets up the master workflow and asks AI to copy it. No separate check is stated.",
+      "data": "Past projects and task templates in the agency's project management tool; recordings of client meetings.",
+      "tool_kind": "AI assistant inside agency project management software (Productive AI, Productive Meeting Notetaker)",
+      "trust_level": "acts with approval",
+      "result": "At least two hours saved per project on setup (Director of Operations, vendor story).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Weidert Group, US industrial marketing agency and HubSpot partner founded in 1980, 27 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Weidert Group",
+          "url": "https://productive.io/customer-stories/how-weidert-group-is-using-productive-ai-to-simplify-agency-operations-and-save-hours-on-project-setup/",
+          "title": "How Weidert Group Is Using Productive AI to Simplify Agency Operations and Save Hours on Project Setup, Productive",
+          "quote": "Now, with Productive AI, we can build that master workflow once and have AI replicate it across projects.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-11",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Weidert Group",
+          "url": "https://productive.io/customer-stories/how-weidert-group-is-using-productive-ai-to-simplify-agency-operations-and-save-hours-on-project-setup/",
+          "title": "How Weidert Group Is Using Productive AI to Simplify Agency Operations and Save Hours on Project Setup, Productive",
+          "quote": "That alone is saving me at least two hours per project.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-11",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-26",
+      "title": "Agency's AI agent checks every work brief against the receiving team's procedures before it goes to design or content",
+      "kind": "use case",
+      "team": "client-service-and-delivery",
+      "task": "An AI agent reads the agency's standard procedures and checks that each task brief for the design and content teams covers what that team needs, so briefs stop arriving with missing details. Two more agents tidy task layout and explain what incoming client requests are asking for.",
+      "checker": "Not stated. The person writing the brief works with the agent; the receiving team gets the brief.",
+      "data": "The agency's standard procedures, kept in Notion; tasks and briefs in its project management tool (about 12,500 tickets a year).",
+      "tool_kind": "Custom AI agents inside agency project management software (Productive AI)",
+      "trust_level": "suggests",
+      "result": "More consistent, structured briefs and far less back-and-forth (CEO, vendor story; no number).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "AirVu Media, growth marketing and web development agency in the Cayman Islands, Miami, South Africa and Serbia, 24 employees.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "AirVu Media",
+          "url": "https://productive.io/customer-stories/how-airvu-media-is-using-productive-ai-to-rethink-agency-operations/",
+          "title": "How AirVu Media is using Productive AI to rethink agency operations, Productive",
+          "quote": "Leonard understands our standard operating procedures, which are stored in Notion, and uses them to ensure tasks are briefed correctly.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-16",
+          "vendor_claim": true
+        },
+        {
+          "firm": "AirVu Media",
+          "url": "https://productive.io/customer-stories/how-airvu-media-is-using-productive-ai-to-rethink-agency-operations/",
+          "title": "How AirVu Media is using Productive AI to rethink agency operations, Productive",
+          "quote": "The result is more consistent, structured briefs and far less unnecessary back-and-forth.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AG-27",
+      "title": "SEO agency's AI finds client accounts missing their weekly update and chases the owner",
+      "kind": "use case",
+      "team": "client-service-and-delivery",
+      "task": "AI checks each client account for its end-of-week update, finds the ones that are missing and chases the account owner, a check the managing director used to do by hand on a rota. AI also summarises the Monday meeting so it can be read instead of held live.",
+      "checker": "The managing director deals with the blockers the chasing turns up.",
+      "data": "Client accounts, tasks and weekly updates in the agency's work management tool.",
+      "tool_kind": "AI assistant and agents inside a work management tool (ClickUp Brain, Super Agents)",
+      "trust_level": "acts alone",
+      "result": "No figure for this task. The managing director now works on blockers instead of checking every account's update by hand (vendor story).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Reboot Online, fully remote UK organic search agency (SEO, content, digital PR) on a four-day week, around 60 people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Reboot Online",
+          "url": "https://clickup.com/customers/reboot-online",
+          "title": "How Reboot Online freed ~2,400 hours a month by running its remote agency on ClickUp Brain and Super Agents, ClickUp",
+          "quote": "A Brain skill finds missing account updates and chases the owner, so Zoë works blockers instead of bookkeeping.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

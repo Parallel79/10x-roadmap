@@ -10,8 +10,8 @@
     "operations-and-finance": "Operations and finance",
     "people": "People"
   },
-  "library_version": "118",
-  "count": 51,
+  "library_version": "298",
+  "count": 78,
   "how_to_use": [
     "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. For sells_by, \"sales-team\" and \"mix\" match each other. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
     "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
@@ -20,7 +20,7 @@
     "Prefer entries whose newest source is within 24 months."
   ],
   "part": 1,
-  "parts": 2,
+  "parts": 3,
   "count_in_part": 33,
   "entries": [
     {
@@ -153,6 +153,8 @@
           "title": "Momentous, Siena",
           "quote": "identify queries that should always be handled by human agents",
           "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-02-02",
           "vendor_claim": true
         }
       ]
@@ -180,6 +182,8 @@
           "title": "Everyday Dose, Siena",
           "quote": "90% of social media comments answered by Siena",
           "source_type": "vendor case study",
+          "year": 2023,
+          "date": "2023-11-11",
           "vendor_claim": true
         }
       ]
@@ -257,6 +261,8 @@
           "title": "Inside U, Inventory Planner",
           "quote": "stops us forgetting to complete orders",
           "source_type": "vendor case study",
+          "year": 2023,
+          "date": "2023-05-12",
           "vendor_claim": true
         }
       ]
@@ -310,6 +316,8 @@
           "title": "Kuppa Joy, Prediko",
           "quote": "generates purchase orders based on usage, lead times, and desired days of coverage",
           "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-02-16",
           "vendor_claim": true
         }
       ]

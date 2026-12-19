@@ -1,0 +1,86 @@
+{
+  "industry": "fintech-financial-services",
+  "name": "Fintech and financial services (lenders, brokers, payments)",
+  "teams": {
+    "engineering": "Engineering",
+    "product": "Product",
+    "sales-and-partnerships": "Sales and partnerships",
+    "marketing": "Marketing",
+    "customer-support": "Customer support",
+    "onboarding-and-checks": "Customer onboarding and identity checks",
+    "risk-and-fraud": "Risk and fraud",
+    "credit-and-underwriting": "Credit and underwriting",
+    "compliance": "Compliance",
+    "operations-and-finance": "Operations and finance",
+    "people": "People"
+  },
+  "library_version": "298",
+  "count": 44,
+  "part": 3,
+  "parts": 3,
+  "count_in_part": 2,
+  "entries": [
+    {
+      "id": "FS-53",
+      "title": "Fund administrator's AI reads capital calls and statements and keys the data; staff review the exceptions",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "AI reads the financial documents that arrive at Alter Domus (capital calls, distribution notices, capital account statements, valuations), sorts each by type and pulls out the figures the business needs. Checks run as it goes, and checked data flows straight into the operations systems. Operations teams set up, without code, what to extract and check for each document type.",
+      "checker": "Specialists review the documents the AI can't finish on its own: the exceptions, the discrepancies and the complex terms.",
+      "data": "Incoming fund documents from asset managers and investors, plus a template per document type that says what to extract and how to check it.",
+      "tool_kind": "Document reading and extraction built on an AI model (Claude, on Amazon Bedrock)",
+      "trust_level": "acts alone",
+      "result": "More than 132,345 documents a month, 74% handled with no one touching them (vendor figure).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Alter Domus, private markets fund administrator; the page says more than 7,000 people.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "Alter Domus",
+          "url": "https://claude.com/customers/alter-domus",
+          "title": "Driving Growth in Private Markets with Claude and Amazon Bedrock, Anthropic",
+          "quote": "The Claude-powered document processing engine reads incoming financial documents, from capital account statements and capital calls to distribution notices and valuations, classifies each one and extracts the fields the business needs.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Alter Domus",
+          "url": "https://claude.com/customers/alter-domus",
+          "title": "Driving Growth in Private Markets with Claude and Amazon Bedrock, Anthropic",
+          "quote": "Specialists review the rest: the exceptions, the discrepancies and the complex terms.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FS-54",
+      "title": "Digital bank's AI works through chargeback claims and recommends the decision",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "At N26, AI handles chargeback requests from start to finish up to the decision: it translates the documents, analyses the claim and recommends a decision, including on complex cases with several things to verify. AI also sorts incoming paper claim letters and starts the right action in the relevant team.",
+      "checker": "Not stated in full. The AI recommends the chargeback decision, which suggests a person makes the final call.",
+      "data": "Customer chargeback claims and their supporting documents, often in several languages; scanned claim letters.",
+      "tool_kind": "AI model built into the bank's internal tools (Claude, on Amazon Bedrock)",
+      "trust_level": "suggests",
+      "result": "No chargeback figure; N26's lead product manager says the AI caught details the human eye missed. Across targeted processes, up to 70% of tasks automated and manual processing cut by up to 50% (vendor figures).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "N26, fully licensed digital bank serving customers in 24 European markets.",
+      "last_checked": "2026-12-19",
+      "sources": [
+        {
+          "firm": "N26",
+          "url": "https://claude.com/customers/n26",
+          "title": "N26 automates customer operations with Claude, Anthropic",
+          "quote": "For chargeback requests, Claude handles the entire process of translating documentation, analyzing claims, and recommending decisions on complex cases with multiple verification requirements.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}
