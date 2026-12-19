@@ -12,10 +12,10 @@
     "people": "People",
     "it-and-security": "IT and security"
   },
-  "library_version": "117",
+  "library_version": "118",
   "count": 68,
   "how_to_use": [
-    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), sells_to and sells_by. \"unknown\" never counts as a match. For sells_by, \"sales-team\" and \"mix\" match each other. Size does not count: what bigger firms do applies to smaller ones too, and the basis shows the firm's size. close = same business, and sells_to or sells_by matches. partial = same business with no match, or a shared entry where sells_to or sells_by matches. far = a shared entry with no match; it shows direction only.",
     "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
     "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
     "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
