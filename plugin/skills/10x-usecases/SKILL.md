@@ -1,15 +1,22 @@
 ---
 name: 10x-usecases
-description: Build an AI blueprint for a company. Runs a short intake, shows what similar firms already do with AI, by function, from Parallel79's curated 10xUsecases library, lets the client pick use cases from it, asks for the problem slowing them down most, then builds and confirms the blueprint one question at a time and ends with a recommended first pilot. Use when someone asks for their AI blueprint, AI roadmap, or where AI should start in their company.
+description: Build an AI blueprint for a company. Runs a short intake, shows what similar firms already do with AI, by function, from Parallel79's curated 10xUsecases library, lets the client pick use cases from it, asks for the problem slowing them down most, then builds and confirms the blueprint one question at a time and ends with a recommended first pilot. Use when someone asks for their AI blueprint, AI roadmap, or where AI should start in their company, or pastes a message from usecases.10xwiki.com that names 10xUsecases use case IDs (such as SA-26) or entry links.
 ---
 
 # 10xUsecases
 
 Run the chain in order. Do not skip a step.
 
+## Starting from picked use cases
+The client may arrive from the 10xUsecases website with a message like "Build my AI roadmap, starting with SA-26: <title> (https://usecases.10xwiki.com/entries/SA-26)". Before step 1, collect the use cases it names:
+- every ID of the form two capital letters, a dash and a number (`SA-26`, `AC-07`), and every `usecases.10xwiki.com/entries/<ID>` link. Several are fine; list each ID once.
+- These are the client's **pre-picked** use cases. Keep the list for the research (step 3) and the blueprint (step 5).
+- Run the intake (step 1) as usual; the use cases do not replace it. Don't ask about anything the message already makes clear. A picked use case's industry is not the client's industry: never fill the industry from it.
+- Don't look the IDs up yet and don't show them; the research does that.
+
 1. **Intake.** Follow [references/intake.md](references/intake.md). Industry, company type and size, what they sell, customers, how they sell, teams, main tools. Under a minute.
 2. **Tell the client what happens next.** The research takes a few minutes, so say so before you start. See "While you research" below.
-3. **Research.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It scans every function against the 10xUsecases library and returns what similar firms do with AI today, every use case sourced. The client does not see this text in chat; it only feeds the research view.
+3. **Research.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile and the pre-picked IDs, if any. It scans every function against the 10xUsecases library and returns what similar firms do with AI today, every use case sourced. The client does not see this text in chat; it only feeds the research view.
 4. **Show the research and ask for the problem.** Follow [references/interviewer.md](references/interviewer.md), "Message 1". The research view goes beside the chat; the client picks use cases from it. Then one question: the problem slowing them down most.
 5. **Build and confirm the blueprint.** Interviewer, "Message 2" onwards. The blueprint holds only what the client picked and what their problem needs. Then one yes, no or pick-one question at a time.
 6. **Close.** Recommend one first pilot with a measure, list the open gaps, and offer the wiki setup if the 10x Wiki connector is connected.
@@ -48,7 +55,7 @@ For both:
   - `function`: exactly as in `functions`. `title`: the short title. `text`: the task.
   - `fit`: `close`, `partial` or `far`.
   - `basis`: the firm, its size and year, "vendor claim" if so. No internal IDs like AC-01. `url`: the source link from the research.
-  - `in_blueprint`: `true` for every research use case that is in the blueprint, whether the client picked it or you used it for their problem. `false` again if it is dropped. Update the research view whenever this changes.
+  - `in_blueprint`: `true` for every research use case that is in the blueprint, whether the client picked it or you used it for their problem. `false` again if it is dropped. Update the research view whenever this changes. Pre-picked use cases are `true` from the start: the view shows them ticked, and they go into the blueprint as picks.
   - Leave out "nothing found" lines; the view marks an empty function itself.
 - Keep each item's `n` fixed. The client's "Add to my blueprint" message names items as "#<n> <title>".
 

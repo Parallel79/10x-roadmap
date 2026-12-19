@@ -8,6 +8,14 @@ Source repo for the **10xUsecases** Claude plugin. The plugin itself, and its us
 /plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin
 ```
 
+## Start from a use case
+
+Browse https://usecases.10xwiki.com, press **Add to my AI Roadmap** on a use case, and paste the message into a new chat with Claude. The plugin starts with that use case picked (it takes use case IDs such as `SA-26` and entry links).
+
+## Your data
+
+The plugin sends nothing about you or your company to anyone: the optional connector receives only an industry name and a part number. The website keeps anonymous 💡/💩 counts per use case and nothing else: https://usecases.10xwiki.com/privacy
+
 ## Layout
 - `plugin/` the plugin. Only this folder ships.
   - `.claude-plugin/plugin.json` manifest

@@ -33,6 +33,10 @@ Type `/10x-usecases`, or ask Claude: "Build my AI blueprint." or "Where should A
 
 The research and your blueprint appear beside the chat, and the blueprint updates after every answer. In Claude Code they are saved as `research.html` and `blueprint.html` in your working folder, and you pick from the research by number in the chat.
 
+## Start from a use case
+
+Browse https://usecases.10xwiki.com, open a use case you like, and press **Add to my AI Roadmap**. Copy the message it gives you and paste it into a new chat with Claude. The plugin starts your roadmap with that use case already picked, and you can name more than one.
+
 ## Where the examples come from
 
 Every example comes from the 10xUsecases library, Parallel79's curated list of what real firms do with AI: each one names the firm and links to a source page we opened and checked. You can browse it at https://usecases.10xwiki.com. The plugin does not search the web; you can always ask your Claude to do that yourself. Today the library covers:
@@ -55,6 +59,8 @@ If you have the 10x Wiki connector, the plugin can set up a starting structure f
 Everything runs inside your own Claude. The plugin sends nothing about you or your company to Parallel79 or anyone else.
 
 If the 10xUsecases connector is connected, the plugin fetches one industry's list of examples from it, like opening a public web page: each request carries only an industry name (for example `b2b-saas`) and a page number. The service keeps no logs and sets no cookies. Privacy policy: https://usecases.10xwiki.com/privacy
+
+The website keeps anonymous 💡/💩 counts per use case and nothing else about you: https://usecases.10xwiki.com/privacy
 
 The plugin does no web searches. The only place it writes outside the chat is your own 10x Wiki, through your connector, and only after you say yes.
 

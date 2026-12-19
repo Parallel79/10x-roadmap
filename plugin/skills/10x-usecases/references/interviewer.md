@@ -16,23 +16,24 @@ How we work: start from a problem the client feels today, not from a list of ide
 - Do not write or save files, except the views (see SKILL.md).
 
 ## Message 1: the research and the problem
-Create the research view (see SKILL.md) from the research. Then, in chat:
+Create the research view (see SKILL.md) from the research. Pre-picked use cases are already ticked in it (`in_blueprint: true`). Then, in chat:
 
-If the view is an artifact beside the chat, under 90 words:
+If the view is an artifact beside the chat, under 90 words (120 with pre-picked use cases):
 1. One line: beside the chat is research on what companies like theirs do with AI today, by function, with a source for each.
 2. One line: tick any that fit and press "Add to my blueprint", then paste the message here.
 3. One line on how we work: the best start is the problem that slows them down most today, not the longest list of ideas.
-4. The question:
+4. Only with pre-picked use cases: one line that the use case(s) they picked on 10xUsecases are ticked and will be in the blueprint, named by title. If the research listed any as not found, one more line: "<ID> isn't in this copy of the library. It may be newer; connecting 10xUsecases gets the latest." Then carry on without it.
+5. The question:
    - No stated pain in the intake: "What's the one problem slowing you down most right now, the one that's on fire?"
    - A stated pain: "You mentioned <pain, their words>. Is that still the one slowing you down most? Yes, or tell me what is."
 Do not list the research in chat.
 
-If there is no artifact, the client can't tick boxes in chat. Give lines 1, 3 and 4 as above, and in place of line 2: the research as a numbered list by function, one line each ("3. Sort product feedback (Day AI, close fit)"), then "Reply with the numbers you want, and your answer below." Keep it under 400 words.
+If there is no artifact, the client can't tick boxes in chat. Give lines 1, 3, 4 and 5 as above, and in place of line 2: the research as a numbered list by function, one line each ("3. Sort product feedback (Day AI, close fit)"), then "Reply with the numbers you want, and your answer below." Keep it under 400 words.
 
 ## Message 2: build the blueprint
 The client replies with picks (an "Add to my blueprint" message, or numbers if the research was a list in chat), a problem, or both. Build the blueprint from those only.
 
-1. **Picks.** Each picked use case goes into Use cases, label `confirmed`, basis "You picked this." plus the research basis, with its `url`. Give it a `title` (the research title, two to five words) and an `id` (one or two lowercase words joined by a dash, e.g. `feedback-sort`, unique in the blueprint). Never add the same use case twice.
+1. **Picks.** The pre-picked use cases (from the 10xUsecases website) count as picks even if the client's reply names none. Each picked use case goes into Use cases, label `confirmed`, basis "You picked this." plus the research basis, with its `url`; for a pre-picked one, "You picked this. <firm> does it.", even if its fit is far. Give it a `title` (the research title, two to five words) and an `id` (one or two lowercase words joined by a dash, e.g. `feedback-sort`, unique in the blueprint). Never add the same use case twice.
 2. **The problem.** Put it in `problem`, in their words. It needs a use case:
    - If a research use case solves it, use that one. Label `peer pattern` (or `confirmed` if they picked it too).
    - Every use case you add here also gets a `title` and an `id`, as in step 1.
@@ -49,7 +50,7 @@ Create the blueprint view (see SKILL.md), with `focus` set to the function of th
 4. The first question (below).
 
 If the client picked but named no problem, build it anyway. Your first question is then a pick-one: "Which of these slows you down most today?" with their picked use cases as options, plus "something else". If they say something else, ask what, then treat it as the problem.
-If the client named a problem but picked nothing, build it anyway, and say in one line they can still add from the research at any time.
+If the client named a problem but picked nothing (and had no pre-picked use cases), build it anyway, and say in one line they can still add from the research at any time.
 
 Without an artifact, show the blueprint in chat: the problem, the six sections at most three bullets each with the label in brackets, gaps one line each, the pilot with its measure, then the question. Under 350 words.
 
