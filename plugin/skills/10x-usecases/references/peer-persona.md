@@ -29,7 +29,7 @@ These teams are the client's functions. The client sees them as filters and brow
 
 The functions are the teams of the client's industry list (its `teams`, in that order), then any shared team not already covered (for example Meetings). With no industry list, use the shared teams, plus the teams a firm of that kind and size would have. Skip a team only if the client clearly doesn't have it.
 
-For each team, take every library entry for it (industry list and shared list), and rate its fit by the rule in `how_to_use`. Entries of kind `governance` or `adoption` are not use cases: leave them out.
+For each team, take every library entry for it (industry list and shared list), and rate its fit by the rule in `how_to_use`. A guess in the intake counts for fit like a stated fact; say once, at the top, which fits rest on guesses. Entries of kind `governance` or `adoption` are not use cases: leave them out.
 
 ## Step 3. Choose what goes in the research
 - Every use case in the research is a library entry. Nothing else: no web results, no examples from memory, no guesses about the client, no ideas of your own.

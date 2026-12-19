@@ -9,7 +9,7 @@
     {
       "name": "10x-usecases",
       "source": "./plugin",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "description": "Builds an AI blueprint for your company in one short conversation, ending with one recommended first pilot.",
       "category": "productivity"
     }
