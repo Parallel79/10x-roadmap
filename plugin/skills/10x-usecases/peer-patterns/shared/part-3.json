@@ -1,0 +1,314 @@
+{
+  "industry": "shared",
+  "name": "Shared teams (every company)",
+  "teams": {
+    "people": "People",
+    "finance": "Finance",
+    "it-and-security": "IT and security",
+    "marketing": "Marketing",
+    "meetings": "Meetings"
+  },
+  "library_version": "2",
+  "count": 67,
+  "part": 3,
+  "parts": 3,
+  "count_in_part": 11,
+  "entries": [
+    {
+      "id": "PO-13",
+      "title": "An AI-drafted handbook still needs a lawyer's review",
+      "kind": "governance",
+      "team": "people",
+      "task": "Employment lawyers warn that AI-drafted handbooks can be wrong, inconsistent or apply one place's rules everywhere, and still need a lawyer's review.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Littler, employment law firm.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Littler",
+          "url": "https://www.littler.com/news-analysis/asap/considerations-when-using-ai-draft-and-review-employee-handbooks-and-policies",
+          "title": "Considerations When Using AI to Draft and Review Employee Handbooks and Policies, Littler",
+          "quote": "employers should be cautious about viewing AI as a substitute for attorney drafting and review",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-11-09",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "PO-14",
+      "title": "The company answers for what its chatbot says",
+      "kind": "governance",
+      "team": "people",
+      "task": "The company is responsible for its chatbot's answers, so HR must know which documents it draws on and keep them accurate.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Commentary citing the Air Canada chatbot ruling.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "HRD (commentary)",
+          "url": "https://www.hcamag.com/ca/specialization/transformation/when-workplace-ai-chatbots-get-it-wrong-who-answers-for-it/581415",
+          "title": "When workplace AI chatbots get it wrong, who answers for it?, HRD",
+          "quote": "the company is on the hook for what it says.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-07-06",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "PO-15",
+      "title": "Policy before rollout: approved tools, privacy, off-limits data",
+      "kind": "governance",
+      "team": "people",
+      "task": "Before rollout, the General Counsel wrote AI use guidelines; Legal and Security set approved tools, privacy handling and off-limits data.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Zapier.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Zapier",
+          "url": "https://zapier.com/blog/how-zapier-rolled-out-ai/",
+          "title": "How Zapier rolled out AI, Zapier blog (29 Apr 2025, updated 8 Jan 2026)",
+          "quote": "Our General Counsel led the work to create detailed AI use guidelines.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-01-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "PO-16",
+      "title": "AI policies exist, but tool reviews and data rules lag",
+      "kind": "adoption",
+      "team": "people",
+      "task": "68% of employers have a formal AI policy, but many lack a review process for AI tools and rules on what data goes into them. Only 39% of organisations use AI in HR.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Littler 2026 Annual Employer Survey; SHRM State of AI in HR 2026.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Littler (survey, via HR Dive)",
+          "url": "https://www.hrdive.com/news/employers-still-playing-catch-up-ai-risk-management/819504/",
+          "title": "Employers still playing catch-up on AI risk management, HR Dive",
+          "quote": "68% of employers also said they had implemented formal AI governance policies",
+          "source_type": "survey",
+          "year": 2026,
+          "date": "2026-05-06",
+          "vendor_claim": false
+        },
+        {
+          "firm": "SHRM (survey)",
+          "url": "https://www.shrm.org/executive-network/insights/state-of-ai-hr-2026-5-critical-insights-chros",
+          "title": "The State of AI in HR in 2026, SHRM",
+          "source_type": "survey",
+          "year": 2026,
+          "date": "2026-04-03",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "PO-17",
+      "title": "AI recruiting agent screens and grades applicants; the CFO reads only the top fifth",
+      "kind": "use case",
+      "team": "people",
+      "task": "An AI recruiting agent follows up with applicants with its own questions, grades them against the job's must-haves and sends a daily ranked summary, so the person hiring reads only the strongest applicants.",
+      "checker": "The CFO, who also runs HR, reviews the top-ranked applicants and does the phone screens.",
+      "data": "Job requirements, applications and applicants' answers in the hiring system.",
+      "tool_kind": "Hiring system with an AI recruiting agent (Workable)",
+      "trust_level": "suggests",
+      "result": "No manual resume review for the bottom 80% of applicants (vendor-reported).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "CacheFly, content delivery network, roughly 30 team members, fully remote.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "CacheFly",
+          "url": "https://resources.workable.com/inside-hr/hiring-with-workable/how-a-30-person-cdn-company-built-a-smarter-faster-hiring-process-with-ai/",
+          "title": "How a 30-person CDN company built a smarter, faster hiring process with AI, Workable",
+          "quote": "It grades candidates, surfaces the strongest applicants, and allows Martin to focus exclusively on the top 20% of the applicant pool",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-19",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-18",
+      "title": "AI match scores tell a two-person HR team where to start when applications surge",
+      "kind": "use case",
+      "team": "people",
+      "task": "The hiring system gives each applicant an AI match percentage against the role. When applications surged, HR sorted by match and started with the best matches, while still reading every applicant.",
+      "checker": "The two-person HR team reads every application; hiring managers score candidates on scorecards.",
+      "data": "Job requirements and applications in the hiring system.",
+      "tool_kind": "Hiring system with AI screening (Workable)",
+      "trust_level": "suggests",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Saskatchewan Roughriders, community-owned Canadian football club, about 80 year-round staff plus about 100 seasonal hourly roles.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Saskatchewan Roughriders",
+          "url": "https://resources.workable.com/saskatchewan-roughriders-workable-ats-case-study",
+          "title": "How the Saskatchewan Roughriders hired smarter and scaled seamlessly with Workable, Workable",
+          "quote": "The AI screening capability also became a valued tool, particularly when application volume surged after the Grey Cup win.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-04",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-19",
+      "title": "Trial of two hiring routes; AI shortlists for one role, a person reads every application for the other",
+      "kind": "use case",
+      "team": "people",
+      "task": "For one role, AI reviews short applications and surfaces people whose experience matches, and the hiring manager reaches out directly. For a second role, a person reads every application. The firm runs both side by side to compare speed, bias and how candidates feel.",
+      "checker": "The hiring manager picks who to interview from what the AI surfaces.",
+      "data": "Applicants' profiles and short introductions.",
+      "tool_kind": "AI screening of applications (tool not named)",
+      "trust_level": "suggests",
+      "size_band": "20-100",
+      "sells_to": "small",
+      "sells_by": "self-serve",
+      "about": "Buffer, social media scheduling software, 80 teammates, fully remote.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Buffer",
+          "url": "https://buffer.com/resources/ab-test-on-hiring/",
+          "title": "We're hiring for two roles, and trying two very different experiments, Buffer",
+          "quote": "use AI to help us review profiles and surface those with experience that matches what we need.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-11-11",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "PO-20",
+      "title": "AI agents find candidates for each role; the Head of Talent approves before any outreach",
+      "kind": "use case",
+      "team": "people",
+      "task": "Several AI sourcing agents run for each open role, each aimed at one type of candidate, and find people to contact. The COO and Head of Talent approve the profiles before any message goes out.",
+      "checker": "The COO and the Head of Talent approve each profile before outreach is sent.",
+      "data": "Public candidate profiles, target company lists and the hiring system (to avoid contacting people already in process).",
+      "tool_kind": "AI sourcing agents (Juicebox), linked to the hiring system (Ashby)",
+      "trust_level": "acts with approval",
+      "result": "Grew from about 20 to about 60 staff in three to four months with the equivalent of 1.5 recruiters (vendor-reported).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Starbridge, software for teams that sell to government and schools, about 60 staff after growing from about 20.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Starbridge",
+          "url": "https://juicebox.ai/customers/starbridge",
+          "title": "How Starbridge scaled from 20 to 60 employees with talent engineering, Juicebox",
+          "quote": "while he and their Head of Talent stay in the loop by approving talent profiles before outreach is sent.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-22",
+      "title": "Staff ask an AI assistant about policies stored in the HR system instead of asking HR",
+      "kind": "use case",
+      "team": "people",
+      "task": "The firm's policies are stored in its HR system, and staff ask the built-in AI assistant about a policy or process and get an answer straight away. Questions that used to go to the people team are now answered without it.",
+      "checker": "Not stated; the people team keeps the policies in the system.",
+      "data": "Company policies and process documents stored in the HR system.",
+      "tool_kind": "HR system with an AI assistant (Leapsome)",
+      "trust_level": "acts alone",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Finite State, security software for makers of connected devices, about 75 staff.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Finite State",
+          "url": "https://www.leapsome.com/customers/finite-state",
+          "title": "From three systems to one: how Finite State runs HR, reviews, and employee data in Leapsome, Leapsome",
+          "quote": "employees can ask Leapy, the AI assistant, about a policy or process and get an answer right away.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-24",
+      "title": "AI prompts managers to add examples and detail when they write feedback",
+      "kind": "use case",
+      "team": "people",
+      "task": "When managers write feedback in the HR system, an AI writing aid prompts them to expand their points, add an example or be more specific. It helps most for managers with many direct reports.",
+      "checker": "Managers write and own the feedback.",
+      "data": "The manager's written feedback in the HR system.",
+      "tool_kind": "HR system with AI writing help (Leapsome)",
+      "trust_level": "suggests",
+      "result": "The people team says feedback quality is more consistent (no number given).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Kayzen, advertising software for app marketers, 94 staff, offices in Berlin, Bengaluru and London.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Kayzen",
+          "url": "https://www.leapsome.com/customers/kayzen",
+          "title": "From manual follow-up to full visibility: how Kayzen brought its people data into one view with Leapsome AI dashboards, Leapsome",
+          "quote": "It helps them expand their points and prompts them to add an example or be more specific.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "PO-25",
+      "title": "AI suggests review wording so store managers have a starting point",
+      "kind": "use case",
+      "team": "people",
+      "task": "In performance reviews, the HR system gives managers AI-written feedback suggestions as a starting point, which they turn into their own review. Staff also give their own feedback before the manager's review.",
+      "checker": "Managers write and own the final review.",
+      "data": "Review forms and staff self-feedback in the HR system.",
+      "tool_kind": "HR system with AI review suggestions (Leapsome)",
+      "trust_level": "drafts",
+      "size_band": "100-300",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "The Jerky Outlet (Dore Corporation), family-owned chain of 14 stores in Michigan, 120 staff.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "The Jerky Outlet",
+          "url": "https://www.leapsome.com/customers/the-jerky-outlet",
+          "title": "How The Jerky Outlet simplified HR processes, transformed employee engagement & reduced turnover by 30% with Leapsome, Leapsome",
+          "quote": "with automated reminders and AI-generated feedback suggestions. This gave managers a helpful starting point to craft thoughtful, personalized reviews",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

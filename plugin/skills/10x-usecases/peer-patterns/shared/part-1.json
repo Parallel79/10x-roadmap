@@ -1,0 +1,730 @@
+{
+  "industry": "shared",
+  "name": "Shared teams (every company)",
+  "teams": {
+    "people": "People",
+    "finance": "Finance",
+    "it-and-security": "IT and security",
+    "marketing": "Marketing",
+    "meetings": "Meetings"
+  },
+  "library_version": "2",
+  "count": 67,
+  "how_to_use": [
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
+    "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
+    "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
+    "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
+    "Prefer entries whose newest source is within 24 months."
+  ],
+  "part": 1,
+  "parts": 3,
+  "count_in_part": 25,
+  "entries": [
+    {
+      "id": "EC-15",
+      "title": "Weekly recaps written from the shared drive with saved prompts",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "The team uses a notebook AI tool on its shared drive, with saved prompts, to write weekly recaps so work picks up where it left off.",
+      "checker": "The team using the recap.",
+      "data": "Documents in the shared drive.",
+      "tool_kind": "Notebook AI tool over the shared drive",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Boll & Branch, direct-to-consumer bedding brand. Moved from the e-commerce list to shared meetings.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Boll & Branch",
+          "url": "https://www.modernretail.co/operations/how-boll-branch-leverages-ai-for-operational-and-creative-tasks/",
+          "title": "How Boll & Branch leverages AI for operational and creative tasks, Modern Retail",
+          "quote": "weekly recaps and syntheses, Unlu said, so the team can pick right back up from the last session",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-02-12",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-16",
+      "title": "Meeting notes and action items captured into the company workspace",
+      "kind": "use case",
+      "team": "meetings",
+      "task": "AI captures meeting notes and action items straight into the shared workspace.",
+      "checker": "Meeting owners.",
+      "data": "Meeting audio and the shared workspace.",
+      "tool_kind": "Workspace AI with meeting notes",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "small",
+      "sells_by": "mix",
+      "about": "Faire, online wholesale marketplace. Moved from the e-commerce list to shared meetings.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Faire",
+          "url": "https://www.notion.com/customers/faire",
+          "title": "Faire, Notion",
+          "quote": "Notion AI captures notes and action items",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-02",
+      "title": "AI reads and codes every supplier invoice; invoice processing time down 65%",
+      "kind": "use case",
+      "team": "finance",
+      "task": "Every supplier invoice goes through an AI tool that reads it and fills in the supplier, dates and account codes, then posts it to the accounting system. The same software matches fuel delivery papers to invoices and pays suppliers.",
+      "checker": "Not stated. The page says approvals now follow the same steps across the company; it does not say who checks the AI's coding.",
+      "data": "Supplier invoices arriving by email, fuel delivery papers, and the accounting system (Microsoft Great Plains).",
+      "tool_kind": "AI invoice processing and bill payment tool (Vic.ai)",
+      "trust_level": "acts with approval",
+      "result": "65% less invoice processing time; 99% accuracy on invoice details by month six; 84% of invoices processed with no one touching them; bill-paying close one day shorter; about 2.5 of a planned 3 staff freed for other work (vendor-reported; the staff and close figures also come from automated payments, not only the AI).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Diesel Direct, fuel delivery and transport company in Massachusetts with several brands and customers in all 50 states.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Diesel Direct",
+          "url": "https://www.vic.ai/resources/case-studies/diesel-direct-fuels-growth-with-ai-powered-accounting",
+          "title": "Diesel Direct Fuels Business Growth and the Bottom Line with AI-Powered Accounting, Vic.ai",
+          "quote": "By month six, they had also achieved a 99% accuracy rate in all relevant invoice information, including vendor, dates, GL coding, BOL, and dimensions",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-02-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-03",
+      "title": "AI fills in supplier, date and description on 32,000 supplier invoices a month; the bill-paying team checks and posts",
+      "kind": "use case",
+      "team": "finance",
+      "task": "On each incoming supplier invoice, the AI picks the right supplier (out of more than 12,000), the invoice date and the description, learning as it goes. Fixed coding rules the team sets up for regular suppliers mean many invoices arrive already coded, so a staff member can enter one in under a minute.",
+      "checker": "The team that pays supplier bills reviews and keys each invoice; their manager watches the queue.",
+      "data": "Supplier invoices from shared inboxes, the vendor list, and past coding in the accounting system (Microsoft Dynamics 365).",
+      "tool_kind": "Bill-paying software with an AI assistant (Stampli, \"Billy\")",
+      "trust_level": "drafts",
+      "result": "Took on more auctions over two years (now more than 50) without adding bill-paying staff; at least 10 hours a week saved by the direct link to the accounting system, which is the connection, not the AI (customer-reported, on a vendor page).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "America's Auto Auction, runs more than 50 vehicle auctions in the US.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "America's Auto Auction",
+          "url": "https://www.stampli.com/case-studies/americas-auto-auction/",
+          "title": "How America's Auto Auction scaled AP with AI, not headcount, Stampli",
+          "quote": "With over 12,000 vendors, having Billy choose the right vendor name, invoice date, and description saves us a lot of time.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-02-12",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-04",
+      "title": "AI pre-fills the account codes and approvers on bills from regular suppliers, so a two-person team keeps up with growth",
+      "kind": "use case",
+      "team": "finance",
+      "task": "Bills are pulled in automatically. For regular suppliers, the software fills in the account, department, location and approver from past bills. A separate check flags possible duplicate bills.",
+      "checker": "Each bill goes through two approvals (the budget owner's manager, then the controller); the controller and lead accountant look into flagged duplicates.",
+      "data": "Incoming supplier bills and the history of past bills, synced with the accounting system (NetSuite).",
+      "tool_kind": "Bill-paying software that the vendor describes as AI-powered (Tipalti)",
+      "trust_level": "drafts",
+      "result": "Bill paying went from three combined days a week to 10 to 15 minutes a day while the controller covered alone, as headcount grew from 86 to over 450 with no added finance staff (vendor-reported; this comes from the whole new set-up, including approval routing and payments, not the AI alone).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Hightouch, software that helps marketing teams use data from their data warehouse; over 450 employees, two-person accounting team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Hightouch",
+          "url": "https://tipalti.com/resources/customer-stories/hightouch/",
+          "title": "Hightouch customer story, Tipalti",
+          "quote": "For recurring vendors, Tipalti's Invoice Coding Agent pre-populates GL accounts, departments, locations, and approvers based on prior bill history, reducing processing time.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-05",
+      "title": "AI writes first-draft explanations of month-to-month changes in the accounts during the close; the accountant checks them",
+      "kind": "use case",
+      "team": "finance",
+      "task": "At month-end, the AI drafts explanations of why each account moved from last month. The accounting manager uses them as a second reviewer and a starting point.",
+      "checker": "The accounting manager reviews them and often asks team members to verify or expand on the AI's explanations.",
+      "data": "The company's accounts (general ledger) and month-end balances.",
+      "tool_kind": "Month-end close software with AI explanations (Numeric)",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Posit, open-source data science software company, nearly 400 employees, 9-person accounting team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Posit",
+          "url": "https://www.numeric.io/cases/numeric-x-posit",
+          "title": "Posit customer story, Numeric",
+          "quote": "That flux analysis is like my AI friend during month-end close",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-06",
+      "title": "AI codes the card transactions that the team's rules miss; the accountant corrects it in plain words and it learns",
+      "kind": "use case",
+      "team": "finance",
+      "task": "Company card transactions are coded automatically by the senior accountant's rules plus an AI agent that handles the exceptions. The agent shows the controller what it thinks is ready to approve and flags anything odd (for example triple last month's spend) with its reason. When it gets one wrong, the team corrects it in plain language and the agent updates how it codes.",
+      "checker": "The controller approves what the agent marks as ready and looks at what it flags; the senior accountant corrects exceptions.",
+      "data": "Company card transactions, vendor details and past coding in the spend and accounting system.",
+      "tool_kind": "Spend management software with an AI accounting agent (Ramp)",
+      "trust_level": "acts with approval",
+      "result": "About 7,000 to 9,000 card transactions a month, 97% coded with no manual touch (rules and AI together); the agent saves about 28 hours a month of coding. Ramp puts the total at 163+ hours a month, most of it from the wider set-up (one card per supplier, faster close), not the agent alone (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Perplexity, AI answer engine for consumers and businesses; finance team of 10.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Perplexity",
+          "url": "https://ramp.com/customers/perplexity",
+          "title": "How Perplexity's finance team of 10 uses AI agents to scale the fastest-growing AI startup, Ramp",
+          "quote": "Nearly 100% of the team's card transactions are automatically coded through a combination of Patricia's rules and AI that handles the exceptions.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-07",
+      "title": "AI reviews routine expenses against the company policy and passes unclear ones to a person",
+      "kind": "use case",
+      "team": "finance",
+      "task": "The AI checks routine staff expenses against the company's expense policy and flags the ones it is unsure about for a person on the finance team to assess.",
+      "checker": "The finance team reviews the flagged cases.",
+      "data": "Staff card spending and receipts, and the written expense policy.",
+      "tool_kind": "Spend management software with an AI policy checker (Ramp Policy Agent)",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Multiverse, UK company that trains staff in AI, data and technology skills through apprenticeships.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Multiverse",
+          "url": "https://ramp.com/blog/how-attio-fyxer-and-multiverse-use-ramp",
+          "title": "How Multiverse, Attio, and Fyxer are getting time back in finance with Ramp, Ramp",
+          "quote": "It handles routine reviews against company policy and flags uncertain cases for a person to assess.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-09-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-08",
+      "title": "AI agent collects receipts and invoices from subscription providers, so finance stops chasing them at month-end",
+      "kind": "use case",
+      "team": "finance",
+      "task": "An AI agent goes out to subscription providers and collects the receipts and invoices for card charges, so the finance team no longer chases them by hand at month-end.",
+      "checker": "The finance team checks the remaining expenses by hand at month-end.",
+      "data": "Company card charges and the online accounts of subscription providers; records go to the accounting system (Exact Online).",
+      "tool_kind": "Spend management software with an AI receipt-collecting agent (Payhawk Agent Fetch)",
+      "trust_level": "acts alone",
+      "result": "The agent collects 40 to 50% of subscription expenses with no one involved (customer-reported). The page also credits 50 hours a month saved on collecting and forwarding receipts, but that comes from the whole switch (receipt scanning in the app, automatic blocking), not the agent alone (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Donna, AI assistant for field sales teams, made by Dealside BV (Netherlands); grew fast in 2024 and 2025.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Donna (Dealside BV)",
+          "url": "https://payhawk.com/customers/donna-cuts-payment-costs-with-payhawk",
+          "title": "Donna cuts payment costs with Payhawk, Payhawk",
+          "quote": "The AI agent goes out and collects receipts and invoices directly from subscription providers, closing the gap that manual chasing never fully solved.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-02",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-11",
+      "title": "AI reads each customer's payment history and tells the finance team who to chase next and how",
+      "kind": "use case",
+      "team": "finance",
+      "task": "The VP of Finance built a live tracker of unpaid invoices from the billing system's data. Claude reviews the activity on each account and suggests the next follow-up, for example flagging a promised cheque that has not arrived or a customer promise that is still open.",
+      "checker": "The finance team claims each account, does the follow-up and records it; the VP of Finance watches the whole process.",
+      "data": "Invoices, payments and past chasing notes from the billing system (Tabs); the tracker can also pull in card spend data from Ramp.",
+      "tool_kind": "Billing and collections software (Tabs) feeding a home-built tracker that uses a general AI assistant (Claude)",
+      "trust_level": "suggests",
+      "result": "Money owed by customers down nearly 30%; average days to get paid fell from more than 120 to about 81 (vendor-reported, after the whole new billing set-up, not the AI alone).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Carson Living, US remote doorman and building access service for apartment buildings, 50-100 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Carson Living",
+          "url": "https://www.tabs.com/customers/carson",
+          "title": "Carson builds a finance function for 20x growth with Tabs, Tabs",
+          "quote": "Claude reviews the activity associated with each account and identifies the next follow-up action.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-07",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-12",
+      "title": "Billing tool's AI turns signed contracts into invoices and forecasts when cash will come in; a two-person finance team approves in Slack",
+      "kind": "use case",
+      "team": "finance",
+      "task": "When a deal is marked won, the billing tool reads and parses the signed contract and sends the invoices. Its AI also forecasts incoming cash from each customer's past payment habits. Invoice approvals come to the VP of Finance in Slack, and an AI agent handles the rest once he says yes.",
+      "checker": "The VP of Finance approves invoices in Slack; he and the controller are the whole finance team.",
+      "data": "Signed contracts and won deals from Salesforce, invoices and payment history in the billing system.",
+      "tool_kind": "Billing and collections software with AI (Tabs)",
+      "trust_level": "acts with approval",
+      "result": "Average time to collect fell from about 45 to 25 days and overdue invoices halved (vendor-reported; this comes from the whole new billing set-up, not the AI alone).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Cortex, software that helps engineering teams track and raise the quality of their software, 50-100 employees, two-person finance team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Cortex",
+          "url": "https://www.tabs.com/customers/cortex",
+          "title": "How Cortex automated billing and reduced overdue invoices by 50%, Tabs",
+          "quote": "Tabs’ AI also powers cash application — automatically matching bank payments to invoices — and cash forecasting, which incorporates historical payment behavior to improve FP&A visibility.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-08-06",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-13",
+      "title": "Home-built AI agent reads each signed contract, creates and sends the invoice and answers the customer's questions; one person is copied on every email",
+      "kind": "use case",
+      "team": "finance",
+      "task": "The moment a deal is signed, an AI agent reads the whole contract, adds the signers to the customer record, creates the invoice in bill.com with the right payment terms (including split payments), sends it to the customer's accounts contact, answers their questions about it from the company's billing inbox, and switches on bill.com's own payment reminders.",
+      "checker": "A team member is copied on every email the agent sends and fixes mistakes; she ran the first three real deals step by step, approving each step, before letting it run. The agent stops and asks when it is unsure.",
+      "data": "Signed contracts (PandaDoc), customer records (Salesforce), invoicing (bill.com), the books (QuickBooks) and bank and card data (Brex).",
+      "tool_kind": "Home-built AI agent connected to the company's contract, CRM, invoicing and accounting tools",
+      "trust_level": "acts alone",
+      "result": "Contract-to-invoice went from hours or a full day to under 30 seconds; one wrong invoice since going live, caught in minutes. Before this, collections had fallen six figures behind.",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "SaaStr, events and media for software founders (sponsorships from about $45K to $400K), run by 3 people and more than 20 AI agents.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "SaaStr",
+          "url": "https://www.saastr.com/our-new-ai-vp-of-finance-closes-the-deal-sends-the-invoice-and-chases-the-cash-it-took-4-deals-to-train-it/",
+          "title": "Our New AI VP of Finance Closes the Deal, Sends the Invoice, and Chases the Cash, SaaStr",
+          "quote": "It creates the invoice in bill.com with the correct payment terms, including splits.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-07-26",
+          "vendor_claim": false
+        },
+        {
+          "firm": "SaaStr",
+          "url": "https://www.saastr.com/the-agents-is-back-outbound-isnt-dead-our-agents-are-collapsing-into-each-other-and-collections-just-went-on-autopilot/",
+          "title": "The Agents Is Back. Outbound Isn't Dead. Our Agents Are Collapsing Into Each Other. And Collections Just Went on Autopilot, SaaStr",
+          "quote": "We run SaaStr with 3 humans and more than 20 agents in production.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-07-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "FI-14",
+      "title": "AI agent chases unpaid invoices with a different approach for small and large bills, and hands disputes and big accounts to people",
+      "kind": "use case",
+      "team": "finance",
+      "task": "An AI collections agent follows up on about 4,000 invoices a month. Small invoices get light reminders, mid-sized ones regular follow-up, and large ones firmer follow-up with the account manager brought in once they are overdue past a set number of days. It spots disputes and puts any reply that needs a person in a review queue.",
+      "checker": "The finance team works the review queue (disputes, contact problems); account managers are brought in on larger overdue invoices; the biggest balances stay with the company's own team.",
+      "data": "Invoices and payments in Stripe, and customer replies in the billing inbox.",
+      "tool_kind": "Software for collecting customer payments, with an AI collections agent (Monk)",
+      "trust_level": "acts alone",
+      "result": "Average days to pay fell from 13.3 to 5.1 within ten weeks; three in four paid invoices were collected with no person involved; invoices needing manual help fell from 14% to 6% (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "mix",
+      "about": "Jump, AI software for financial advisers that turns client meetings into notes and CRM updates; supports more than 45,000 financial professionals.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Jump",
+          "url": "https://monk.com/case-study/jump/",
+          "title": "How Jump cut days to pay by 62% while automating collections across thousands of monthly invoices with Monk, Monk",
+          "quote": "Monk’s AI collections agent now runs Jump’s collections across thousands of invoices a month",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-11-09",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-15",
+      "title": "AI sorts every month's spending into the company's own categories for the cash burn report; a two-person finance team trained it over a year",
+      "kind": "use case",
+      "team": "finance",
+      "task": "An AI classifier in the planning tool sorts spending into tool costs, people costs, revenue and cost centres to build the monthly cash burn report. The financial analyst trained it on the company's own categories for about a year; the process is now almost fully automated, and board and monthly reviews run from the same tool.",
+      "checker": "The financial analyst, who built the models and trained the classifier; she now spends close time on analysis instead of tagging.",
+      "data": "Actuals from the accounting systems of a US and a Polish entity, connected into the planning tool.",
+      "tool_kind": "Financial planning software with an AI classifier (Abacum)",
+      "trust_level": "acts alone",
+      "result": "Faster monthly turnaround for the cash burn report (no figure given).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Alokai, e-commerce platform for multi-store brands; \"a remote, global team of 100+ people\" (own about page); two-person finance team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Alokai",
+          "url": "https://www.abacum.ai/case-studies/alokai",
+          "title": "Alokai customer story, Abacum",
+          "quote": "Alokai uses Abacum’s AI Classifier to build its cash burn report.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-26",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "FI-16",
+      "title": "AI agent checks every new software request (security papers, price, approver) and flags contract renewals 90 days ahead",
+      "kind": "use case",
+      "team": "finance",
+      "task": "When someone asks to buy a tool, an AI procurement agent visits the vendor's website, pulls its security and compliance documents, checks them against the company's standards, adds what similar companies pay, and routes it to the right approver. It also tracks hundreds of vendor contracts and shows upcoming renewals 90 days ahead with usage and market prices attached.",
+      "checker": "The Chief of Staff, who runs finance, reviews purchase approvals that arrive pre-screened.",
+      "data": "Purchase requests, vendor websites and documents, contracts and renewal dates, card and bill spend, and price data from the spend platform's other customers.",
+      "tool_kind": "Spend management software with an AI procurement agent (Ramp)",
+      "trust_level": "acts with approval",
+      "result": "The agent does about two hours of work on each request before a person sees it, about 26 hours of buying work a month, across more than 50 requests so far. An earlier one-month manual audit had found more than $80,000 in duplicate licences and missed auto-renewals (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Browserbase, cloud browser infrastructure for AI agents; a single Chief of Staff runs the financial operation.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Browserbase",
+          "url": "https://ramp.com/customers/browserbase",
+          "title": "How Browserbase automated procure-to-pay on the agent it helped design, Ramp",
+          "quote": "The agent handles roughly two hours of that work before any human sees the findings.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-01",
+      "title": "AI assistant in Teams answers staff questions from guides each team writes; routine IT requests then run automatically after one-tap approval",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "Staff ask an AI assistant in Microsoft Teams. It answers everyday questions from guides each team writes for it. Separately, routine IT requests (shared mailbox access, email forwarding, job title changes) go to an approver in Teams and, once approved, a set workflow makes the change. That second part is ordinary automation, not AI.",
+      "checker": "An approver taps Approve in Teams for each routine request; the IT team reviewed about 2,000 past requests to choose what to automate.",
+      "data": "Company documents and guides written by each team, plus the Microsoft systems that hold staff accounts and email.",
+      "tool_kind": "AI help desk in Microsoft Teams (Atomicwork)",
+      "trust_level": "acts with approval",
+      "result": "Questions answered without a person rose from 20% to 65% (the AI part). Requests that took 2 to 15 minutes of manual work now resolve with one tap (the automation part) (vendor case study).",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Ammex Corp, a US safety-glove distributor, around 190 employees across North America, the Philippines and Southeast Asia.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Ammex Corp",
+          "url": "https://www.atomicwork.com/customers/ammex",
+          "title": "How Ammex Corp Modernized their Service Management with Atomicwork, Atomicwork",
+          "quote": "a conversational AI system — something that could handle basic and repetitive inquiries using our knowledge base, without needing a teammate to step in",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-02",
+      "title": "AI answers staff IT questions in Slack around the clock, and new contractor accounts are set up from a Slack request",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "An AI bot answers staff and contractor IT questions in Slack at any hour, including while the IT team is asleep. The Head of IT also builds help desk workflows by describing them in plain words; one lets managers start contractor setup in Slack, after which the tool checks they are allowed, creates the email account and gives the standard set of app access for the role.",
+      "checker": "The Head of IT builds and reviews each workflow; the tool shows the code behind each step so he can check it.",
+      "data": "Slack requests, staff permissions, and the company's Google Workspace accounts.",
+      "tool_kind": "AI help desk in Slack (Serval)",
+      "trust_level": "acts alone",
+      "result": "About half of help desk requests resolved with no person involved; about 4,000 contractors set up through the workflow (vendor case study).",
+      "size_band": "100-300",
+      "sells_to": "enterprise",
+      "sells_by": "unknown",
+      "about": "Mercor, an AI company that supplies expert training data to AI labs and large companies; 250 employees and 150 contractors, plus 30,000+ outside experts.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Mercor",
+          "url": "https://www.serval.com/customers/mercor",
+          "title": "Mercor customer story, Serval",
+          "quote": "Using an AI bot to answer all of those questions for people allows me to answer things while we're sleeping",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-03",
+      "title": "AI answers staff IT questions in Slack outside office hours, alongside automated group-access requests",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "Staff ask for help in Slack. The AI answers from the company's existing help documents and can take follow-up questions in the same conversation. Requests to join groups in the login and email systems (Okta, Google Workspace) are also handled automatically, including overnight; the page does not say that part uses AI.",
+      "checker": "The IT team reviews reports to decide what to automate next; the source does not describe a check on each answer.",
+      "data": "Company help documents, Slack, and staff accounts in Okta and Google Workspace.",
+      "tool_kind": "AI help desk in Slack (Ravenna)",
+      "trust_level": "acts alone",
+      "result": "Requests sent at 7 to 10 pm are answered before the 9-to-5 IT team returns (\"there's 12 tickets last night. They're done.\"). The page headline says 93% of simple first-level requests are resolved, with no detail behind it (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Super.com, an app that helps people save money and earn rewards, with staff around the world and a 9-to-5 Eastern time IT team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Super.com",
+          "url": "https://ravenna.ai/case-studies/super",
+          "title": "How Super.com resolves 93% of L1 tickets with Ravenna, Ravenna",
+          "quote": "Employees now ask for help in Slack, where Ravenna answers questions using Super’s existing knowledge.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-04",
+      "title": "AI sorts or handles most staff IT requests in Slack; routine ones such as AI-tool usage top-ups and app access run automatically",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "Staff send IT requests in Slack. AI sorts or handles them; routine ones such as asking for a higher usage limit on the company's AI assistant (Claude) or app access are done automatically, and new-starter and leaver steps are automated. Harder requests go to the IT team after sorting.",
+      "checker": "The IT team takes requests the AI passes on; the source does not describe a check on each automated request.",
+      "data": "Slack requests and the company's app and account systems.",
+      "tool_kind": "AI help desk in Slack (Ravenna)",
+      "trust_level": "acts alone",
+      "result": "In a 30-day window, 88.7% of requests were sorted or handled by AI, including those then passed to the team (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Thinkific, a platform for creators and organisations to sell online courses and learning products, with a remote workforce.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Thinkific",
+          "url": "https://ravenna.ai/case-studies/thinkific",
+          "title": "How Thinkific automated employee support in Slack, Ravenna",
+          "quote": "At the moment, 88% of our tickets are being handled by AI, and the automations are really providing huge value to our team members.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-06",
+      "title": "AI agents take routine IT requests off a small IT team, with no new IT hires as the company grew",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "The IT team was spending its time on password resets and repeat access requests, so it put AI agents in front of all staff requests for IT and HR. IT staff write step-by-step instructions the agents follow, covering app access, remote-network (VPN) access and temporary access to company systems from personal devices.",
+      "checker": "The IT team writes and maintains the instructions; requests the agents cannot resolve go to a person.",
+      "data": "Staff requests plus the company's Google Workspace, Okta and Slack.",
+      "tool_kind": "AI help desk agents (Console)",
+      "trust_level": "acts alone",
+      "result": "50-60% of requests resolved without a person; staff satisfaction up from 84% to 94%; no new IT hires despite 20% company growth (vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Bloomerang, a software company with a lean IT team supporting a growing staff.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Bloomerang",
+          "url": "https://www.console.com/customers/bloomerang",
+          "title": "How Bloomerang Jumped from 84% to 94% CSAT with Console, Console",
+          "quote": "Instead, he made an early bet on Console’s AI agents, deploying it company-wide",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-07",
+      "title": "AI agent sorts every incoming IT request, spots outages and suggests a reply",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "An AI agent the IT team built on its help desk sorts every incoming IT request, checks past similar requests, works out whether it is a company-wide outage or a one-off, and suggests a reply. It works within set limits, managed like a staff account.",
+      "checker": "IT specialists use the suggested reply; the team says decisions stay with people.",
+      "data": "Incoming help desk requests and past requests.",
+      "tool_kind": "AI agent on an IT help desk in Slack (Siit)",
+      "trust_level": "suggests",
+      "result": "Sorts 100% of incoming IT requests since 23 June 2026; new-starter setup cut from 1 hour to 15 minutes, mostly from earlier automation (vendor case study).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Swile, a French company for staff benefits, travel and expenses, nearly 1,000 employees, 8-person IT team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Swile",
+          "url": "https://www.siit.io/customer-stories/swile",
+          "title": "How Swile went from operational firefighting to AI-augmented IT, Siit",
+          "quote": "The agent categorizes incoming tickets, cross-references with previous similar tickets, detects whether the issue is a general outage or an isolated case, and suggests a response.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-06-25",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-11",
+      "title": "AI assistant answers most customer security questionnaires and guided a 35-person law firm to its first security certification",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "The operations manager uses the AI assistant inside the firm's compliance software to answer clients' security questionnaires, and leaned on it as her main guide while setting up the firm's ISO 27001 security programme (an international security standard that clients can ask for).",
+      "checker": "The operations manager, who runs the security programme herself.",
+      "data": "The firm's security policies, evidence and past answers held in the compliance software.",
+      "tool_kind": "Compliance software with an AI assistant (Vanta Agent)",
+      "trust_level": "drafts",
+      "result": "Vanta says its agent handles 80% of the firm's security questionnaire work; the operations manager says it acted like a 0.4 full-time hire during the first six months. ISO 27001 certification came in April 2026 with three minor issues at audit, and upkeep now takes under 20 minutes a week, both from the whole compliance software, not only the AI (vendor-reported).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Hive Legal, a 35-person B Corp law firm in Melbourne doing corporate and commercial work for clients in regulated sectors.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Hive Legal",
+          "url": "https://www.vanta.com/customers/hive-legal",
+          "title": "Hive Legal customer story, Vanta",
+          "quote": "Hive Legal used the Vanta Agent as a primary resource throughout the initial implementation and uses it for ongoing security questionnaire responses.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-12",
+      "title": "Head of IT uses an in-house AI system to rebuild the firm's security and quality rulebook in 1.5 weeks and to answer security questionnaires",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "The head of IT connected an in-house AI system to the firm's compliance software and used it to rewrite the firm's full set of security and quality policies and procedures for several standards at once, and to automate answers to clients' security questionnaires.",
+      "checker": "Not stated. The head of IT runs the work; an existing employee was moved into a compliance role.",
+      "data": "The firm's policies, procedures and controls for ISO 27001 (security), ISO 9001 (quality), ISO 42001 (AI management), SOC 2 (a US security audit) and Australian rules, held in the compliance software.",
+      "tool_kind": "In-house AI system on a cloud AI service (AWS Bedrock) connected to compliance software (Vanta, through its AI connector)",
+      "trust_level": "drafts",
+      "result": "Full rebuild of the firm's rulebook in 1.5 weeks where consultants had quoted months; two weeks to a month of yearly questionnaire work removed (vendor-reported). The page's 80% cut in face-to-face audit time comes from the whole compliance software, not the AI.",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Carter Newell Lawyers, a specialist insurance and commercial law firm in Brisbane, 167 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Carter Newell Lawyers",
+          "url": "https://www.vanta.com/customers/carter-newell-lawyers",
+          "title": "Carter Newell Lawyers customer story, Vanta",
+          "quote": "Carter Newell rebuilt its full IMS, QMS, and ISMS using Vanta's MCP and an internal AI system.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-14",
+      "title": "AI agent chases suppliers for security documents, reads them and writes a risk report before the firm signs",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "An AI agent connected to a shared inbox asks suppliers for missing security documents, follows up, gathers evidence from their public security pages, then reads SOC 2 reports (independent audits of a supplier's security), data agreements and other papers and writes a risk report with what to fix before signing. It also rechecks suppliers on a schedule and flags changes such as new certifications or breaches.",
+      "checker": "The compliance manager reviews the findings; the security chief reviews the report and decides what needs action.",
+      "data": "Suppliers' SOC 2 audit reports, data processing agreements, security white papers, penetration test results and public security pages.",
+      "tool_kind": "AI agent for reviewing suppliers' security (Clear by Conveyor)",
+      "trust_level": "drafts",
+      "result": "Under 45 minutes to produce an assessment report after documents are uploaded; 20+ hours a month saved on supplier follow-ups and document collection; 130 suppliers reassessed (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Loeb & Loeb, a US law firm founded in 1909 with nine offices in the US and Asia; a two-person compliance team reviews about 200 suppliers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Loeb & Loeb",
+          "url": "https://www.conveyor.com/customers/loeb-loeb",
+          "title": "Loeb & Loeb assesses third-party vendor risk in under 45 minutes with Clear by Conveyor, Conveyor",
+          "quote": "Clear then analyzes SOC 2 reports alongside data processing agreements, security white papers, and other evidence to identify potential risks to client data",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "IS-15",
+      "title": "AI investigates every security alert so engineers only see the few that matter, with no dedicated security analysts",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "All security alerts (laptops, logins, cloud, email, network) go to an AI tool that investigates each one the way a security analyst would, using guidance the team wrote on what matters. Results go back into the alert system and on-call engineers are paged only for serious events.",
+      "checker": "On-call engineers, for the alerts the AI escalates.",
+      "data": "Security alerts and logs from the firm's alert system and business tools.",
+      "tool_kind": "AI security alert investigator (Dropzone AI)",
+      "trust_level": "acts alone",
+      "result": "Thousands of alerts a month needing a person cut to fewer than 20; time per alert down from 30–60 minutes to about a minute (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Mysten Labs, a company building blockchain (web3) software with a small, senior engineering team and no separate security operations team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Mysten Labs",
+          "url": "https://www.dropzone.ai/case-studies/how-mysten-labs-eliminated-toil-and-scaled-security-with-dropzone-ai",
+          "title": "How Mysten Labs Eliminated Toil and Scaled Security With Dropzone AI, Dropzone AI",
+          "quote": "Mysten Labs reduced thousands of monthly alerts needing human review to fewer than 20 per month.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-10-21",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

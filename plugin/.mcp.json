@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "10x-usecases": {
+      "type": "http",
+      "url": "https://usecases.10xwiki.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "industry": "b2b-saas",
+  "name": "B2B SaaS companies",
+  "teams": {
+    "engineering": "Engineering",
+    "product": "Product",
+    "sales": "Sales",
+    "marketing": "Marketing",
+    "customer-success-and-support": "Customer success and support",
+    "customer-onboarding": "Customer onboarding",
+    "operations-and-finance": "Operations and finance",
+    "people": "People",
+    "it-and-security": "IT and security"
+  },
+  "library_version": "2",
+  "count": 68,
+  "part": 3,
+  "parts": 3,
+  "count_in_part": 1,
+  "entries": [
+    {
+      "id": "SA-90",
+      "title": "AI sorts support tickets and gathers customer background before each conversation",
+      "kind": "use case",
+      "team": "customer-success-and-support",
+      "task": "AI sorts and prioritises support tickets, pulls together background on the customer from several systems before anyone replies, and flags unhappy customers who may leave.",
+      "checker": "Not stated.",
+      "data": "Support tickets plus customer information spread across several company systems.",
+      "tool_kind": "Help desk with built-in AI (Pylon)",
+      "trust_level": "acts alone",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "HockeyStack, marketing and sales analytics software, 51 to 100 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "HockeyStack",
+          "url": "https://www.usepylon.com/case-study/hockeystack",
+          "title": "HockeyStack case study, Pylon",
+          "quote": "AI handles ticket triage, prioritization, and context gathering automatically.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

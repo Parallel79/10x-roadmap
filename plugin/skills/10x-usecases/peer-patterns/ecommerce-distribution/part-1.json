@@ -1,0 +1,967 @@
+{
+  "industry": "ecommerce-distribution",
+  "name": "E-commerce distributors and online sellers",
+  "teams": {
+    "buying-and-inventory": "Buying and inventory",
+    "warehouse-and-fulfilment": "Warehouse and fulfilment",
+    "customer-support": "Customer support",
+    "marketing-and-content": "Marketing and content",
+    "marketplaces-and-listings": "Marketplaces and listings",
+    "operations-and-finance": "Operations and finance",
+    "people": "People"
+  },
+  "library_version": "2",
+  "count": 51,
+  "how_to_use": [
+    "Fit: compare each entry with the client on business (an entry from the client's own industry list is the same business; shared entries are not), size_band, sells_to and sells_by. \"unknown\" never counts as a match. close = same business, same size band, and sells_to or sells_by matches. far = a firm in a much bigger size band than the client (for example 300+ for a client under 100), or a shared entry whose size band does not match or is unknown; it shows direction only. partial = everything else.",
+    "Cite an entry by its ID (e.g. SA-03) as the basis for a peer pattern.",
+    "vendor_claim: true means the vendor published it; say \"vendor claim\" in the basis. Surveys show direction only and never stand for one firm.",
+    "kind \"governance\" is a rule or safeguard and \"adoption\" is a survey figure; neither is a use case to copy.",
+    "Prefer entries whose newest source is within 24 months."
+  ],
+  "part": 1,
+  "parts": 2,
+  "count_in_part": 33,
+  "entries": [
+    {
+      "id": "EC-01",
+      "title": "AI drafts most support replies; agents adjust before sending",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "AI drafts most customer support replies for an online seller of over-the-counter beauty and wellness products.",
+      "checker": "Agents read and adjust each reply before sending.",
+      "data": "Customer messages, order details and past replies.",
+      "tool_kind": "Help desk AI for marketplace sellers",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Hey Pharma, 5 support agents, 5,600 tickets a month.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Hey Pharma",
+          "url": "https://www.edesk.com/customer-stories/the-perfect-prescription-how-hey-pharma-used-edesk-ai-to-cure-their-customer-service-challenges/",
+          "title": "The perfect prescription: how Hey Pharma used eDesk AI, eDesk",
+          "quote": "many responses require minimal editing, agents appreciate the ability to make adjustments when needed",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-02",
+      "title": "AI starts on \"where is my parcel\", then widens to returns",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "A seller on 20+ marketplace channels started its AI agent on \"where is my parcel\" questions, then extended it to damaged parcels, returns and refunds.",
+      "checker": "Hands over to a person when needed.",
+      "data": "Order and tracking data across marketplaces.",
+      "tool_kind": "Help desk AI agent for marketplace sellers",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Trade Chem (UK), 20+ channels including Amazon, eBay and TikTok Shop, 3,000 orders a day.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Trade Chem",
+          "url": "https://www.edesk.com/customer-stories/how-trade-chem-used-edesk-s-ai-agent-to-automate-routine-queries-across-20-marketplace-channels/",
+          "title": "How Trade Chem used eDesk's AI agent to automate routine queries across 20 marketplace channels, eDesk",
+          "quote": "expanding to damaged parcels, returns and refunds",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-03",
+      "title": "Order and ingredient questions answered by an AI trained on the brand's own procedures",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "A lean support team hands repeat order questions and ingredient or allergy questions to an AI agent trained on the brand's own procedures and policies.",
+      "checker": "The support team handles what the AI passes on.",
+      "data": "The brand's written procedures, policies and product information.",
+      "tool_kind": "Help desk AI agent",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Cabau Lifestyle, Dutch supplement brand.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Cabau Lifestyle",
+          "url": "https://www.gorgias.com/customers/cabau-lifestyle",
+          "title": "Cabau Lifestyle, Gorgias",
+          "quote": "helped Cabau's lean CX team resolve repetitive order-related questions",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-02-24",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-04",
+      "title": "Order tracking answered from documents the team edits",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "The AI agent answers \"where is my order\" with tracking and subscription links.",
+      "checker": "The team edits the documents the AI draws on.",
+      "data": "Order tracking, subscription links and help documents.",
+      "tool_kind": "Help desk AI agent",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Obvi, 1.5 support agents, 150+ tickets a day.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Obvi",
+          "url": "https://gorgias.com/customers/obvi",
+          "title": "Obvi, Gorgias (updated 11 Sep 2025)",
+          "quote": "AI Agent can instantly provide customers with links for subscription management or order tracking.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-09-11",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-05",
+      "title": "Some question types always go to a person",
+      "kind": "use case",
+      "team": "customer-support",
+      "task": "Routine order and discount questions are automated; set types of question skip the AI and always go to a person.",
+      "checker": "Support agents take the question types marked for people.",
+      "data": "Order data and help documents.",
+      "tool_kind": "Help desk AI agent",
+      "trust_level": "acts alone",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Momentous.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Momentous",
+          "url": "https://www.siena.cx/customer-stories/momentous-using-ai-customer-service-agent",
+          "title": "Momentous, Siena",
+          "quote": "identify queries that should always be handled by human agents",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-06",
+      "title": "Social media comments answered in the brand's voice",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The AI answers social media comments and website questions in the brand's voice.",
+      "checker": "Not stated.",
+      "data": "Brand voice guide and product information.",
+      "tool_kind": "Customer service AI agent covering social channels",
+      "trust_level": "acts alone",
+      "result": "90% of social media comments answered by the AI.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Everyday Dose.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Everyday Dose",
+          "url": "https://www.siena.cx/customer-stories/everday-dose",
+          "title": "Everyday Dose, Siena",
+          "quote": "90% of social media comments answered by Siena",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-07",
+      "title": "About 1 in 5 online brands has customer-facing AI live",
+      "kind": "adoption",
+      "team": "customer-support",
+      "task": "Platform data shows about 1 in 5 brands has customer-facing AI support live.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "unknown",
+      "about": "Gorgias platform data (vendor).",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Gorgias (platform data)",
+          "url": "https://www.gorgias.com/research/ai-is-everywhere-our-data-shows-there-is-still-resistance",
+          "title": "AI is everywhere. Our data shows there is still resistance, Gorgias",
+          "quote": "roughly 1 in 5 brands has deployed AI in customer-facing support",
+          "source_type": "survey",
+          "year": 2026,
+          "date": "2026-04-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-08",
+      "title": "Multi-brand wellness retailer forecasts demand with AI instead of spreadsheets",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "A multi-brand wellness retailer moved from spreadsheets to an AI forecasting dashboard across its brands.",
+      "checker": "Buyers decide what to order.",
+      "data": "Sales history and stock levels by product.",
+      "tool_kind": "AI demand forecasting tool for online stores",
+      "trust_level": "suggests",
+      "result": "Stockouts down from 4% to 1% in two months.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Healf (UK), multi-brand wellness retailer.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Healf",
+          "url": "https://www.prediko.io/case-studies/healf",
+          "title": "Healf, Prediko",
+          "quote": "stockout from 4% to 1% in 2 months with Prediko",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-09",
+      "title": "Reorder prompts so purchase orders are not forgotten",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "A small wellness retailer uses restock reports and purchase-order prompts so orders are not missed.",
+      "checker": "The owner places each order.",
+      "data": "Sales and stock levels.",
+      "tool_kind": "Inventory planning tool",
+      "trust_level": "suggests",
+      "size_band": "under-20",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Inside U (Ontario), 7 people, about $3M revenue.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Inside U",
+          "url": "https://inventory-planner.com/customer-stories/inside-u",
+          "title": "Inside U, Inventory Planner",
+          "quote": "stops us forgetting to complete orders",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-10",
+      "title": "Restock alerts with suggested quantities from lead time and supplier capacity",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "AI sends restock alerts and suggests quantities using lead time and supplier capacity.",
+      "checker": "The team places the orders.",
+      "data": "Sales, stock, supplier lead times and capacity.",
+      "tool_kind": "AI demand forecasting tool for online stores",
+      "trust_level": "suggests",
+      "result": "About 10 hours a week saved (from the case study title).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Sync Protein (France).",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Sync Protein",
+          "url": "https://prediko.io/case-studies/how-sync-protein-saves-10-hours-per-week-with-prediko",
+          "title": "How Sync Protein saves 10 hours per week with Prediko, Prediko",
+          "quote": "considering lead time, supplier capacity, and production constraints to prevent excess stock.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-11",
+      "title": "Purchase orders drafted from days of stock cover; buyers edit less over time",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "The system drafts purchase orders from usage, lead times and target days of stock cover.",
+      "checker": "Buyers edit and send each order; they edit less as trust grows.",
+      "data": "Usage, lead times and stock levels for 50 to 60 vendors.",
+      "tool_kind": "AI demand forecasting tool",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Kuppa Joy, 8 shops, 50 to 60 vendors.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Kuppa Joy",
+          "url": "https://www.prediko.io/case-studies/kuppa-joy",
+          "title": "Kuppa Joy, Prediko",
+          "quote": "generates purchase orders based on usage, lead times, and desired days of coverage",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-12",
+      "title": "Restock plans prepared, carried out only after the seller approves",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "The marketplace's assistant watches stock, prepares restock and shipment plans, and acts only after the seller approves. Sellers also build their own restock agents that wait for approval.",
+      "checker": "The seller approves each plan.",
+      "data": "Marketplace stock, sales and shipment data.",
+      "tool_kind": "Marketplace seller assistant",
+      "trust_level": "acts with approval",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Amazon Seller Assistant, used by sellers of all sizes.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Amazon",
+          "url": "https://www.aboutamazon.com/news/innovation-at-amazon/seller-assistant-agentic-ai",
+          "title": "Seller Assistant agentic AI, About Amazon",
+          "quote": "If the seller approves, Seller Assistant implements the solution",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-09-17",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Amazon",
+          "url": "https://www.aboutamazon.com/news/innovation-at-amazon/seller-assistant-plugin-amazon-quick-claude",
+          "title": "Seller Assistant plugin for Amazon Quick and Claude, About Amazon",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-09-23",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-13",
+      "title": "Listing copy drafted by AI, mostly published unchanged",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "Marketplace sellers use AI to write listing content and accept it unedited over 90% of the time. For supplements, see EC-18: unchecked copy risks delisting.",
+      "checker": "The seller, who mostly accepts it as written.",
+      "data": "Product details and existing listings.",
+      "tool_kind": "Marketplace listing AI",
+      "trust_level": "drafts",
+      "result": "Over 90% of AI-written content accepted without edits.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "900,000+ Amazon sellers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Amazon",
+          "url": "https://techcrunch.com/2025/05/08/amazons-newest-ai-tool-is-designed-to-enhance-product-listings",
+          "title": "Amazon's newest AI tool is designed to enhance product listings, TechCrunch",
+          "quote": "over 90% of the time merchants accept AI-generated content without any edits.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-05-08",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-14",
+      "title": "Half of small businesses use AI in supply chain planning",
+      "kind": "adoption",
+      "team": "buying-and-inventory",
+      "task": "48% of small and mid-size businesses use AI in supply chain planning; over 75% are open to handing inventory tasks to it.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Netstock 2025 Benchmark Report (vendor survey).",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Netstock (survey)",
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/article/gnwcq-2025-10-16-netstock-report-smbs-navigate-tariff-turbulence-and-double-down-on-ai-adoption-in-2025",
+          "title": "Netstock Report: SMBs Navigate Tariff Turbulence and Double Down on AI Adoption in 2025, GlobeNewswire",
+          "quote": "48% of SMBs now using AI",
+          "source_type": "survey",
+          "year": 2025,
+          "date": "2025-10-16",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-17",
+      "title": "Health-first answers: send customers to a doctor, do not sell",
+      "kind": "governance",
+      "team": "customer-support",
+      "task": "Support AI is set to give health-first answers and send customers to a doctor rather than sell. A supplement brand's chatbot is barred from giving medical advice.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Cabau Lifestyle and Thorne, supplement brands.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Cabau Lifestyle",
+          "url": "https://www.gorgias.com/customers/cabau-lifestyle",
+          "title": "Cabau Lifestyle, Gorgias",
+          "quote": "health-first approach, advising customers to consult a doctor rather than purchase a product",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-02-24",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Thorne",
+          "url": "https://www.glossy.co/beauty/wellness/how-thorne-is-leveraging-an-ai-powered-wellness-advisor-chatbot-in-the-chatgpt-era/",
+          "title": "How Thorne is leveraging an AI-powered wellness advisor chatbot, Glossy",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-01-26",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-18",
+      "title": "Supplement claims must match the facts panel",
+      "kind": "governance",
+      "team": "marketplaces-and-listings",
+      "task": "From 31 March 2026 Amazon checks supplement listings against the Supplement Facts panel, largely with AI. Any claim that does not match risks delisting, so AI-written product copy needs a claims check.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Applies to every seller in the category.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Amazon (via NutraIngredients)",
+          "url": "https://www.nutraingredients.com/Article/2026/03/13/nutracast-amazons-new-supplement-policy-could-trigger-delistings",
+          "title": "NutraCast: Amazon's new supplement policy could trigger delistings, NutraIngredients",
+          "quote": "Anything that has a claim about the product has to exactly match the supplement facts panel.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-03-13",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-19",
+      "title": "Legal sign-off and a shared guidance hub before rollout",
+      "kind": "governance",
+      "team": "operations-and-finance",
+      "task": "Before rolling out AI tools, a consumer goods company cleared them with its head of legal, then set up regular training and a shared AI guidance hub.",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Revelyst, consumer goods company.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Revelyst",
+          "url": "https://www.modernretail.co/technology/brands-at-etail-palm-springs-share-lessons-on-the-messy-middle-of-building-ai-tools/",
+          "title": "Brands at eTail Palm Springs share lessons on the messy middle of building AI tools, Modern Retail",
+          "quote": "spoke with the company's head of legal to ensure the company could move forward safely",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-02-25",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-20",
+      "title": "AI in stock planning and staff tools; people make the final call",
+      "kind": "use case",
+      "team": "buying-and-inventory",
+      "task": "A large supplement retailer builds AI into its analytics and stock management and gives staff AI tools.",
+      "checker": "Staff make the final decisions.",
+      "data": "Sales and stock data.",
+      "tool_kind": "AI in analytics and inventory systems",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "The Vitamin Shoppe.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "The Vitamin Shoppe",
+          "url": "https://www.nutraingredients.com/Article/2026/05/22/vitamin-shoppe-coo-on-omnichannel-and-ai-opportunities/",
+          "title": "Vitamin Shoppe COO on omnichannel and AI opportunities, NutraIngredients",
+          "quote": "AI is also being embedded into analytics and inventory management.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-05-22",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-21",
+      "title": "AI robots pick single items in a large online fashion retailer's warehouses",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "Robot arms with AI pick single items from stock, scan them and drop them into the sorting system in the retailer's fulfilment centres. A pilot handled about 10,000 picks a day before a wider roll-out.",
+      "checker": "Not stated.",
+      "data": "Orders and stock locations from the warehouse system; camera views of the items.",
+      "tool_kind": "AI picking robot (Nomagic)",
+      "trust_level": "acts alone",
+      "result": "Pilot averaged 10,000 picks a day; nine robots live in 2025, more planned for 2026.",
+      "size_band": "300+",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Zalando, a large European online fashion retailer.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Zalando",
+          "url": "https://retailtechinnovationhub.com/home/2025/10/21/zalando-taps-nomagic-ai-powered-technology-as-it-expands-robotic-warehouse-capabilities",
+          "title": "Zalando taps Nomagic AI powered technology as it expands robotic warehouse capabilities, Retail Technology Innovation Hub",
+          "quote": "Their AI driven solutions allow us to scale automation quickly while maintaining the high service levels our customers expect.",
+          "source_type": "interview or press",
+          "year": 2025,
+          "date": "2025-10-22",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-23",
+      "title": "AI robots pick orders in an online sports nutrition store's warehouse, including a night shift with no pickers",
+      "kind": "use case",
+      "team": "warehouse-and-fulfilment",
+      "task": "Robots with cameras and AI pick items for orders straight from shelves and hold finished orders until they are packed. Heavy or awkward items are brought to stations where people pick them. The night shift runs with robots alone.",
+      "checker": "Staff at picking stations handle heavy or awkward items; the page does not say who checks the robots' picks.",
+      "data": "Orders and stock in the warehouse; about 6,000 products.",
+      "tool_kind": "AI picking robots (Brightpick Autopicker)",
+      "trust_level": "acts alone",
+      "result": "Picking and restocking staff cut from 42 to 8 people per shift; 70,000 picks a day; picking errors 'virtually eliminated' (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "The Feed, a US online store for endurance athletes selling nutrition from 300+ brands.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "The Feed",
+          "url": "https://brightpick.ai/resources/the-feed/",
+          "title": "103 Autopickers pick 70,000 items per day for leading sports nutrition retailer The Feed, Brightpick",
+          "quote": "In addition to AI-powered robotic picking, the installation includes four Goods-to-Person stations for heavy or complex items.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-01-16",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-31",
+      "title": "AI fills in the accounting fields on supplier bills; finance reviews and corrects",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "The AI reads incoming supplier bills and fills in their accounting fields before finance looks at them. A second AI does the routine check on staff expense claims, such as whether a receipt is itemised.",
+      "checker": "Finance reviews each bill; corrections teach the AI for similar bills.",
+      "data": "Incoming supplier bills, staff receipts and the expense policy.",
+      "tool_kind": "AI in the spend and bill-pay system (Ramp AP Agent and Policy Agent)",
+      "trust_level": "drafts",
+      "result": "For nearly one in three bills, every required accounting field was filled before review; expense checks save 12.8 approval hours a month; month-end close down to fewer than 10 business days (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Caraway, cookware and home goods brand selling direct to consumers, on Amazon and through retailers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Caraway",
+          "url": "https://ramp.com/customers/caraway",
+          "title": "How Caraway cut 20 days from month-end close with Ramp, Ramp",
+          "quote": "It read incoming invoices and prefilled their accounting fields.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-32",
+      "title": "AI works out the monthly estimate for the warehouse partner's late bill, then checks the bill",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "The outside warehouse is slow to send its bill, so the head of accounting gave the AI a year of past bill details and had it work out which reports to pull for a monthly estimate to book. Each month the AI now helps her check the warehouse bill against stock levels, goods received and the pick-and-pack cost of each order. She also uses it to build small in-house apps, such as one that pulls live balances for her reconciliations and tracks month-end close tasks.",
+      "checker": "The senior director of accounting, who refines the method each month.",
+      "data": "A year of warehouse bill details, stock balances, goods received and order data from the business system (Fulfil).",
+      "tool_kind": "General AI assistant (Claude) connected to the business system (Fulfil)",
+      "trust_level": "suggests",
+      "result": "Month-end close down from 14 or 15 days to around seven, and the audit from 13 months to three (credited to the system overall, not only the AI).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Caraway, cookware and home goods brand selling direct to consumers, on Amazon and through retailers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Caraway",
+          "url": "https://www.fulfil.io/merchants/carawayaccounting/",
+          "title": "Caraway's accounting team took the audit from 13 months to three and the month-end close to about seven days on Fulfil, Fulfil",
+          "quote": "help us come up with an accrual for our 3PL invoice",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-05-14",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-33",
+      "title": "Controller builds a month-end close workflow with AI and drops a paid close tool",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "The controller used an AI assistant to build a month-end close workflow that replaced a bought financial close package. The VP of Operations also wrote the firm's procedures into the AI as reusable instructions.",
+      "checker": "Not stated.",
+      "data": "Live orders, stock and accounting records in the business system (Fulfil).",
+      "tool_kind": "General AI assistant (Claude) connected to the business system (Fulfil)",
+      "trust_level": "drafts",
+      "result": "Built in three to five days; replaced software costing about $50,000 a year ($150,000 over three years).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Grunt Style, American apparel brand selling on Shopify and Amazon, with 13 retail stores, wholesale accounts and its own production.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Grunt Style",
+          "url": "https://www.fulfil.io/merchants/gruntstyle-microapps/",
+          "title": "How Grunt Style Built 25 Micro Apps With Fulfil & Claude, Fulfil",
+          "quote": "controller built a financial close workflow in Claude. It replaced a software package that cost Grunt Style roughly $50,000 a year.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-07-09",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-34",
+      "title": "AI turns supplier bill lines into the firm's own product codes and flags price or quantity gaps against orders",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "Food makers bill the firm by total pounds made, under their own product names. The AI learned to translate each bill's wording into the firm's own product codes, even when suppliers change their wording. Bills are matched to purchase orders, and only differences outside the agreed range (about 5%) are flagged.",
+      "checker": "Not stated who checks the AI's translations. Bills go to approving managers, and differences outside the agreed range are flagged.",
+      "data": "Supplier bills, purchase orders and supplier records in the accounting system (NetSuite).",
+      "tool_kind": "AI in the accounts payable system (Stampli, \"Billy\")",
+      "trust_level": "acts with approval",
+      "result": "Checking differences between orders and bills went from up to four hours a day to minutes; the firm put off adding finance staff (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Ollie, fresh dog food sold to pet owners, delivered direct.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Ollie",
+          "url": "https://www.stampli.com/case-studies/ollie/",
+          "title": "How Ollie escaped invoice math purgatory and got their vendors paid on time, Stampli",
+          "quote": "Billy, our AI coworker that comes with Stampli, learned to take the language on vendor invoices and translate it into",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-02-21",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-42",
+      "title": "Two-person sportswear brand makes its product and model photos with AI instead of photo shoots",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The founder takes simple photos at home and the AI turns them into studio-style product shots, lifestyle scenes and photos of the clothes on a model. It also turns still photos into short videos for social media ads.",
+      "checker": "The founder, who touches up the AI images (colours, logos, backgrounds) before pushing them to the store.",
+      "data": "Simple photos of the products taken at home.",
+      "tool_kind": "AI product photo and video tool (Photoroom)",
+      "trust_level": "drafts",
+      "result": "50% more online sales (vendor-reported); saved hundreds of pounds against photo shoots that cost £500 or more each.",
+      "size_band": "under-20",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Layer, a UK running and gym wear brand run by a two-person team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Layer",
+          "url": "https://www.photoroom.com/customer-stories/layer",
+          "title": "How Layer boosted online sales by 50% with Photoroom, Photoroom",
+          "quote": "With Photoroom’s AI product photography, Dan can now turn simple at-home photos into high-quality, studio-style visuals in minutes.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-12",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-44",
+      "title": "AI checks email flows and drafts email layouts for a bag brand's small marketing team; people make every final call",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The marketing director uses AI to look over the brand's automatic emails and point out what looks wrong, to draft email layouts from a plain-English request for the design team, and to build customer lists for a campaign.",
+      "checker": "The marketing team makes the final decision on every email.",
+      "data": "Customer and email results in the email marketing tool (1.2 million contacts, more than 30 automatic email series).",
+      "tool_kind": "AI built into the email marketing tool (Klaviyo), plus a general AI assistant (Claude) connected to it",
+      "trust_level": "suggests",
+      "result": "Fixing a problem the AI found in the abandoned-cart emails raised that series' revenue 44% the next week; 2 hours a month saved building customer lists.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Dagne Dover, a US bag brand that sells mainly through its own online store and also through department stores such as Saks and Nordstrom; the marketing director calls it \"a pretty lean team\".",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Dagne Dover",
+          "url": "https://www.klaviyo.com/customers/case-studies/dagne-dover-ai",
+          "title": "Dagne Dover Speeds Up Segmentation and Collaboration with Klaviyo AI, Klaviyo",
+          "quote": "We’re using Klaviyo AI to do the bulk of our analysis and execution, and then we’re still making final decisions on everything",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-45",
+      "title": "AI writes first drafts of a supplement brand's web pages; the founders and nutritionists finish them",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The AI writes first drafts of landing pages and helps with content ideas, after being given all of the brand's published content so it learns what has worked.",
+      "checker": "A founder and one or two of the brand's nutritionists edit the drafts.",
+      "data": "The brand's past published content.",
+      "tool_kind": "General AI assistant (Claude)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Feel Goods, a US brand selling supplement mixes (immune, gut health and hydration) direct to consumers online; it has never sold in shops and keeps a small full-time team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Feel Goods",
+          "url": "https://www.shopify.com/blog/how-founders-use-ai",
+          "title": "How 12 Founders Are Using AI To Get Ahead (In Their Own Words), Shopify",
+          "quote": "It’s great for 80% of the initial lift. Then myself and one or two of our nutritionists go in and tinker.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-12-02",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-46",
+      "title": "Online parts seller trains AI on 200 of its own blog posts to write on-brand content",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The founder gave the AI more than 200 of his own blog posts so it writes new content in the brand's voice. He also feeds an AI notebook tool his quarterly website numbers, YouTube data and Facebook and Instagram ad results, and it builds a visual report in minutes.",
+      "checker": "Not stated.",
+      "data": "The company's past blog posts, plus website, YouTube and ad results.",
+      "tool_kind": "General AI assistant (Claude) and an AI notebook tool (NotebookLM)",
+      "trust_level": "drafts",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Shock Surplus, a US online seller of shock absorbers and suspension parts from more than a dozen brands, known for how-to videos and guides.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Shock Surplus",
+          "url": "https://www.shopify.com/blog/how-founders-use-ai",
+          "title": "How 12 Founders Are Using AI To Get Ahead (In Their Own Words), Shopify",
+          "quote": "trained Claude on more than 200 of his own blog posts to create on-brand content",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-12-02",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-47",
+      "title": "No AI in lifestyle photos: a home decor retailer uses AI widely but keeps real homes in its pictures",
+      "kind": "governance",
+      "team": "marketing-and-content",
+      "task": "The retailer uses AI in customer service, A/B tests, coding and product development, but has a rule that lifestyle photos show real homes and real rooms, never AI images, so shoppers see how a piece really looks in a home.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Lulu and Georgia, a US home decor and furniture retailer that sells mainly online, with a showroom and a trade programme.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Lulu and Georgia",
+          "url": "https://www.shopify.com/blog/how-founders-use-ai",
+          "title": "How 12 Founders Are Using AI To Get Ahead (In Their Own Words), Shopify",
+          "quote": "lifestyle imagery stays off limits: real homes, real spaces, always",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-12-02",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-48",
+      "title": "AI makes 500 ad variations a day from the best ads; the team reviews before any run",
+      "kind": "use case",
+      "team": "marketing-and-content",
+      "task": "The firm fed its best-performing ads into a custom AI assistant and automated it to keep making new variations, 500 static ads a day, saved to a shared drive. The team reviews them and runs only the better ones as tests; the design team still makes the top ads.",
+      "checker": "The team reviews the variations in the shared drive and picks which to run.",
+      "data": "The firm's best-performing ads, made by its design team.",
+      "tool_kind": "Custom AI assistant (custom GPTs) with workflow automation",
+      "trust_level": "drafts",
+      "result": "About 450 of the 500 daily ads are never used; the top 10% are good enough to test with ad spend (as reported by the CEO).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Ridge, wallet brand. The CEO says the firm makes $5 million in revenue per employee; no headcount stated.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Ridge",
+          "url": "https://www.shopify.com/blog/ridge-wallets-using-ai-to-grow-revenue",
+          "title": "How I Use AI to Generate $5 Million Per Employee, Shopify blog (by Ridge CEO Sean Frank)",
+          "quote": "dropped them into a Google Drive, ready for our team to review and deploy",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-10-28",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-51",
+      "title": "AI rewrites Amazon listings for top sellers; content team checks before they go live",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "A furniture seller uses AI to write product descriptions, search-friendly titles and feature bullets for its Amazon listings. It started with the 250 listings that bring in 80% of its Amazon sales, then moved on to thousands of old listings.",
+      "checker": "The content team sees the old and the new AI copy side by side and checks accuracy and product details before anything goes live.",
+      "data": "Existing listing copy, product details and each retailer's required fields, held in its product information system.",
+      "tool_kind": "AI writing inside a product information system (Salsify, Sitation)",
+      "trust_level": "acts with approval",
+      "result": "Copy writing went from about nine hours per product to about 30 seconds an item. SEO pilots showed a 19% month-on-month rise in sales (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Ubique Group, affordable home furniture sold through Amazon and other online retailers; more than 15,000 active Amazon listings.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Ubique Group",
+          "url": "https://www.salsify.com/customer-blog/how-ubique-group-built-an-ai-powered-content-operation",
+          "title": "AI in CPG: Ubique Group Breaks Down How It Built an AI-Powered Content Operation, Salsify",
+          "quote": "Ubique used AI to update 250 Amazon Standard Identification Numbers (ASINs) that drove 80% of its Amazon sales.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-30",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Ubique Group",
+          "url": "https://www.salsify.com/customer-blog/how-ubique-group-built-an-ai-powered-content-operation",
+          "title": "AI in CPG: Ubique Group Breaks Down How It Built an AI-Powered Content Operation, Salsify",
+          "quote": "We went from an average of nine hours per product writing copy to roughly 30 seconds an item",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-30",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "EC-52",
+      "title": "AI drafts product descriptions from catalogue data for 17,000 new items a season; team refines",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "A multi-brand outdoor online retailer has AI write first-draft product descriptions from the technical details in its product catalogue, with prompts set up per product type and per brand's tone of voice.",
+      "checker": "The content team reviews and refines each draft.",
+      "data": "Structured product details (specs and features) in the product catalogue system, covering 450,000 items from 400+ brands.",
+      "tool_kind": "AI writing inside a product catalogue system (Akeneo)",
+      "trust_level": "drafts",
+      "result": "About 20% less time spent writing product descriptions each season; a draft takes seconds instead of up to 30 minutes (vendor-reported).",
+      "size_band": "100-300",
+      "sells_to": "consumers",
+      "sells_by": "self-serve",
+      "about": "Snowleader, French online retailer of ski, mountain and outdoor gear, about 150 staff.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Snowleader",
+          "url": "https://www.akeneo.com/customer-story/snowleader/",
+          "title": "How Snowleader Transformed Product Data into AI-Ready Product Experiences, Akeneo",
+          "quote": "Snowleader uses Akeneo AI to automatically generate product descriptions from structured product data, eliminating the blank-page problem.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-03-30",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Snowleader",
+          "url": "https://www.lejournaldesentreprises.com/article/snowleader-leve-15-millions-deuros-de-fonds-pour-sinternationaliser-2096499",
+          "title": "Snowleader lève 15 millions d'euros de fonds pour s'internationaliser, Le Journal des Entreprises",
+          "quote": "Snowleader (environ 150 salariés",
+          "source_type": "interview or press",
+          "year": 2024,
+          "date": "2024-05-23",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "EC-53",
+      "title": "AI fills in missing supplier product data and writes descriptions for 2,000+ new items a season; the team publishes in one click",
+      "kind": "use case",
+      "team": "marketplaces-and-listings",
+      "task": "Most of a multi-brand fashion retailer's 90+ suppliers send little or no product information. New products sync from the online shop into an AI tool that looks up details on brand websites and other reliable sources, finds search words people use, then writes descriptions in the retailer's own layout and tone. The team publishes them to the online shop in one click.",
+      "checker": "Not stated. The team publishes the descriptions to the shop.",
+      "data": "New products from the online shop, plus product information found on brand websites.",
+      "tool_kind": "AI product data and description tool trained on the shop's voice, linked to the online shop (Hypotenuse AI, Shopify)",
+      "trust_level": "drafts",
+      "result": "One full workday saved per week; average search ranking up 6.3 places. The vendor also reports 152.5% revenue growth, partly from wider site changes.",
+      "size_band": "unknown",
+      "sells_to": "consumers",
+      "sells_by": "mix",
+      "about": "Baskèts, Dutch multi-brand fashion, sneaker and home retailer selling 120+ brands online and in two shops of its own; 2,000 to 2,500 new products a season.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Baskèts",
+          "url": "https://www.hypotenuse.ai/customer-stories/baskets-store",
+          "title": "How multi-brand retailer Baskèts grew revenue by over 150% with Hypotenuse AI, Hypotenuse AI",
+          "quote": "Hypotenuse AI researches relevant SEO keywords and enriches product data by sourcing information from reliable web sources, including brand websites.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Baskèts",
+          "url": "https://www.hypotenuse.ai/customer-stories/baskets-store",
+          "title": "How multi-brand retailer Baskèts grew revenue by over 150% with Hypotenuse AI, Hypotenuse AI",
+          "quote": "The AI generates product descriptions that follow Baskèts’ preferred structure, bullet format, and tone of voice.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

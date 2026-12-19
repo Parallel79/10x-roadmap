@@ -1,0 +1,866 @@
+{
+  "industry": "b2b-saas",
+  "name": "B2B SaaS companies",
+  "teams": {
+    "engineering": "Engineering",
+    "product": "Product",
+    "sales": "Sales",
+    "marketing": "Marketing",
+    "customer-success-and-support": "Customer success and support",
+    "customer-onboarding": "Customer onboarding",
+    "operations-and-finance": "Operations and finance",
+    "people": "People",
+    "it-and-security": "IT and security"
+  },
+  "library_version": "2",
+  "count": 68,
+  "part": 2,
+  "parts": 3,
+  "count_in_part": 30,
+  "entries": [
+    {
+      "id": "SA-45",
+      "title": "AI tidies and checks customer data for import; implementation managers step in only when needed",
+      "kind": "use case",
+      "team": "customer-onboarding",
+      "task": "When a new customer moves over from an old system, an AI agent reshapes their data to fit the new system and runs checks on it, flagging missing or wrong fields early. Implementation managers step in only where judgment or customer knowledge is needed.",
+      "checker": "Implementation managers, only for cases that need judgment or customer context.",
+      "data": "The customer's exported files from their old system, matched against the new system's layout.",
+      "tool_kind": "Data import agent inside an onboarding project tool (Rocketlane migration agent)",
+      "trust_level": "acts alone",
+      "result": "Migrations that took up to eight hours now take about 75% less time; more onboarding work handled without adding staff (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Storable, property management software for self-storage, marina, campground and RV businesses.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Storable",
+          "url": "https://www.rocketlane.com/customers/how-storable-cut-data-migration-time-by-75-with-rocketlanes-migration-agent",
+          "title": "How Storable cut data migration time by 75% with Rocketlane's Migration Agent, Rocketlane",
+          "quote": "handles transformation logic and structured validation autonomously. Issues are surfaced before they reach later stages of the process. Implementation managers engage only where judgment or customer context is needed.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-46",
+      "title": "AI writes the project close-out documents; the onboarding team checks them",
+      "kind": "use case",
+      "team": "customer-onboarding",
+      "task": "An AI agent reads the live state of each customer onboarding project and writes the close-out documents at the end, so the team checks documents instead of writing them by hand.",
+      "checker": "The onboarding team checks the documents.",
+      "data": "Live project records in the onboarding project tool (previously split across Salesforce, the project tool and a spreadsheet).",
+      "tool_kind": "Document-writing agent inside an onboarding project tool (Rocketlane Nitro)",
+      "trust_level": "drafts",
+      "result": "Hundreds of close-out documents now made automatically across 600+ live projects; before, close-out and other project documents took about an hour per project (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Actabl, software for hotels and hospitality businesses.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Actabl",
+          "url": "https://www.rocketlane.com/customers/how-actabl-automated-contract-to-delivery-documentation-across-600-live-projects-with-nitro-documentation-agents",
+          "title": "How Actabl automated contract-to-delivery documentation across 600 live projects with Nitro Documentation Agents, Rocketlane",
+          "quote": "The Documentation Agent reads live project data directly from Rocketlane and generates close-out documents automatically, shifting the team's role from production to validation.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-47",
+      "title": "AI records setup calls, preps the lead before each call and drafts the follow-up with action items",
+      "kind": "use case",
+      "team": "customer-onboarding",
+      "task": "The launch (setup) team's customer calls are recorded and written up by AI. Before each call, the launch director runs an AI summary of the top priorities and open items from the last conversation. After the call, AI drafts a detailed follow-up email with action items for both sides.",
+      "checker": "Not stated. The launch director sends the follow-ups himself.",
+      "data": "Recorded and transcribed customer calls and account notes in the customer success tool.",
+      "tool_kind": "AI meeting recorder and summaries in a customer success tool (Vitally)",
+      "trust_level": "drafts",
+      "result": "Same-day detailed follow-ups; account management gets the full launch history at handover (no figures given).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Fulcrum, cloud manufacturing software for small and mid-sized manufacturers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Fulcrum",
+          "url": "https://vitally.io/case-study/fulcrum",
+          "title": "Fulcrum customer story, Vitally",
+          "quote": "Vitally’s AI Summaries surface the top priorities and open items from the last conversation, flags who needs to be in the room and what to cover",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-48",
+      "title": "Implementation team uses AI to draft customer emails and weekly call summaries",
+      "kind": "use case",
+      "team": "customer-onboarding",
+      "task": "The services team that sets up new customers uses AI to draft customer emails and write weekly call summaries. One feature rolls several calls into a single weekly update.",
+      "checker": "Not stated.",
+      "data": "Customer calls and project records in the onboarding project tool.",
+      "tool_kind": "AI features in an onboarding project tool (Rocketlane Nitro)",
+      "trust_level": "drafts",
+      "result": "Removed a manual step from every weekly check-in (no figure given).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Clutch, account-opening and loan-application software for credit unions; services team of about a dozen engagement managers and sixteen engineers running 100+ live projects.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Clutch",
+          "url": "https://rocketlane.com/customers/how-clutch-scaled-its-ps-operation-as-the-company-grew-3x-in-two-years",
+          "title": "How Clutch scaled its PS operation as the company grew 3x in two years, Rocketlane",
+          "quote": "The team uses it to draft customer emails and auto-generate weekly call summaries.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-49",
+      "title": "AI reads every onboarding call and email each week and flags risks for the implementation team",
+      "kind": "use case",
+      "team": "customer-onboarding",
+      "task": "AI scans the implementation team's customer calls and emails every week for the risks and topics the team has set up, so implementation managers only look at what needs attention.",
+      "checker": "Implementation managers review what the AI flags.",
+      "data": "Customer calls and emails linked to onboarding projects.",
+      "tool_kind": "AI call and email scanner in an onboarding project tool (Rocketlane Nitro Signals)",
+      "trust_level": "suggests",
+      "result": "Caught 2 early risk situations before they became escalations and surfaced 14 product requests (vendor figures).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Virtuous, fundraising and CRM software for nonprofits.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Virtuous",
+          "url": "https://www.rocketlane.com/customers/how-virtuous-caught-at-risk-customers-early-and-uncovered-14-feature-gaps-with-rocketlanes-nitro-signals",
+          "title": "How Virtuous caught at-risk customers early and uncovered 14 feature gaps with Rocketlane's Nitro Signals, Rocketlane",
+          "quote": "Nitro Signals does the first pass across every customer conversation every week, and the team only sees what needs their attention.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-50",
+      "title": "AI turns training call recordings into setup guides for each new customer",
+      "kind": "use case",
+      "team": "customer-onboarding",
+      "task": "After a new customer's training call, AI turns the call transcript into setup documentation written for that customer. It goes to the help desk for the customer success manager to assign.",
+      "checker": "Not stated. The documentation goes to the help desk for the customer success manager to assign.",
+      "data": "Training call transcripts.",
+      "tool_kind": "Workflow automation with an AI step (Zapier), sending to the help desk (Zendesk)",
+      "trust_level": "acts with approval",
+      "result": "One hour saved per new customer on retraining (vendor figure).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "UltraCamp, management software for camps and retreats; 11-50 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "UltraCamp",
+          "url": "https://zapier.com/blog/how-ultracamp-uses-ai-to-build-customer-connections",
+          "title": "How UltraCamp uses AI to build customer connections, Zapier",
+          "quote": "UltraCamp tackled the issue with a Zap that uses AI to transform training call transcripts into tailored documentation for customers.",
+          "source_type": "vendor case study",
+          "year": 2024,
+          "date": "2024-09-17",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-51",
+      "title": "AI pulls goals from the kickoff call and sends personal follow-ups at 30 and 60 days",
+      "kind": "use case",
+      "team": "customer-onboarding",
+      "task": "Each new customer's kickoff call is recorded. AI pulls out their pain points, goals and use cases, then writes personal follow-up messages that go into the Slack channel shared with the customer at 30 and 60 days, pointing back to their original goals.",
+      "checker": "Not stated; messages are sent automatically.",
+      "data": "Recorded kickoff calls (Gong).",
+      "tool_kind": "Workflow automation with AI steps (Zapier), call recorder (Gong) and Slack",
+      "trust_level": "acts alone",
+      "result": "All onboarding follow-ups automated; avoided hiring another full-time employee and let the founder step back from onboarding (vendor-reported).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Laudable, SaaS, four employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Laudable",
+          "url": "https://zapier.com/blog/laudable-built-by-automation",
+          "title": "How Laudable built a company from scratch with 240+ automated workflows, Zapier",
+          "quote": "Personalized follow-up messages are generated with AI and delivered directly into the Slack channel shared with each customer.",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-03-28",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-55",
+      "title": "AI checks every number in the board deck against one source; finance writes up the month from an AI first draft",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "Before a board deck goes out, the AI checks that every number and claim matches one agreed source and reads the story as a board member would, flagging contradictions. For the monthly financial review, it writes the first draft of the commentary from the figures, in the team's usual voice.",
+      "checker": "The finance person who owns the deck edits the monthly draft and works through what the AI flags.",
+      "data": "The board deck, tables from the financial model, supporting notes and last month's write-up.",
+      "tool_kind": "General AI assistant (Claude), including inside Excel",
+      "trust_level": "drafts",
+      "result": "Frees up 10 to 20 hours a week, by the team member's own account.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Anthropic, maker of the Claude AI models, sold to businesses and developers.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Anthropic",
+          "url": "https://claude.com/blog/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
+          "title": "How Anthropic's finance team uses Claude to shape the narrative behind the numbers, Claude blog",
+          "quote": "ask it to validate that every number and claim reconciles to a single source of truth",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-05-22",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-56",
+      "title": "AI explains why a customer was billed a certain way, so billing staff start with the facts",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "When a billing question comes in, the AI explains why the invoice came out as it did, finds the billing run that produced it and pulls together the account and subscription history. The revenue accounting team uses it to find out why revenue was not booked as expected, what caused a gap in the numbers, or which contract change led to an accounting result.",
+      "checker": "Billing and accounting staff resolve the issue; the company says human review and controls stay in place.",
+      "data": "Invoices, billing runs, customer account and subscription history, contracts, amendments and revenue schedules in the billing system.",
+      "tool_kind": "AI assistant built into the billing and revenue system",
+      "trust_level": "suggests",
+      "result": "Tasks that took hours now take minutes, with reporting time down by about 70% (billing operations team, as the firm reports).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Zuora, subscription billing and revenue software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Zuora",
+          "url": "https://www.zuora.com/resource/finance-leaders-unfiltered/the-biggest-ai-lesson-ai-raises-the-value-of-process-and-expertise/",
+          "title": "The Biggest AI Lesson? AI Raises the Value of Process and Expertise, Zuora",
+          "quote": "AI helps explain why an invoice is billed a certain way, identify the bill run that generated it",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-07-15",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-57",
+      "title": "AI checks customer and supplier contracts against the legal team's standard positions and suggests approved wording",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "For common contracts such as non-disclosure agreements and master services agreements (the main terms with a customer or supplier), the AI compares the other side's edits with the legal team's written standard positions, flags risky or off-standard wording and suggests the company's approved edits, with a comment explaining each one.",
+      "checker": "The legal team reviews the suggested edits.",
+      "data": "The legal team's rules for each contract type, written in plain language, plus the company's own templates and contracts drafted by the other side.",
+      "tool_kind": "AI contract review inside the contract management system (Docusign AI-Assisted Review)",
+      "trust_level": "suggests",
+      "result": "Up to 15 minutes saved per non-disclosure agreement and 30 minutes to an hour off each master services agreement negotiation (Docusign internal data).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Docusign, e-signature and contract software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Docusign",
+          "url": "https://www.docusign.com/blog/how-our-legal-team-accelerates-contracting-with-docusign-ai-assisted-review",
+          "title": "How our legal team accelerates contracting with Docusign AI-Assisted Review, Docusign blog",
+          "quote": "automatically comparing the content to our playbooks and identifying non-compliant or risky language",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-04-16",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-58",
+      "title": "Lawyer in a three-person legal team marks up contracts and builds the team's first contract guide with AI",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "The commercial lawyer uses an AI tool inside Word to mark up and review sales and supplier contracts, draft comments that explain the company's position and tighten wording. She also had it draft sample comments for recurring issues, which became the start of the team's contract guide of standard positions.",
+      "checker": "The lawyer refines the drafts herself.",
+      "data": "Customer and supplier contracts in Word, and the company's negotiating positions.",
+      "tool_kind": "AI legal assistant with a Word add-in (GC AI)",
+      "trust_level": "drafts",
+      "result": "Tasks that took an hour now take 10 minutes, the lawyer says (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Jasper, AI content platform for marketing teams; legal team of 3.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Jasper",
+          "url": "https://gc.ai/customers/jasper",
+          "title": "How Jasper's Legal Team Accelerates Legal Operations with GC AI, GC AI",
+          "quote": "I pretty much exclusively started using it for all of my redlining and contract review",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-59",
+      "title": "Finance and legal ask plain questions of all signed contracts, such as payment terms or agreed support hours",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "Staff ask questions in plain words across every signed contract at once, for example which support hours were agreed with each customer, or what payment terms and contract values apply. The finance team uses it often.",
+      "checker": "Not stated.",
+      "data": "The company's signed contracts held in its contract system.",
+      "tool_kind": "AI question-and-answer over the contract store (Juro Operator)",
+      "trust_level": "suggests",
+      "result": "Answers that would have taken days of manual collation now take minutes (vendor-reported).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Speechmatics, speech-to-text and voice AI software, Cambridge UK, 51 to 200 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Speechmatics",
+          "url": "https://juro.com/case-studies/speechmatics",
+          "title": "\"Juro is life-changing\" - How Speechmatics closes 90% of contracts without legal, Juro",
+          "quote": "The finance team use Operator a lot to interrogate different payment terms and contract values.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-61",
+      "title": "AI drafts replies to customer billing questions from the invoice and the company's billing rules",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "The accounting manager puts in a customer's billing question and the relevant invoices, and a custom AI assistant set up with the company's billing practices returns a full reply ready to send.",
+      "checker": "Not stated.",
+      "data": "Customer billing questions, invoices and the company's written billing practices.",
+      "tool_kind": "Custom AI assistant (custom GPT)",
+      "trust_level": "drafts",
+      "result": "Saves several hours a week on customer billing questions (as reported by Ramp).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Hex, data analytics and notebook software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Hex",
+          "url": "https://ramp.com/leading-indicators/how-top-finance-teams-use-ai",
+          "title": "How top finance teams at Hex, Sierra, Quora, and Notion use AI, Ramp",
+          "quote": "Castillo created a custom GPT trained on the company’s billing practices to save multiple hours every week responding to customer billing inquiries",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-08",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-62",
+      "title": "AI agent reads supplier bills and explains where spending is off budget",
+      "kind": "use case",
+      "team": "operations-and-finance",
+      "task": "An AI agent pulls supplier bills from the spend system and analyses them to explain budget differences and spending trends.",
+      "checker": "Not stated.",
+      "data": "Supplier bills in the company's spend management tool (Ramp) and the budget.",
+      "tool_kind": "AI agent using a general AI model, reading bills from the spend tool (Ramp)",
+      "trust_level": "suggests",
+      "result": "Explanations that took hours to pull together now take seconds, the head of finance operations says (as reported by Ramp).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sierra, AI customer service agents for businesses.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Sierra",
+          "url": "https://ramp.com/leading-indicators/how-top-finance-teams-use-ai",
+          "title": "How top finance teams at Hex, Sierra, Quora, and Notion use AI, Ramp",
+          "quote": "Sierra utilizes an AI agent to pull bills from Ramp and run them through an LLM to deeply analyze budget variances",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-08",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-65",
+      "title": "AI sorts job applications into a shortlist with reasons; the person hiring reviews it",
+      "kind": "use case",
+      "team": "people",
+      "task": "The AI checks every incoming application against the firm's own hiring criteria and returns a ranked shortlist, saying which candidates look strong, which may be okay and why. It also runs first screening interviews to gather more evidence before candidates reach the engineers.",
+      "checker": "The Head of Sales, who took over hiring when the recruiter left, works from the AI's shortlist and moves promising candidates forward; engineers run the technical interviews. The page does not say whether a person looks at candidates the AI marks as not needing her time.",
+      "data": "Incoming applications in the hiring system (Teamtailor) and the firm's hiring criteria.",
+      "tool_kind": "AI recruiting tool (Metaview)",
+      "trust_level": "suggests",
+      "result": "About 2 to 4 hours a day saved on reviewing applications; 2 to 3 hires a month with no recruiter (as reported by the vendor).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Lindy, makes AI assistants that work in Slack and meetings for businesses, 50 employees, San Francisco.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Lindy",
+          "url": "https://www.metaview.ai/resources/case-study/lindy-ai-native-recruiting-engine",
+          "title": "How Lindy built an AI-native recruiting engine with Metaview, Metaview",
+          "quote": "evaluates inbound candidates against Lindy's specific hiring criteria, giving Drope a prioritized shortlist rather than a long queue of applications to work through manually",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-08-25",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-67",
+      "title": "AI reviews each job application and explains its view; recruiters decide",
+      "kind": "use case",
+      "team": "people",
+      "task": "The AI reads each application against the requirements of the role, not just keywords, and explains why a candidate looks like a good or poor fit.",
+      "checker": "Recruiters check the reasons and make the decision themselves.",
+      "data": "Applications for each role (often 200 to 300) and the role's requirements.",
+      "tool_kind": "AI application review tool (Metaview)",
+      "trust_level": "suggests",
+      "result": "Application screening time cut by 50% (as reported by the vendor).",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Workleap, people management software for growing small and mid-size firms, 400 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Workleap",
+          "url": "https://www.metaview.ai/resources/case-study/workleap-reduced-screening-time",
+          "title": "How Workleap cut screening time by 50% with Metaview, Metaview",
+          "quote": "Metaview provides the context they need to validate recommendations and make informed decisions themselves",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-01",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-68",
+      "title": "Hiring rule: AI never makes the hiring decision, and people review everything it writes",
+      "kind": "governance",
+      "team": "people",
+      "task": "The talent team may use AI to draft job descriptions, interview questions and first outreach messages, and to summarise interview feedback with consent. All AI-written content gets a real human review, and hiring decisions are always made by people. The team regularly reviews its AI rules for bias.",
+      "checker": "Hiring teams and recruiters.",
+      "data": "Job descriptions, interview feedback and recruiting figures.",
+      "tool_kind": "Written policy for AI in hiring",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GitLab, software development platform.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "GitLab",
+          "url": "https://about.gitlab.com/jobs/ai-interview-process/",
+          "title": "Using AI in the interview process, GitLab",
+          "quote": "All AI-generated content undergoes meaningful human review before use. Decision-making: Hiring decisions are always made by human team members.",
+          "source_type": "firm's own account",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-69",
+      "title": "AI voice interview for early screening, with questions and scoring set by the hiring team",
+      "kind": "use case",
+      "team": "people",
+      "task": "For some roles, an AI voice interviewer runs an early interview using questions and a scoring guide that the hiring team wrote, to learn more about a candidate than the CV shows.",
+      "checker": "The hiring team looks at the AI's results as added context before making a decision.",
+      "data": "Questions and scoring guide written by the hiring team; candidate answers.",
+      "tool_kind": "AI voice interviewer",
+      "trust_level": "drafts",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Greenhouse, hiring software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Greenhouse",
+          "url": "https://www.greenhouse.com/guidelines-for-using-ai-in-our-interviewing-process",
+          "title": "Using AI at Greenhouse, Greenhouse",
+          "quote": "Hiring teams clearly define the questions and rubric that Voice AI uses, with the goal of bringing structure to the top of the hiring funnel.",
+          "source_type": "firm's own account",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-70",
+      "title": "AI transcribes interviews and drafts the interviewer's feedback; more scorecards come in",
+      "kind": "use case",
+      "team": "people",
+      "task": "An AI note taker transcribes each interview and drafts the interviewer's feedback. Separately, AI scores every application against set criteria so the best matches show first.",
+      "checker": "Interviewers submit their own feedback; the recruiting team still reviews every application.",
+      "data": "Interview recordings, applications and role criteria in the hiring system (Ashby).",
+      "tool_kind": "AI features in the hiring system (Ashby)",
+      "trust_level": "drafts",
+      "result": "Interview scorecards submitted rose from about 80% to 93.3% (as reported by the vendor).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Lovable, software creation platform, Stockholm; tripled in size in 2026.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Lovable",
+          "url": "https://www.ashbyhq.com/customers/lovable",
+          "title": "Lovable customer story, Ashby",
+          "quote": "transcribes interviews and helps draft feedback, helping improve interview scorecard response rate from around 80% without Notetaker to 93.3% with it",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-19",
+          "vendor_claim": true
+        },
+        {
+          "firm": "Lovable",
+          "url": "https://www.ashbyhq.com/customers/lovable",
+          "title": "Lovable customer story, Ashby",
+          "quote": "Though the recruitment team still reviews all applications, it helps surface the highest matches first.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-10-19",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-71",
+      "title": "Manager asks AI to pull together a team member's work before writing their review",
+      "kind": "use case",
+      "team": "people",
+      "task": "Before a performance review, the manager asks the AI about a team member's goals, projects, challenges and who they worked with. The AI gathers a summary from tasks, comments and project updates.",
+      "checker": "The manager writes the final review and makes the decisions; the firm says the AI is not meant to make employment decisions.",
+      "data": "Tasks, projects, goals and comments in the firm's work management tool.",
+      "tool_kind": "AI in the work management tool (Asana AI)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Asana, work management software.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Asana",
+          "url": "https://asana.com/resources/performance-reviews-ai",
+          "title": "How to streamline performance reviews with Asana AI: Tips from Asana's head of digital, Asana",
+          "quote": "Using Asana AI, I transformed how I prepare for and run performance reviews.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-01-06",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-75",
+      "title": "AI-powered public security page heads off many buyer security requests before they reach the team",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "The firm's public security page (a trust center, where buyers find its security information), which the vendor says is powered by its AI, heads off many incoming security requests from buyers. Security questionnaires that still come in are handled by an outside compliance partner using the vendor's questionnaire tool.",
+      "checker": "Not stated.",
+      "data": "The security information the firm publishes on its trust center.",
+      "tool_kind": "Compliance platform with an AI trust center (Vanta)",
+      "trust_level": "acts alone",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Clay, a data and AI platform for sales and marketing teams, 50-100 employees per the case study.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Clay",
+          "url": "https://www.vanta.com/customers/clay",
+          "title": "How Clay achieves six-figure savings with Vanta, Vanta",
+          "quote": "Clay leverages Trust Center —powered by Vanta AI—to deflect many inbound requests.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-76",
+      "title": "AI writes first drafts of security policy documents while the firm prepares for two security audits",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "An AI agent in the compliance platform writes first drafts of the firm's security policy documents and takes on other repetitive compliance work while it prepares for SOC 2 and ISO 27001, two security audits that business customers often ask for.",
+      "checker": "Staff keep human review for the judgment calls.",
+      "data": "The firm's compliance platform, its controls and evidence, and how it actually runs day to day.",
+      "tool_kind": "Compliance platform with an AI agent (Vanta)",
+      "trust_level": "drafts",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "GraniteStack, an Australian firm whose platform lets businesses build and launch software products, 25 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "GraniteStack",
+          "url": "https://www.vanta.com/customers/granitestack",
+          "title": "How GraniteStack earned SOC 2 Type II and ISO 27001 in 6 months, Vanta",
+          "quote": "GraniteStack used the agent to expedite repetitive work, such as generating policy document first drafts.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-77",
+      "title": "AI sorts day-to-day proof of security work and files it against the right audit item",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "The security team saves everyday proof of its work (screenshots, meeting notes), then an AI sweep sorts each item and uploads it to the right piece of audit evidence in the compliance platform. The team also uses AI to answer customer questionnaires from its compliance records.",
+      "checker": "Not stated. The firm has a two-person security team.",
+      "data": "Screenshots, meeting minutes and other work records, plus the compliance platform's list of required evidence.",
+      "tool_kind": "AI model connected to the compliance platform (Vanta)",
+      "trust_level": "acts alone",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "AssemblyAI, speech-to-text and voice AI tools for developers, under 100 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "AssemblyAI",
+          "url": "https://www.vanta.com/customers/assemblyai",
+          "title": "How AssemblyAI expanded compliance and turned its Trust Center into a sales engine, Vanta",
+          "quote": "runs an LLM-assisted sweep that uses the Vanta API to sort them and upload each to the right evidence item.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-79",
+      "title": "Staff ask for app access in Slack; an AI agent reads the request and routes it to the right approver",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "Staff ask for access to an app by sending a Slack message. An AI agent reads the request, sends it to the right approver and closes it once done. New-joiner access is set up automatically from the HR system.",
+      "checker": "The named approver for each app approves the request; the IT team sets the rules.",
+      "data": "Slack messages, the HR system, and the company's login and access system (JumpCloud).",
+      "tool_kind": "AI help desk in Slack (Siit)",
+      "trust_level": "acts with approval",
+      "result": "Access requests that took several days now take seconds; 16 automated workflows across the company (vendor case study).",
+      "size_band": "300+",
+      "sells_to": "enterprise",
+      "sells_by": "unknown",
+      "about": "Mirakl, software for running online marketplaces, about 800 employees served by a 7-person IT team.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Mirakl",
+          "url": "https://www.siit.io/customer-stories/mirakl",
+          "title": "How Mirakl Went From 120 Manual IT Actions to Zero, Siit",
+          "quote": "For ad-hoc requests, employees send a Slack message. The AI agent handles the rest: reading the request, routing to the right approver, closing the loop.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-04-27",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-80",
+      "title": "In-house AI bot sorts every security alert; engineers get only the few that matter",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "A bot the security team built itself takes in every security alert, gathers the background a person would look up, closes clear noise and passes the few real risks to an engineer with the background attached.",
+      "checker": "Security engineers investigate what the bot passes on and decide what matters.",
+      "data": "Security alerts that used to be spread across about 30 tools, plus what the team knows about normal activity.",
+      "tool_kind": "In-house AI alert sorting bot",
+      "trust_level": "acts alone",
+      "result": "More than 300 alerts a month; about 10 investigations a week now reach an engineer.",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Aircall, a cloud phone system for sales and support teams.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Aircall",
+          "url": "https://aircall.io/blog/tech/ai-security-bot/",
+          "title": "How we built an AI triage bot to run security operations like a Fortune 500 team, Aircall",
+          "quote": "It now triages those 300 alerts and leaves about 10 investigations a week for our engineers to dig into.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-10-05",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-81",
+      "title": "AI prepares each security alert before an engineer looks, and closes known false alarms",
+      "kind": "use case",
+      "team": "it-and-security",
+      "task": "Before an engineer opens a security alert, AI adds background, related past signals and a first guess at how serious it is. Alerts that match well-tested false-alarm patterns are closed automatically. After an incident, AI drafts the timeline, write-up and follow-up actions from the incident chat and notes.",
+      "checker": "Engineers make every judgment call that matters and check AI-drafted timelines; the team reviews the auto-close rules regularly.",
+      "data": "Security alerts and tickets, past incidents and their response guides, incident chat messages, meeting transcripts and notes.",
+      "tool_kind": "In-house AI built into the security alert workflow",
+      "trust_level": "acts alone",
+      "result": "504 hours saved in one quarter.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Webflow, a website building and hosting platform, 800+ employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Webflow",
+          "url": "https://webflow.com/blog/ai-didnt-replace-our-security-team",
+          "title": "AI didn't replace our Security Team, it multiplied it, Webflow",
+          "quote": "By the time a human is involved, the ticket already has enriched context, relevant historical signals, and a preliminary severity assessment.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "date": "2026-07-17",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-85",
+      "title": "AI chat on the website qualifies visitors and opens deals for the sales team",
+      "kind": "use case",
+      "team": "sales",
+      "task": "The AI chat on the marketing website acts as a first-contact sales rep. It qualifies visitors and creates a deal record in the CRM for the sales team to pick up.",
+      "checker": "Not stated. The sales team picks up the deals it creates.",
+      "data": "Website chat conversations and the company's CRM.",
+      "tool_kind": "Website chat AI agent (Fin) connected to the CRM (Attio)",
+      "trust_level": "acts alone",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "mix",
+      "about": "Attio, CRM software, close to 200 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Attio",
+          "url": "https://attio.com/blog/the-system-that-runs-our-gtm",
+          "title": "The system that runs our GTM, Attio blog",
+          "quote": "Fin qualifies them and creates Deal records in Attio for our Sales team to pick up.",
+          "source_type": "firm's own account",
+          "year": 2026,
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "SA-86",
+      "title": "AI groups customer feedback; product managers filter feature requests in live reports",
+      "kind": "use case",
+      "team": "product",
+      "task": "A feedback tool groups customer feedback from many channels into themes and tracks sentiment. One person queries it, uses Claude to shape the results into live, filterable web reports, and product managers filter feature requests by customer segment.",
+      "checker": "Not stated. Each data point in the reports links back to the original customer conversation.",
+      "data": "Support conversations, recorded sales calls, social media mentions and community chat feedback.",
+      "tool_kind": "Customer feedback analysis tool (Enterpret) plus an AI assistant (Claude)",
+      "trust_level": "suggests",
+      "result": "Reports take hours to build instead of weeks; 24 people across 4 departments now use them (vendor figures).",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Kit, email marketing software for creators, 114 team members.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Kit",
+          "url": "https://www.enterpret.com/customers/kit-enterpret-the-last-mile-problem-and-the-first-mile-of-something-bigger",
+          "title": "Kit + Enterpret: The last mile problem, Enterpret",
+          "quote": "The workflow: query Enterpret's Wisdom, shape the output with Claude, render it as an interactive JSX application, deploy it, share the link.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-04-07",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-88",
+      "title": "AI agent answers about a quarter of support questions from the docs and hands off when unsure",
+      "kind": "use case",
+      "team": "customer-success-and-support",
+      "task": "An AI agent answers incoming support questions directly from the product documentation and passes the question to a person when it is not sure.",
+      "checker": "Support staff take the questions the AI passes on when it is unsure. No review of its answers is stated.",
+      "data": "Product documentation and incoming support tickets.",
+      "tool_kind": "Help desk AI agent (Pylon)",
+      "trust_level": "acts alone",
+      "result": "About 25% of incoming tickets handled by the AI agent (vendor-reported).",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "mix",
+      "about": "CodeRabbit, AI code review software, 101 to 200 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "CodeRabbit",
+          "url": "https://www.usepylon.com/case-study/coderabbit",
+          "title": "CodeRabbit case study, Pylon",
+          "quote": "handle approximately 25% of incoming tickets by answering questions directly from documentation",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "SA-89",
+      "title": "AI writes handover notes between regional support shifts and drafts first replies",
+      "kind": "use case",
+      "team": "customer-success-and-support",
+      "task": "AI sorts and prioritises incoming tickets, writes the handover note when a ticket moves to the support team in another region, and drafts or expands replies for support staff.",
+      "checker": "Support staff improve and send the drafted replies.",
+      "data": "Support tickets and their history.",
+      "tool_kind": "Help desk with built-in AI (Pylon)",
+      "trust_level": "drafts",
+      "result": "About 30% time saved on sorting and routing tickets (vendor-reported).",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Merge, software that connects business apps for other software firms, 101 to 200 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Merge",
+          "url": "https://www.usepylon.com/case-study/merge",
+          "title": "Merge case study, Pylon",
+          "quote": "Ticket categorization and prioritization now happen automatically with high accuracy rates, while AI-powered handoff notes eliminate the time-consuming process of manual ticket transfers between regions.",
+          "source_type": "vendor case study",
+          "vendor_claim": true
+        }
+      ]
+    }
+  ]
+}

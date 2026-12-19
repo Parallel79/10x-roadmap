@@ -1,15 +1,15 @@
 ---
-name: 10x-roadmap
-description: Build an AI blueprint for a company. Runs a short intake, researches what similar firms already do with AI and shows it by function, lets the client pick use cases from it, asks for the problem slowing them down most, then builds and confirms the blueprint one question at a time and ends with a recommended first pilot. Use when someone asks for their AI blueprint, AI roadmap, or where AI should start in their company.
+name: 10x-usecases
+description: Build an AI blueprint for a company. Runs a short intake, shows what similar firms already do with AI, by function, from Parallel79's curated 10xUsecases library, lets the client pick use cases from it, asks for the problem slowing them down most, then builds and confirms the blueprint one question at a time and ends with a recommended first pilot. Use when someone asks for their AI blueprint, AI roadmap, or where AI should start in their company.
 ---
 
-# 10xRoadmap
+# 10xUsecases
 
 Run the chain in order. Do not skip a step.
 
 1. **Intake.** Follow [references/intake.md](references/intake.md). Industry, company type and size, what they sell, customers, how they sell, teams, main tools. Under a minute.
 2. **Tell the client what happens next.** The research takes a few minutes, so say so before you start. See "While you research" below.
-3. **Research.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It scans every function, checks the peer library and researches the web, and returns what similar firms do with AI today, every use case sourced. The client does not see this text in chat; it only feeds the research view.
+3. **Research.** Follow [references/peer-persona.md](references/peer-persona.md) with the intake profile. It scans every function against the 10xUsecases library and returns what similar firms do with AI today, every use case sourced. The client does not see this text in chat; it only feeds the research view.
 4. **Show the research and ask for the problem.** Follow [references/interviewer.md](references/interviewer.md), "Message 1". The research view goes beside the chat; the client picks use cases from it. Then one question: the problem slowing them down most.
 5. **Build and confirm the blueprint.** Interviewer, "Message 2" onwards. The blueprint holds only what the client picked and what their problem needs. Then one yes, no or pick-one question at a time.
 6. **Close.** Recommend one first pilot with a measure, list the open gaps, and offer the wiki setup if the 10x Wiki connector is connected.
@@ -21,11 +21,11 @@ Every path in this skill and its reference files is relative to this skill's fol
 When the client confirms the intake, your reply must open with this message, written as text before your first tool call in that turn. Reading files first and talking later is a failure: the client would wait minutes in silence. Use this shape, in your own words:
 
 > Thanks, that's enough to start. Here's what happens next. It takes a few minutes.
-> 1. I go through each function in a company like yours and look up what similar firms (name their industry and size) already do with AI, from published examples and a fresh web search.
+> 1. I go through each function in a company like yours and look up what similar firms (name their industry and size) already do with AI, from Parallel79's library of published, checked examples.
 > 2. I show you that research beside the chat, by function, with a source for each. You pick what fits you.
 > 3. We build your blueprint from what you picked and the problem that's slowing you down most, then check it together, one quick question at a time.
 
-Then, while you work, post one short line of text right before the tool calls of each stage, e.g. "Reading examples from software companies…", "Searching for what 20 to 100 person SaaS firms do in sales and support…", "Checking the sources…", "Writing up the research…". One line each, no more than six in all.
+Then, while you work, post one short line of text right before the tool calls of each stage, e.g. "Reading examples from software companies…", "Matching what 20 to 100 person SaaS firms do in sales and support…", "Writing up the research…". One line each, no more than five in all.
 
 Never name files, folders, peer-pattern IDs or "the research step". Never show use cases in these lines; they come all at once in the research view.
 
@@ -41,13 +41,13 @@ For both:
 
 ### Research JSON fields
 - `company`, `industry` (plain words), `profile` (one line: size, customers, how they sell), `updated` (today, YYYY-MM-DD).
-- `research`: one line, e.g. "library plus 9 web searches, 14 examples kept".
+- `research`: one line, e.g. "10xUsecases library, 135 examples read, 22 kept".
 - `functions`: the research's Functions list, in its order: `{ "name", "basis" }`. `basis`: why it is here ("You said: sales team of 8", or "Typical for a SaaS firm your size").
 - `focus`: `""` (all functions).
 - `items`: every use case in the research, numbered from 1 in the order they appear: `{ "n", "function", "title", "text", "checked_by", "works_from", "tool", "result", "fit", "basis", "url" }`.
   - `function`: exactly as in `functions`. `title`: the short title. `text`: the task.
   - `fit`: `close`, `partial` or `far`.
-  - `basis`: the firm, its size and year, "vendor claim" if so. No internal IDs like AC-01. `url`: the source link from the research, library or found today.
+  - `basis`: the firm, its size and year, "vendor claim" if so. No internal IDs like AC-01. `url`: the source link from the research.
   - `in_blueprint`: `true` for every research use case that is in the blueprint, whether the client picked it or you used it for their problem. `false` again if it is dropped. Update the research view whenever this changes.
   - Leave out "nothing found" lines; the view marks an empty function itself.
 - Keep each item's `n` fixed. The client's "Add to my blueprint" message names items as "#<n> <title>".
@@ -66,7 +66,7 @@ For both:
   - `text`: the item, one or two plain sentences. For a use case: the task, then `Checked by: …`, `Works from: …`, `Tool: …`, `Result: …` as in the research; the view turns those four into a fact list.
   - `label`: `peer pattern`, `guess about this firm`, `confirmed` or `revised`. Same as in chat. A use case the client picked from the research is `confirmed`.
   - `basis`: for a peer pattern, the firm and why it fits ("Linford & Co., a SOC 2 firm, does this"). For a guess, what you inferred from. For confirmed or revised, what the client said or picked ("You picked this. Day AI, 25 people, does it."). No internal IDs like AC-01.
-  - `url`: the source link for a peer pattern, library or found today. Shown as a "source" link.
+  - `url`: the source link for a peer pattern, from its library entry. Shown as a "source" link.
   - `trust` (agents only): `suggests`, `drafts`, `acts with approval` or `acts alone`.
   - `note` (revised only): one line, what changed and why.
   - `change`: `new` or `changed` if this answer added or changed the item; remove it on the next update.

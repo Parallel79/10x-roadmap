@@ -1,0 +1,279 @@
+{
+  "industry": "audit-compliance",
+  "name": "Audit, attestation and certification firms",
+  "teams": {
+    "winning-work": "Winning work",
+    "scoping-and-planning": "Scoping and planning",
+    "fieldwork-and-delivery": "Fieldwork and delivery",
+    "review-and-quality": "Review and quality",
+    "reporting": "Reporting",
+    "scheduling-and-staffing": "Scheduling and staffing",
+    "finance": "Finance",
+    "people": "People"
+  },
+  "library_version": "2",
+  "count": 42,
+  "part": 2,
+  "parts": 2,
+  "count_in_part": 9,
+  "entries": [
+    {
+      "id": "AC-52",
+      "title": "EY: AI agents help auditors review audit work; each auditor stays responsible",
+      "kind": "use case",
+      "team": "review-and-quality",
+      "task": "After agents for research, project admin and drafting audit work, EY released AI agents that support auditors with their reviews, inside its global audit platform. Every team works to the same method, so an agent tested in one country can be used worldwide. The article does not say exactly what the review agents check.",
+      "checker": "Each auditor using the agents is responsible for reviewing all AI-generated working papers; development teams monitor how the agents behave.",
+      "data": "Audit workpapers on the firm's global audit platform.",
+      "tool_kind": "AI agents built into the firm's audit platform (EY Canvas)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "EY, Big Four; about 130,000 assurance professionals use agents on its platform.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "EY",
+          "url": "https://www.icaew.com/insights/viewpoints-on-the-news/2026/sep-2026/how-ey-embedded-AI-agents-into-its-audit-operations",
+          "title": "How EY embedded AI agents into its audit operations, ICAEW",
+          "quote": "we started releasing agents that help draft audit work, and [deployed] agents that support auditors with their reviews",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-09-22",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-62",
+      "title": "Staff record their skills; AI scheduling puts them forward for audit jobs that fit",
+      "kind": "use case",
+      "team": "scheduling-and-staffing",
+      "task": "Staff record their skills and preferences in the firm's resource planning tool, and its AI scheduling puts them forward for audit work that fits their profile and availability. At a second firm, the same tool scores how well each person suits each client.",
+      "checker": "Not stated.",
+      "data": "Staff skills, preferences and availability; client and engagement needs.",
+      "tool_kind": "AI resource planning tool (Dayshape)",
+      "trust_level": "suggests",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "S&W, UK accountancy firm, about 1,800 employees, using it for its audit team. RSM US (more than 17,900 professionals) chose the same tool across all its lines of business.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "S&W",
+          "url": "https://dayshape.com/customer-stories/sw-adopts-dayshape-to-enhance-project-visibility",
+          "title": "S&W adopts Dayshape to enhance project visibility & drive greater career ownership, Dayshape",
+          "quote": "S&W employees will automatically be considered for opportunities that match their profiles and availability with Dayshape’s AI scheduling",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-04-17",
+          "vendor_claim": true
+        },
+        {
+          "firm": "RSM US",
+          "url": "https://dayshape.com/customer-stories/dayshape-chosen-by-rsm-to-transform-resource-management-and-fuel-firm-wide-future-growth",
+          "title": "Dayshape chosen by RSM to transform resource management and fuel firm-wide future growth, Dayshape",
+          "quote": "the firm can use suitability scoring to ensure people and clients are well matched",
+          "source_type": "vendor case study",
+          "year": 2025,
+          "date": "2025-07-24",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-79",
+      "title": "AI does first-pass testing, so every role in the audit team moves up a level",
+      "kind": "use case",
+      "team": "people",
+      "task": "After AI agents took over routine test procedures, the firm changed what each level does. Staff now manage the agents, review the exceptions they flag and ask why; seniors own whole audit sections and coach staff; managers own the risk and develop the team; partners spend more time on strategy and advising clients.",
+      "checker": "Staff review the exceptions the AI flags; seniors coach staff; the firm's automation and software committee led the change.",
+      "data": "Client population files and supporting documents for each test, in the audit platform.",
+      "tool_kind": "Audit platform with AI agents (Fieldguide)",
+      "trust_level": "drafts",
+      "result": "Fewer hours on employee benefit plan audits in the first year (firm's words, vendor case study; no figure given).",
+      "size_band": "100-300",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "LSL, LLP, Irvine, California, financial statement and government audits, 190 employees.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "LSL, LLP",
+          "url": "https://www.fieldguide.com/case-studies/Agentic-Audits-Reshaped-Every-Role-LSL",
+          "title": "From Staff to Partner: How Agentic Audits Reshaped Every Role at LSL, Fieldguide",
+          "quote": "Seniors are now owning whole audit sections, coaching staff, and working more closely with the client.",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-80",
+      "title": "AI takes the sample-heavy testing, so first-year staff learn complex work sooner",
+      "kind": "use case",
+      "team": "people",
+      "task": "AI traces incoming client documents to the samples requested, which used to take hours. With that time freed, reviewers coach first-year staff through complex revenue testing they would not have been given before.",
+      "checker": "Reviewers guide first-year staff through the complex testing.",
+      "data": "Client documents sent in for the audit and the sample lists, in the firm's audit platform.",
+      "tool_kind": "Audit platform with AI testing (Fieldguide)",
+      "trust_level": "drafts",
+      "result": "Sample work of hundreds of transactions went from hours to minutes in many cases (firm's words, vendor case study).",
+      "size_band": "unknown",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Sanville & Company, boutique audit and tax firm for broker-dealers and funds, about 20 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Sanville & Company",
+          "url": "https://www.fieldguide.com/case-studies/how-sanville-co-passed-a-pcaob-inspection-with-zero-comment-forms-in-under-a-year-with-fieldguide",
+          "title": "How Sanville & Co passed a PCAOB inspection with zero comment forms in under a year with Fieldguide, Fieldguide",
+          "quote": "First-year staff who previously had no shot at complex revenue testing are now doing it because reviewers finally have the bandwidth to guide them through it",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-82",
+      "title": "Partners and managers share what they learn with AI so the whole team learns together",
+      "kind": "governance",
+      "team": "people",
+      "task": "A small audit firm builds AI skills by having partners and managers use AI tools and share their experiences, and by encouraging staff to talk about what works, what doesn't and what they have learned. Partners also remind staff regularly about confidentiality and checking what the AI produces. The firm started with the AI already built into its existing software, so little extra training was needed.",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Gilberts Chartered Accountants, St Albans, UK, audit, accounts and tax, around 40 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Gilberts Chartered Accountants",
+          "url": "https://www.icaew.com/technical/audit-and-assurance/faculty-resources/audit-and-beyond/2025/articles/ai-a-smaller-firms-perspective",
+          "title": "AI: a smaller firm's perspective, ICAEW",
+          "quote": "When partners and managers use AI tools and share their experiences, it sends a powerful message: this is something we are all learning together",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-07-14",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-83",
+      "title": "Junior staff are trained not to accept AI answers without thinking them through",
+      "kind": "governance",
+      "team": "people",
+      "task": "An 11-person audit firm trains junior staff not to take AI output at face value, because the conclusion and the work are still theirs. When AI reads client documents to flag risks, staff must check whether it reached the right conclusions, and the owner pushes back when someone accepts a risk just because the AI said so.",
+      "result": "Firm-wide, the owner says the firm is down two people on last year with the same revenue, without replacing those who left (vendor case study).",
+      "size_band": "under-20",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Wells CPA, Columbus, Ohio, 11 people, nonprofit audits, more than 80 audits a year. Uses a closed AI platform (Thomson Reuters CoCounsel).",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Wells CPA",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "training junior staff not to defer blindly to AI output, reinforcing that the conclusion and the work product are still their responsibility.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        },
+        {
+          "firm": "Wells CPA",
+          "url": "https://tax.thomsonreuters.com/en/insights/case-studies/three-nonprofit-focused-firms-modernize-audits-with-thomson-reuters-audit-intelligence-and-cocounsel",
+          "title": "Three nonprofit-focused firms modernize audits with CoCounsel and Audit Intelligence, Thomson Reuters",
+          "quote": "We are down two people from this time last year, yet our output as far as revenue is the same",
+          "source_type": "vendor case study",
+          "year": 2026,
+          "date": "2026-04-10",
+          "vendor_claim": true
+        }
+      ]
+    },
+    {
+      "id": "AC-84",
+      "title": "Internal AI champions help colleagues get comfortable with new tools",
+      "kind": "governance",
+      "team": "people",
+      "task": "A large audit firm builds its own AI assistants and agents, such as one that formats client general ledgers, and relies on internal AI champions to help colleagues build comfort and confidence as each tool is introduced. A committee vets each tool before it goes firm-wide.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "PKF O'Connor Davies, 1,800 employees. Direction only.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "PKF O'Connor Davies",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "They help colleagues build comfort and confidence as the tools are introduced.",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-85",
+      "title": "Audit firm keeps hiring as it adopts AI",
+      "kind": "adoption",
+      "team": "people",
+      "task": "The president of a 750-person audit and accounting firm says it is hiring more people even as it adopts AI tools, and is not cutting staff because of AI, because people who work faster with AI let the firm do more.",
+      "size_band": "300+",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Smith + Howard, Atlanta, 750 employees. Direction only.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Smith + Howard",
+          "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/",
+          "title": "How CPAs are putting AI to work in audits, Journal of Accountancy",
+          "quote": "When you make someone four times more efficient, you can do more. I want more of those people",
+          "source_type": "interview or press",
+          "year": 2026,
+          "date": "2026-11-01",
+          "vendor_claim": false
+        }
+      ]
+    },
+    {
+      "id": "AC-89",
+      "title": "AI matches invoices and contracts to the accounts and sums up long documents; auditors judge",
+      "kind": "use case",
+      "team": "fieldwork-and-delivery",
+      "task": "AI tools match documents and compare versions when the audit team checks accounts against large piles of invoices or contracts. They also sum up long documents such as board minutes, leases and loan terms.",
+      "checker": "Auditors. Summaries get a human review, and the firm says the tools leave the key judgements to auditors.",
+      "data": "Client invoices, contracts, board minutes, leases and loan documents gathered during the audit.",
+      "tool_kind": "AI tools (not named); the firm started with AI built into software it already had",
+      "trust_level": "drafts",
+      "result": "Summing up a long document went from about 45 minutes to 10-15 minutes, with human review (firm's own figure).",
+      "size_band": "20-100",
+      "sells_to": "unknown",
+      "sells_by": "unknown",
+      "about": "Gilberts Chartered Accountants, St Albans, UK, audit, accounts and tax firm, around 40 people.",
+      "last_checked": "2026-12-18",
+      "sources": [
+        {
+          "firm": "Gilberts Chartered Accountants",
+          "url": "https://www.icaew.com/technical/audit-and-assurance/faculty-resources/audit-and-beyond/2025/articles/ai-a-smaller-firms-perspective",
+          "title": "AI, a smaller firm's perspective, ICAEW Audit & Beyond",
+          "quote": "AI tools help automate document matching and version comparisons, which is especially useful when reviewing accounts and auditing large volumes of invoices or contracts.",
+          "source_type": "firm's own account",
+          "year": 2025,
+          "date": "2025-07-14",
+          "vendor_claim": false
+        }
+      ]
+    }
+  ]
+}

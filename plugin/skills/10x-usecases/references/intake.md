@@ -28,7 +28,7 @@ Before asking anything, collect what is already in front of you:
 - if the 10x Wiki connector is connected: call `brief` once, and read a page only if its title clearly describes the company
 - a website the client gave you, if you can read it
 
-Do not search the web for the client unless they ask you to.
+Do not search the web for the client.
 
 ## Step 2: pick the path
 - **Four or more of fields 1 to 5 known** → show the profile and ask one question: "Is this right?" Offer: yes, or tell me what to fix.
