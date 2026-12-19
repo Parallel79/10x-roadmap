@@ -8,11 +8,10 @@ Build files live in the private repo Parallel79/10x-usecases-plugin-dev, cloned 
 - `dev/evals/results.md`: every test run, failures included, and what it taught.
 
 ## Where we are (19 Dec 2026)
-- v0.6.0 is released (merged 19 Dec 2026): renamed 10xUsecases, use cases only from the 10xUsecases library (connector or bundled copy), no web search. Install from GitHub tested in a clean config. v0.5.0 added the blueprint view organised by function; v0.3.1 was the last one checked in Cowork. Install: `/plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin`. Not yet submitted to the Claude directory.
-- Since v0.2: the persona scans every function and researches the web (v0.2.0); the views filter by function (v0.3.0); use cases follow a fixed format (v0.3.1). v0.4.0: the first view is research the client picks from; one open question asks for the problem slowing them down most; the blueprint view holds only their picks and that problem (plan: `dev/docs/research-first-plan.md`). v0.5.0: the blueprint view opens on one card per function; a function opens to its use cases, each with what it needs (agent, knowledge, data, governance, people). Use cases carry `id` and `title`; other items link with `use_case`; the pilot with `use_case_id`.
-- Test results for every version are in `dev/evals/results.md`. v0.4.0 and v0.5.0 not yet checked in Cowork.
-- Build order steps 1 to 8 done. Open: Shahed plays the audit-firm scenario before that client sees it.
-- The library is 10xUsecases (repo Parallel79/10x-usecases, live at https://usecases.10xwiki.com, plan: `dev/docs/10x-usecases-plan.md`). Close fits are rare until its entries fill in who firms sell to and how.
+- v0.6.0 is released: renamed from 10xRoadmap to 10xUsecases (one brand with the web library), use cases only from the 10xUsecases library, no web search. Install: `/plugin install 10x-usecases --marketplace Parallel79/10x-usecases-plugin` (tested from GitHub in a clean config). Not yet submitted to the Claude directory.
+- The flow: intake, then research by function from the library (the client ticks what fits), one open question for the problem slowing them down most, then a blueprint of their picks plus that problem, confirmed one yes, no or pick-one question at a time. The blueprint view opens on one card per function; use cases carry `id` and `title`, other items link with `use_case`, the pilot with `use_case_id`. History per version: `dev/evals/results.md`.
+- Last Cowork check: v0.3.1. v0.4.0 to v0.6.0 not yet checked in Cowork. Open: Shahed plays the audit-firm scenario before that client sees it.
+- The library is 10xUsecases (repo Parallel79/10x-usecases, live at https://usecases.10xwiki.com, plan: `dev/docs/10x-usecases-plan.md`). Close fits are rare until its entries fill in who firms sell to and how (mostly "unknown", which never counts as a match).
 
 Next: Shahed checks v0.6.0 in Cowork (connect 10xUsecases from the plugin's Connectors page); directory submission.
 
@@ -30,7 +29,8 @@ Open decisions (Shahed): when to submit; final icon (taken once, at the first po
 ## Layout
 - Only `plugin/` ships. Everything the plugin reads must sit inside it.
 - The four agents are reference files in `plugin/skills/10x-usecases/references/`, not `agents/`: claude.ai chat ignores plugin agents, and three of the four talk to the client.
-- Before every commit that touches `plugin/`: `claude plugin validate . && claude plugin validate plugin --strict`, and bump `version` in `plugin/.claude-plugin/plugin.json`. Installed copies, Cowork included, only update when it changes.
+- Before every commit that touches `plugin/`: `claude plugin validate . && claude plugin validate plugin --strict`, and bump `version` in both `plugin/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`. Installed copies, Cowork included, only update when it changes.
+- At each release, refresh the bundled copy from the live library (command under Hard rules). It must equal a fresh export byte for byte; never edit `peer-patterns/` by hand. A fit-rule change in the library reaches connector users at once, but the bundled copy only at the next export and release.
 - Commit build files (results, scenarios, decisions) from inside `dev/`.
 - The full pre-public history is in the private repo Parallel79/10x-usecases-plugin-archive (remote `archive`; was 10x-roadmap-plugin). Never push old-history branches to `origin`.
 
@@ -49,6 +49,7 @@ Open decisions (Shahed): when to submit; final icon (taken once, at the first po
 - View check: `python3 -I dev/evals/harness/check_views.py <artifacts.jsonl>`. For both views, the HTML outside the JSON block must equal its template; no internal IDs (AC-, SA-, EC-, PO-). For the blueprint, every use case has `id` and `title`, every `use_case` link and `pilot.use_case_id` resolves, every agent is linked.
 - Render check: `node dev/evals/harness/render_check.cjs <view.html> <out-dir>` (needs playwright on `NODE_PATH`): light and dark, 1100px and 390px, console errors, every function shown, needs per use case, contrast.
 - Thoroughness test: after any persona change, run the five profiles in `dev/evals/runs/thoroughness/` (`run5.sh`: with the live connector by default; `MCP='{"mcpServers":{}}' OUT_DIR=<dir>` for the bundled copy) and grade with `python3 -I dev/evals/harness/grade_thoroughness.py dev/evals/runs/thoroughness plugin/skills/10x-usecases/peer-patterns`. Read the research too; the grader checks form, not judgment.
+- `--strict-mcp-config` skips the plugin's own `.mcp.json`, so pass the connector in `--mcp-config` (`run5.sh` does; full chain: `USECASES=1` with `dev/evals/runs/research-first/turn.sh`). Loaded from the plugin, its tools are named `mcp__plugin_10x-usecases_10x-usecases__*`.
 - Cowork can't run headless, and driving the desktop app takes over the user's screen. Ask Shahed to run it, then read the window through the accessibility tree.
 
 ## Prompt lessons
@@ -57,6 +58,8 @@ Open decisions (Shahed): when to submit; final icon (taken once, at the first po
 - A peer pattern drifts beyond its source unless told where the extra goes (its basis, marked as a guess).
 - Ask for a fixed format, not a list of things to mention: prose requirements get half-followed.
 - Given file tools, a model may save its output to a file. Say "return it in your reply, do not write files".
+- Links get retyped wrong even when copied from structured data (`/customers/` for `/customer-stories/`). End with a check: look each link up again by entry ID and compare.
+- A total word limit gets overrun when each item is long; cap each part ("task under 20 words, every other part under 10").
 
 ## Style
 Plain language. No filler. Direct.
