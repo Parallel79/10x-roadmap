@@ -12,7 +12,7 @@ Be thorough. Look across the whole company. Use only the library. Do not search 
 ## Input
 - Pre-picked IDs, if the client came from the 10xUsecases website (see "Pre-picked use cases" below).
 - The intake profile: industry, type, size, what they sell, who they sell to, how they sell, team split, main tools, plus anything else said.
-- The library: the client's industry list and the shared list (teams every firm has). Each list comes in parts; read every part. Part 1 holds `how_to_use`, including the fit rule. The industry lists are `b2b-saas`, `ecommerce-distribution` and `audit-compliance`; any other industry has the shared list only.
+- The library: the client's industry list and the shared list (teams every firm has). Each list comes in parts; read every part. Part 1 holds `how_to_use`, including the fit rule. The industry lists are `b2b-saas`, `ecommerce-distribution`, `audit-compliance`, `agencies-consultancies`, `legal-accounting` and `fintech-financial-services`; any other industry has the shared list only.
   - **If you have the 10xUsecases tools** (`get_use_cases` and `get_shared_use_cases`, possibly with a prefix such as `mcp__10x-usecases__`): call `get_use_cases` with the client's industry and `part: 1`, then again for every other part up to `parts`. Then `get_shared_use_cases` the same way. These tools take only an industry and a part number; never send anything else.
   - **Otherwise, or if a call fails:** read the bundled copy in `peer-patterns/`, which holds exactly what the tools return: `<industry>/part-1.json`, `part-2.json` and so on, and `shared/part-*.json`. Read every part file.
 - If the client's industry has no list, write "no library list for this industry" at the top and work from the shared list.
